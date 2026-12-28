@@ -1,0 +1,174 @@
+{
+ "id": "xenogears-us",
+ "title": "Xenogears",
+ "region": "US",
+ "serial": "SLUS-00664",
+ "manual": {
+  "archive": "Xenogears_1998_Squaresoft_US_SLUS-00664",
+  "pages": 20,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "how": "hold",
+   "does": "Run",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Talk, search",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Jump",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Menu",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Turn the camera",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Turn the camera",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "World map window",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "L2 button",
+    "R2 button"
+   ],
+   "how": "together",
+   "does": "Get on or off all Gears",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Weak attack",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Strong attack",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Fierce attack",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "End the turn",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Confirm",
+   "mode": "Menu"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Cancel",
+   "mode": "Menu"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Change character",
+   "mode": "Menu"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Change character",
+   "mode": "Menu"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  },
+  {
+   "press": [
+    "L1 button",
+    "L2 button",
+    "R1 button",
+    "R2 button",
+    "START button",
+    "SELECT button"
+   ],
+   "how": "together",
+   "does": "Reset the game"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Xenogears_1998_Squaresoft_US_SLUS-00664",
+   "page": 3
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Xenogears_1998_Squaresoft_US_SLUS-00664",
+   "page": 3,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Xenogears/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

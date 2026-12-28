@@ -1,0 +1,92 @@
+{
+ "id": "resident-evil-survivor-us",
+ "title": "Resident Evil Survivor",
+ "region": "US",
+ "serial": "SLUS-01087",
+ "manual": {
+  "archive": "Resident_Evil_Survivor_2000_Capcom_US_SLUS-01087",
+  "pages": 20,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move; aim while R1 is held"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move; aim while R1 is held"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Attack, confirm"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Attack, confirm"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "how": "hold",
+   "does": "Run; cancel"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "how": "hold",
+   "does": "Draw the weapon"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Quick search"
+  },
+  {
+   "press": [
+    "Right stick"
+   ],
+   "does": "Status screen"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Status screen"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Options"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Resident_Evil_Survivor_2000_Capcom_US_SLUS-01087",
+   "page": 6
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Resident_Evil_Survivor_2000_Capcom_US_SLUS-01087",
+   "page": 6,
+   "date": "2026-12-28"
+  }
+ ]
+}

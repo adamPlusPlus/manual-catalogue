@@ -1,0 +1,91 @@
+{
+ "id": "vandal-hearts-us",
+ "title": "Vandal Hearts",
+ "region": "US",
+ "manual": {
+  "archive": "vandal_hearts_english",
+  "pages": 20,
+  "cover": 0,
+  "coverSide": "right",
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move the cursor"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Open commands, confirm"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Cancel, go back"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Next character",
+   "mode": "Battle map"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Overhead map",
+   "mode": "Battle map"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Turn the view left"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Turn the view right"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Tilt the camera down"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Tilt the camera up"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "vandal_hearts_english",
+   "page": 2
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "vandal_hearts_english",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "ocr-text",
+   "archive": "vandal_hearts_english",
+   "date": "2026-12-28"
+  }
+ ]
+}

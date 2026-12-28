@@ -1,0 +1,114 @@
+{
+ "id": "vandal-hearts-ii-us",
+ "title": "Vandal Hearts II",
+ "region": "US",
+ "manual": {
+  "archive": "vandal_hearts_ii_english",
+  "pages": 16,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move the cursor"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Confirm, talk"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Cancel; hold to move the cursor faster"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Find a unit that hasn't acted",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Explain the spot under the cursor"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Turn the view",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Turn the view",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Tilt the view",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Tilt the view",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Flash your units blue and the enemy's red",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Show enemy attack range",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Main commands",
+   "mode": "World map"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "vandal_hearts_ii_english",
+   "page": 3
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "vandal_hearts_ii_english",
+   "page": 3,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Vandal_Hearts_II/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

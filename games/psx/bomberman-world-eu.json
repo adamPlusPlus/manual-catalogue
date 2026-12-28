@@ -1,0 +1,83 @@
+{
+ "id": "bomberman-world-eu",
+ "title": "Bomberman World",
+ "region": "EU",
+ "manual": {
+  "archive": "bomberman_world_english",
+  "pages": 21,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Place a bomb"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "how": "again before moving",
+   "does": "Pick up the bomb, with the Power Glove"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Set off a remote bomb; cancel"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Stop a kicked bomb, with Bomb Kick"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Use Punch, Push or Line Bomb"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Armour attack; hold and release for the special one"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "bomberman_world_english",
+   "page": 6
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "bomberman_world_english",
+   "page": 6,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "ocr-text",
+   "archive": "bomberman_world_english",
+   "date": "2026-12-28"
+  }
+ ]
+}

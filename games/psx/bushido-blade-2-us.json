@@ -1,0 +1,123 @@
+{
+ "id": "bushido-blade-2-us",
+ "title": "Bushido Blade 2",
+ "region": "US",
+ "serial": "SLUS-00663",
+ "manual": {
+  "archive": "Bushido_Blade_2_1998_Squaresoft_US_SLUS-00663",
+  "pages": 16,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move; twice for a quick step"
+  },
+  {
+   "press": [
+    "L1 button",
+    "Directional buttons"
+   ],
+   "how": "hold",
+   "does": "Run freely"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Frontal attack"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Reverse attack; confirm"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Change stance"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Raise your stance"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Lower your stance"
+  },
+  {
+   "press": [
+    "L2 button",
+    "R1 button"
+   ],
+   "does": "Change view",
+   "mode": "POV mode"
+  },
+  {
+   "press": [
+    "L2 button",
+    "R2 button"
+   ],
+   "does": "Change view",
+   "mode": "POV mode"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Cancel"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Surrender"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Bushido_Blade_2_1998_Squaresoft_US_SLUS-00663",
+   "page": 2
+  },
+  {
+   "archive": "Bushido_Blade_2_1998_Squaresoft_US_SLUS-00663",
+   "page": 3
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Bushido_Blade_2_1998_Squaresoft_US_SLUS-00663",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "Bushido_Blade_2_1998_Squaresoft_US_SLUS-00663",
+   "page": 3,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "ocr-text",
+   "archive": "Bushido_Blade_2_1998_Squaresoft_US_SLUS-00663",
+   "date": "2026-12-28"
+  }
+ ]
+}

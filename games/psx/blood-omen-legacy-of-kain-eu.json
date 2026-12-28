@@ -1,0 +1,95 @@
+{
+ "id": "blood-omen-legacy-of-kain-eu",
+ "title": "Blood Omen: Legacy of Kain",
+ "region": "EU",
+ "manual": {
+  "archive": "blood_omen_legacy_of_kain_english",
+  "pages": 27,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Attack"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Action, feed, talk"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Cast a spell, use an object"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Forms menu"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Zoom"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Overhead map"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Quick Spells menu"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Quick Objects menu"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Options"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Inventory"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "blood_omen_legacy_of_kain_english",
+   "page": 5
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "blood_omen_legacy_of_kain_english",
+   "page": 5,
+   "date": "2026-12-28"
+  }
+ ]
+}

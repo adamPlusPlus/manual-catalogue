@@ -1,0 +1,76 @@
+{
+ "id": "wipeout-eu",
+ "title": "Wipeout",
+ "region": "EU",
+ "manual": {
+  "archive": "wipeout_english",
+  "pages": 24,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons left/right"
+   ],
+   "does": "Steer"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Accelerate"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Fire the weapon"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Change view"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Left air brake"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Right air brake"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "wipeout_english",
+   "page": 20
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "wipeout_english",
+   "page": 20,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Wipeout/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

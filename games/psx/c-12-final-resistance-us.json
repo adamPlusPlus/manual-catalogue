@@ -1,0 +1,112 @@
+{
+ "id": "c-12-final-resistance-us",
+ "title": "C-12 Final Resistance",
+ "region": "US",
+ "serial": "SCUS-94666",
+ "manual": {
+  "archive": "C-12_Final_Resistance_2002_Sony_US_SCUS-94666",
+  "pages": 28,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Attack"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Second attack, when unlocked"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Crouch"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Shield"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Change weapon"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Lock on; with a direction, strafe"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "First person view"
+  },
+  {
+   "press": [
+    "Right stick"
+   ],
+   "does": "Turn the camera"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Inventory"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "C-12_Final_Resistance_2002_Sony_US_SCUS-94666",
+   "page": 5
+  },
+  {
+   "archive": "C-12_Final_Resistance_2002_Sony_US_SCUS-94666",
+   "page": 6
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "C-12_Final_Resistance_2002_Sony_US_SCUS-94666",
+   "page": 5,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "C-12_Final_Resistance_2002_Sony_US_SCUS-94666",
+   "page": 6,
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "mission-impossible-eu",
+ "title": "Mission: Impossible",
+ "region": "EU",
+ "manual": {
+  "archive": "mission_impossible_english",
+  "pages": 24,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Action, jump; aim at the nearest target"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Shoot, punch, trigger"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Crouch, stand up"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Inventory"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "how": "hold",
+   "does": "First person view"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Change camera; zoom when aiming"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Camera left; side step left when aiming"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Camera right; side step right when aiming"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "mission_impossible_english",
+   "page": 10
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "mission_impossible_english",
+   "page": 10,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "ocr-text",
+   "archive": "mission_impossible_english",
+   "date": "2026-12-28"
+  }
+ ]
+}

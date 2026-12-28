@@ -1,0 +1,128 @@
+{
+ "id": "legacy-of-kain-soul-reaver-us",
+ "title": "Legacy of Kain: Soul Reaver",
+ "region": "US",
+ "serial": "SLUS-00708",
+ "manual": {
+  "archive": "Legacy_of_Kain_Soul_Reaver_1998_Eidos_US_SLUS-00708",
+  "pages": 32,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Jump, swim"
+  },
+  {
+   "press": [
+    "L1 button",
+    "✕ button"
+   ],
+   "does": "High jump, or a burst of speed underwater"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "how": "hold in a jump",
+   "does": "Glide"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Attack, pick up, push, flip blocks, use"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Finish a stunned enemy; aim and fire projectiles"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Devour a soul"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Crouch, crawl"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Sneak, face the nearest enemy"
+  },
+  {
+   "press": [
+    "L2 button",
+    "R2 button"
+   ],
+   "does": "Look around"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Turn the camera"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Turn the camera"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Glyph spell menu"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Legacy_of_Kain_Soul_Reaver_1998_Eidos_US_SLUS-00708",
+   "page": 4
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Legacy_of_Kain_Soul_Reaver_1998_Eidos_US_SLUS-00708",
+   "page": 4,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Legacy_of_Kain:_Soul_Reaver/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

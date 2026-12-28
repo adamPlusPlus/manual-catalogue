@@ -1,0 +1,97 @@
+{
+ "id": "parasite-eve-us",
+ "title": "Parasite Eve",
+ "region": "US",
+ "serial": "SLUS-00662",
+ "manual": {
+  "archive": "Parasite_Eve_1998_Squaresoft_US_SLUS-00662",
+  "pages": 14,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Confirm"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "how": "hold to run",
+   "does": "Cancel; run while walking"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Menu"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Skip the battle command"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Scroll up menus"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Scroll down menus"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  },
+  {
+   "press": [
+    "L1 button",
+    "L2 button",
+    "R1 button",
+    "R2 button",
+    "START button",
+    "SELECT button"
+   ],
+   "how": "together",
+   "does": "Reset the game"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Parasite_Eve_1998_Squaresoft_US_SLUS-00662",
+   "page": 2
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Parasite_Eve_1998_Squaresoft_US_SLUS-00662",
+   "page": 2,
+   "date": "2026-12-28"
+  }
+ ]
+}

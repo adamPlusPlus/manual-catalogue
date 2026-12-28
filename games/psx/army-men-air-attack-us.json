@@ -1,0 +1,108 @@
+{
+ "id": "army-men-air-attack-us",
+ "title": "Army Men Air Attack",
+ "region": "US",
+ "serial": "SLUS-00913",
+ "manual": {
+  "archive": "Army_Men_Air_Attack_1999_3D0_US_SLUS-00913",
+  "pages": 30,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons up"
+   ],
+   "does": "Fly forward"
+  },
+  {
+   "press": [
+    "Directional buttons down"
+   ],
+   "does": "Fly backward"
+  },
+  {
+   "press": [
+    "Directional buttons left/right"
+   ],
+   "does": "Turn"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Machine guns"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Secondary weapon"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Winch"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Next weapon"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Previous weapon"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Strafe left"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Strafe right"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Overhead map"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Overhead map"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Army_Men_Air_Attack_1999_3D0_US_SLUS-00913",
+   "page": 5
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Army_Men_Air_Attack_1999_3D0_US_SLUS-00913",
+   "page": 5,
+   "date": "2026-12-28"
+  }
+ ]
+}

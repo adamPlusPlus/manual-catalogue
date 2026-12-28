@@ -1,0 +1,123 @@
+{
+ "id": "spec-ops-airborne-commando-us",
+ "title": "Spec Ops: Airborne Commando",
+ "region": "US",
+ "serial": "SLUS-01447",
+ "manual": {
+  "archive": "Spec_Ops_Airborne_Commando_2002_Take-Two_Interactive_US_SLUS-01447",
+  "pages": 29,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Fire, punch, stab"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "how": "hold",
+   "does": "Aim a grenade; press again to throw"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Jump"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Action, open doors, carry soldiers"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Look ahead, move the camera"
+  },
+  {
+   "press": [
+    "L1 button",
+    "Directional buttons"
+   ],
+   "does": "Run"
+  },
+  {
+   "press": [
+    "L2 button",
+    "Directional buttons"
+   ],
+   "does": "Crawl"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Aim lock"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Next weapon"
+  },
+  {
+   "press": [
+    "R2 button",
+    "△ button"
+   ],
+   "how": "hold R2",
+   "does": "Previous weapon"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Inventory"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Spec_Ops_Airborne_Commando_2002_Take-Two_Interactive_US_SLUS-01447",
+   "page": 4
+  },
+  {
+   "archive": "Spec_Ops_Airborne_Commando_2002_Take-Two_Interactive_US_SLUS-01447",
+   "page": 5
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Spec_Ops_Airborne_Commando_2002_Take-Two_Interactive_US_SLUS-01447",
+   "page": 4,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "Spec_Ops_Airborne_Commando_2002_Take-Two_Interactive_US_SLUS-01447",
+   "page": 5,
+   "date": "2026-12-28"
+  }
+ ]
+}

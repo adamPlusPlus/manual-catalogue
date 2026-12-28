@@ -1,0 +1,96 @@
+{
+ "id": "rhapsody-a-musical-adventure-us",
+ "title": "Rhapsody: A Musical Adventure",
+ "region": "US",
+ "serial": "SLUS-01073",
+ "manual": {
+  "archive": "Rhapsody_A_Musical_Adventure_2000_Altus_US_SLUS-01073",
+  "pages": 44,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Confirm, next page"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Cancel; with a direction, run on the field map"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Field map commands"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Show the grid",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Faster cursor",
+   "mode": "Battle and world map"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Faster cursor",
+   "mode": "Battle and world map"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Faster cursor",
+   "mode": "Battle and world map"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Faster cursor",
+   "mode": "Battle and world map"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Rhapsody_A_Musical_Adventure_2000_Altus_US_SLUS-01073",
+   "page": 6
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Rhapsody_A_Musical_Adventure_2000_Altus_US_SLUS-01073",
+   "page": 6,
+   "date": "2026-12-28"
+  }
+ ],
+ "note": "StrategyWiki gives the square button for field map commands, the manual gives the circle button."
+}

@@ -1,0 +1,91 @@
+{
+ "id": "star-ocean-the-second-story-us",
+ "title": "Star Ocean: The Second Story",
+ "region": "US",
+ "serial": "SLUS-94421",
+ "manual": {
+  "archive": "Star_Ocean_1999_Enix_US_SLUS-94421",
+  "pages": 30,
+  "cover": 0,
+  "coverSide": "right",
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "how": "hold",
+   "does": "Run, with a direction"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Talk, read, open"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Camp screen"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Private Action, outside a town",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Pickpocket, with Bandit's Glove",
+   "mode": "Town"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Turn the camera counterclockwise",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Turn the camera clockwise",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "World map",
+   "mode": "Field"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Star_Ocean_1999_Enix_US_SLUS-94421",
+   "page": 4
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Star_Ocean_1999_Enix_US_SLUS-94421",
+   "page": 4,
+   "date": "2026-12-28"
+  }
+ ]
+}

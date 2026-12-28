@@ -1,0 +1,106 @@
+{
+ "id": "devil-dice-eu",
+ "title": "Devil Dice",
+ "region": "EU",
+ "manual": {
+  "archive": "devil_dice_english",
+  "pages": 26,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Confirm; show your position"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Check power; cancel"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Turn the view",
+   "mode": "Puzzle"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Turn the view",
+   "mode": "Puzzle"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Another stage",
+   "mode": "Puzzle"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Another stage",
+   "mode": "Puzzle"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Restart",
+   "mode": "Trial and Puzzle"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  },
+  {
+   "press": [
+    "SELECT button",
+    "START button"
+   ],
+   "how": "together",
+   "does": "Main menu"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "devil_dice_english",
+   "page": 5
+  },
+  {
+   "archive": "devil_dice_english",
+   "page": 6
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "devil_dice_english",
+   "page": 5,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "devil_dice_english",
+   "page": 6,
+   "date": "2026-12-28"
+  }
+ ]
+}

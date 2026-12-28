@@ -1,0 +1,102 @@
+{
+ "id": "ehrgeiz-god-bless-the-ring-us",
+ "title": "Ehrgeiz: God Bless the Ring",
+ "region": "US",
+ "serial": "SLUS-00809",
+ "manual": {
+  "archive": "Ehrgeiz_God_Bless_the_Ring_1999_Squaresoft_US_SLUS-00809",
+  "pages": 16,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "High attack"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "High attack"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Low attack"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Special attack"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Jump"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Jump"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Guard"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Guard"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Ehrgeiz_God_Bless_the_Ring_1999_Squaresoft_US_SLUS-00809",
+   "page": 2
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Ehrgeiz_God_Bless_the_Ring_1999_Squaresoft_US_SLUS-00809",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "ocr-text",
+   "archive": "Ehrgeiz_God_Bless_the_Ring_1999_Squaresoft_US_SLUS-00809",
+   "date": "2026-12-28"
+  }
+ ],
+ "note": "These are the Arcade Mode controls."
+}

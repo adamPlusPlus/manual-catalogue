@@ -1,0 +1,103 @@
+{
+ "id": "galerians-eu",
+ "title": "Galerians",
+ "region": "EU",
+ "manual": {
+  "archive": "galerians_english",
+  "pages": 10,
+  "cover": 0,
+  "coverSide": "right",
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Use, confirm; release psychic power"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Run, with a direction"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Map"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Scan, cancel"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "how": "hold",
+   "does": "Charge psychic power"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Change target"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Run"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Options"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Item menu"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "galerians_english",
+   "page": 2
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "galerians_english",
+   "page": 2,
+   "date": "2026-12-28"
+  }
+ ]
+}

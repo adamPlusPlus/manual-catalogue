@@ -1,0 +1,67 @@
+{
+ "id": "hogs-of-war-eu",
+ "title": "Hogs of War",
+ "region": "EU",
+ "manual": {
+  "archive": "hogs_of_war_english",
+  "pages": 26,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Weapons menu"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Jump"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Get in a vehicle or gun"
+  },
+  {
+   "press": [
+    "L1 button",
+    "Directional buttons"
+   ],
+   "how": "hold",
+   "does": "Move the camera"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "hogs_of_war_english",
+   "page": 6
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "hogs_of_war_english",
+   "page": 6,
+   "date": "2026-12-28"
+  }
+ ]
+}

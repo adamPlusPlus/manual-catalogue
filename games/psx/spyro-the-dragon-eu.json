@@ -1,0 +1,131 @@
+{
+ "id": "spyro-the-dragon-eu",
+ "title": "Spyro the Dragon",
+ "region": "EU",
+ "manual": {
+  "archive": "spyro_the_dragon_english",
+  "pages": 21,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Jump; hold to go higher"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "how": "twice",
+   "does": "Glide"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Drop from a glide"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Flame"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "how": "hold",
+   "does": "Charge"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "how": "hold",
+   "does": "Look around, standing still"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Roll left"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Roll right"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Turn the camera"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Turn the camera"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Inventory"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "spyro_the_dragon_english",
+   "page": 5
+  },
+  {
+   "archive": "spyro_the_dragon_english",
+   "page": 6
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "spyro_the_dragon_english",
+   "page": 5,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "spyro_the_dragon_english",
+   "page": 6,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Spyro_the_Dragon/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

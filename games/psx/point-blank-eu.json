@@ -1,0 +1,54 @@
+{
+ "id": "point-blank-eu",
+ "title": "Point Blank",
+ "region": "EU",
+ "manual": {
+  "archive": "point_blank_english",
+  "pages": 22,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Aim"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Shoot, confirm"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Next screen, cancel"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "point_blank_english",
+   "page": 7
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "point_blank_english",
+   "page": 7,
+   "date": "2026-12-28"
+  }
+ ],
+ "note": "With a controller; a G-Con 45 aims and shoots by itself."
+}

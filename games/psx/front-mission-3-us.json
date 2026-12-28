@@ -1,0 +1,107 @@
+{
+ "id": "front-mission-3-us",
+ "title": "Front Mission 3",
+ "region": "US",
+ "manual": {
+  "archive": "front_mission_3_english",
+  "pages": 16,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move the cursor"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move the cursor"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Confirm"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Cancel"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Attack accuracy in battle; parts data in Setup"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Choose a weapon",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Turn the view",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Turn the view",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Next unit or target",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Next unit or target",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Show units behind obstacles",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "System window; skip talk"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "front_mission_3_english",
+   "page": 2
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "front_mission_3_english",
+   "page": 2,
+   "date": "2026-12-28"
+  }
+ ]
+}

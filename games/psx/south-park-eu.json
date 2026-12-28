@@ -1,0 +1,96 @@
+{
+ "id": "south-park-eu",
+ "title": "South Park",
+ "region": "EU",
+ "manual": {
+  "archive": "south_park_english",
+  "pages": 20,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move, turn"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Jump"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Fire the gadget"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Next gadget"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Previous gadget"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Strafe left"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Strafe right"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Look down"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Look up"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Primary or secondary gadget"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "south_park_english",
+   "page": 11
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "south_park_english",
+   "page": 11,
+   "date": "2026-12-28"
+  }
+ ],
+ "note": "StrategyWiki gives L2 and R2 the other way round, so this is not confirmed."
+}

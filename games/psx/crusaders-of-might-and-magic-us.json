@@ -1,0 +1,150 @@
+{
+ "id": "crusaders-of-might-and-magic-us",
+ "title": "Crusaders of Might and Magic",
+ "region": "US",
+ "serial": "SLUS-00799",
+ "manual": {
+  "archive": "Crusaders_of_Might_and_Magic_1999_3D0_US_SLUS-00799",
+  "pages": 32,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Jump; hold to jump higher"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Attack, use"
+  },
+  {
+   "press": [
+    "□ button",
+    "Directional buttons up"
+   ],
+   "does": "Overhand attack"
+  },
+  {
+   "press": [
+    "□ button",
+    "Directional buttons left"
+   ],
+   "does": "Left swing"
+  },
+  {
+   "press": [
+    "□ button",
+    "Directional buttons right"
+   ],
+   "does": "Right swing"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Block"
+  },
+  {
+   "press": [
+    "○ button",
+    "Directional buttons up"
+   ],
+   "does": "Shield rush"
+  },
+  {
+   "press": [
+    "○ button",
+    "Directional buttons left"
+   ],
+   "does": "Side step left"
+  },
+  {
+   "press": [
+    "○ button",
+    "Directional buttons right"
+   ],
+   "does": "Side step right"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Cast a spell"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Swap ranged and melee weapon"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "how": "hold",
+   "does": "Walk carefully"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Use inventory"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "how": "hold",
+   "does": "Aim"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Selection menu"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Crusaders_of_Might_and_Magic_1999_3D0_US_SLUS-00799",
+   "page": 13
+  },
+  {
+   "archive": "Crusaders_of_Might_and_Magic_1999_3D0_US_SLUS-00799",
+   "page": 14
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Crusaders_of_Might_and_Magic_1999_3D0_US_SLUS-00799",
+   "page": 13,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "Crusaders_of_Might_and_Magic_1999_3D0_US_SLUS-00799",
+   "page": 14,
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "brave-fencer-musashi-us",
+ "title": "Brave Fencer Musashi",
+ "region": "US",
+ "manual": {
+  "archive": "brave_fencer_musashi_english",
+  "pages": 20,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Walk, push"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Walk, push"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Attack with Fusion, open, read",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Attack with Lumina, use a scroll",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Jump"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Use an assimilated technique",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "how": "hold",
+   "does": "Defend, charge the gauge",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Talk, knock, read",
+   "mode": "Village"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Change the view"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Change the view"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Sleep or wake up"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Menu"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "brave_fencer_musashi_english",
+   "page": 2
+  },
+  {
+   "archive": "brave_fencer_musashi_english",
+   "page": 3
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "brave_fencer_musashi_english",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "brave_fencer_musashi_english",
+   "page": 3,
+   "date": "2026-12-28"
+  }
+ ]
+}

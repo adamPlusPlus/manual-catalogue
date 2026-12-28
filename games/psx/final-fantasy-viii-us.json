@@ -1,0 +1,182 @@
+{
+ "id": "final-fantasy-viii-us",
+ "title": "Final Fantasy VIII",
+ "region": "US",
+ "serial": "SLUS-00892",
+ "manual": {
+  "archive": "Final_Fantasy_VIII_1999_Squaresoft_US_SLUS-00892",
+  "pages": 47,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Talk, confirm",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Talk, play cards",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Menu",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Cancel; with a direction, walk",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Confirm",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Next character",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Cancel",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Target window",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Squall's gunblade trigger",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "SELECT button",
+    "□ button"
+   ],
+   "how": "hold SELECT",
+   "does": "Boost a GF",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "L2 button",
+    "R2 button"
+   ],
+   "how": "together",
+   "does": "Escape",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Get in or out of a vehicle",
+   "mode": "World map"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Drive forward",
+   "mode": "World map"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Drive backward",
+   "mode": "World map"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Turn the camera",
+   "mode": "World map"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Turn the camera",
+   "mode": "World map"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Map",
+   "mode": "World map"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Final_Fantasy_VIII_1999_Squaresoft_US_SLUS-00892",
+   "page": 5
+  },
+  {
+   "archive": "Final_Fantasy_VIII_1999_Squaresoft_US_SLUS-00892",
+   "page": 6
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Final_Fantasy_VIII_1999_Squaresoft_US_SLUS-00892",
+   "page": 5,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "Final_Fantasy_VIII_1999_Squaresoft_US_SLUS-00892",
+   "page": 6,
+   "date": "2026-12-28"
+  }
+ ]
+}

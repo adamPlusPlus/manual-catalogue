@@ -1,0 +1,130 @@
+{
+ "id": "parasite-eve-ii-us",
+ "title": "Parasite Eve II",
+ "alt": [
+  "Parasite Eve 2"
+ ],
+ "region": "US",
+ "serial": "SLUS-1055",
+ "manual": {
+  "archive": "Parasite_Eve_2_1999_Squaresoft_US_SLUS-1055",
+  "pages": 16,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Inspect, talk, confirm"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Run, with up; cancel",
+   "mode": "Search"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Draw the weapon and target",
+   "mode": "Search"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Parasite Energy menu"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "GPS map",
+   "mode": "Search"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Main menu",
+   "mode": "Search"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Primary attack",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Secondary attack",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Target the next enemy",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Stop aiming or reloading",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Attachment window",
+   "mode": "Battle"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Parasite_Eve_2_1999_Squaresoft_US_SLUS-1055",
+   "page": 2
+  },
+  {
+   "archive": "Parasite_Eve_2_1999_Squaresoft_US_SLUS-1055",
+   "page": 3
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Parasite_Eve_2_1999_Squaresoft_US_SLUS-1055",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "Parasite_Eve_2_1999_Squaresoft_US_SLUS-1055",
+   "page": 3,
+   "date": "2026-12-28"
+  }
+ ]
+}

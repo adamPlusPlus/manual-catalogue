@@ -1,0 +1,73 @@
+{
+ "id": "resident-evil-eu",
+ "title": "Resident Evil",
+ "region": "EU",
+ "manual": {
+  "archive": "resident_evil_english",
+  "pages": 19,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Action, open doors"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "how": "hold",
+   "does": "Run, with a direction; cancel"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "how": "hold",
+   "does": "Draw the weapon"
+  },
+  {
+   "press": [
+    "R1 button",
+    "✕ button"
+   ],
+   "does": "Fire"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause, status screen"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "resident_evil_english",
+   "page": 6
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_english",
+   "page": 6,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Resident_Evil/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

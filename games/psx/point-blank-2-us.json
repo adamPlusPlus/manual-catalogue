@@ -1,0 +1,55 @@
+{
+ "id": "point-blank-2-us",
+ "title": "Point Blank 2",
+ "region": "US",
+ "serial": "SLUS-00796",
+ "manual": {
+  "archive": "Point_Blank_2_1998_Namco_US_SLUS-00796",
+  "pages": 28,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move the cursor"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Shoot, confirm"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Next message, cancel"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Point_Blank_2_1998_Namco_US_SLUS-00796",
+   "page": 6
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Point_Blank_2_1998_Namco_US_SLUS-00796",
+   "page": 6,
+   "date": "2026-12-28"
+  }
+ ],
+ "note": "With a standard controller; a Guncon shoots with its trigger."
+}

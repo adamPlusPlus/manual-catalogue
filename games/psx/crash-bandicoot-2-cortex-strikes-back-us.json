@@ -1,0 +1,114 @@
+{
+ "id": "crash-bandicoot-2-cortex-strikes-back-us",
+ "title": "Crash Bandicoot 2: Cortex Strikes Back",
+ "region": "US",
+ "serial": "SCUS-94154",
+ "manual": {
+  "archive": "Crash_Bandicoot_2_Cortex_Strikes_Back_1998_Sony_US_SCUS-94154",
+  "pages": 20,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Jump; hold to jump higher"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Crouch"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Crouch"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Slide",
+   "mode": "Running"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Slide",
+   "mode": "Running"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Spin"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Show inventory"
+  },
+  {
+   "press": [
+    "✕ button",
+    "R1 button"
+   ],
+   "how": "jump, then crouch",
+   "does": "Body slam"
+  },
+  {
+   "press": [
+    "R1 button",
+    "✕ button"
+   ],
+   "how": "crouch, then jump",
+   "does": "High jump; add a direction for a long jump"
+  },
+  {
+   "press": [
+    "R1 button",
+    "Directional buttons"
+   ],
+   "does": "Crawl"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Crash_Bandicoot_2_Cortex_Strikes_Back_1998_Sony_US_SCUS-94154",
+   "page": 4
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Crash_Bandicoot_2_Cortex_Strikes_Back_1998_Sony_US_SCUS-94154",
+   "page": 4,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Crash_Bandicoot_2:_Cortex_Strikes_Back/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

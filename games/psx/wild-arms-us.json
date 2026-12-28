@@ -1,0 +1,97 @@
+{
+ "id": "wild-arms-us",
+ "title": "Wild Arms",
+ "region": "US",
+ "manual": {
+  "archive": "wild_arms_english",
+  "pages": 37,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Field commands; help on an item or action"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Map, once you have the Magic Map"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Change character and tool"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Change character",
+   "mode": "Status and equipment"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Change character",
+   "mode": "Status and equipment"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Scroll up",
+   "mode": "Items"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Scroll down",
+   "mode": "Items"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "wild_arms_english",
+   "page": 2
+  },
+  {
+   "archive": "wild_arms_english",
+   "page": 3
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "wild_arms_english",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "wild_arms_english",
+   "page": 3,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Wild_Arms/Controls",
+   "date": "2026-12-28"
+  }
+ ],
+ "note": "The confirm, cancel and tool buttons are not on these two pages."
+}

@@ -1,0 +1,113 @@
+{
+ "id": "tomb-raider-us",
+ "title": "Tomb Raider",
+ "region": "US",
+ "serial": "SLUS-00152CE",
+ "manual": {
+  "archive": "Tomb_Raider_1996_Core_US_SLUS-00152CE",
+  "pages": 24,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons up"
+   ],
+   "does": "Run forward"
+  },
+  {
+   "press": [
+    "Directional buttons down"
+   ],
+   "does": "Jump back"
+  },
+  {
+   "press": [
+    "Directional buttons left/right"
+   ],
+   "does": "Turn"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Action"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Jump"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Forward roll"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Draw or holster the weapon"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Look, with a direction"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Walk, with up or down"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Side step left"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Side step right"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Menu rings"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Tomb_Raider_1996_Core_US_SLUS-00152CE",
+   "page": 5
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Tomb_Raider_1996_Core_US_SLUS-00152CE",
+   "page": 5,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Tomb_Raider/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "rollcage-us",
+ "title": "Rollcage",
+ "region": "US",
+ "manual": {
+  "archive": "rollcage_english",
+  "pages": 24,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Steer"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Steer"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Accelerate"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Brake"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Reverse"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Auto-correct",
+   "mode": "Easy Mode"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Fire left weapon"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Fire right weapon"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Zoom in"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Zoom out"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Rear-view mirror"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "rollcage_english",
+   "page": 4
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "rollcage_english",
+   "page": 4,
+   "date": "2026-12-28"
+  }
+ ]
+}

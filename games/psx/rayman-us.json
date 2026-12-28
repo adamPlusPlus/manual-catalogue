@@ -1,0 +1,459 @@
+{
+ "id": "rayman-us",
+ "title": "Rayman",
+ "region": "US",
+ "manual": {
+  "archive": "rayman-2_english",
+  "pages": 15,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "palette": {
+  "paper": "#e6e4f4",
+  "panel": "#fbfaff",
+  "ink": "#2a2540",
+  "accent": "#5b3fa0",
+  "accent2": "#f08a1c"
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Jump"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "how": "again in the air",
+   "does": "Helicopter, once you have it",
+   "short": "Helicopter"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Throw the fist; hold to send it further",
+   "short": "Throw the fist"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Run while walking, once you have it",
+   "short": "Run"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Plant a magic seed, when you have one",
+   "short": "Plant a seed"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Crawl left"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Crawl left"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Crawl right"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Crawl right"
+  }
+ ],
+ "sections": [
+  {
+   "chapter": "The Story",
+   "heading": "The Great Protoon",
+   "kind": "story",
+   "text": "The Great Protoon keeps Rayman's world in balance. Mister Dark steals it, beating Betilla the Fairy as she defends it. The Electoons that circled it scatter, and strange enemies cage every one they find.",
+   "page": 3
+  },
+  {
+   "chapter": "The Story",
+   "heading": "Your job",
+   "kind": "story",
+   "icon": "star",
+   "text": "Free the Electoons, win back the Great Protoon and put everything in harmony again. Rayman has no arms or legs, but neither do the villains.",
+   "page": 3
+  },
+  {
+   "chapter": "The Basics",
+   "heading": "Six cages a level",
+   "kind": "modes",
+   "icon": "key",
+   "text": "Each level has six Electoon cages, and a medallion shows how many you have opened. Open them all in the first five worlds to get into Candy Chateau.",
+   "tip": "Go back to old levels with new powers. You will reach places you missed.",
+   "page": 4
+  },
+  {
+   "chapter": "The Basics",
+   "heading": "Finding the exit",
+   "kind": "modes",
+   "icon": "door",
+   "text": "A level ends at the exit sign. Most of the time the map then gives you two ways to go.",
+   "tip": "Leave the first stage by its entrance and you lose what you picked up there.",
+   "page": 4
+  },
+  {
+   "chapter": "Powers That Last",
+   "heading": "From Betilla the Fairy",
+   "kind": "moves",
+   "list": [
+    {
+     "name": "Telescopic fist",
+     "text": "Hold □ longer to throw it further.",
+     "icon": "star"
+    },
+    {
+     "name": "Hanging",
+     "text": "He catches platform edges by himself."
+    },
+    {
+     "name": "Helicopter",
+     "text": "Press ✕ again in the air to fall slowly.",
+     "icon": "air"
+    },
+    {
+     "name": "Running",
+     "text": "Press ○ while walking, for longer jumps."
+    },
+    {
+     "name": "Grabbing fist",
+     "text": "Swings on flying rings and pulls bonuses in."
+    }
+   ],
+   "page": 6
+  },
+  {
+   "chapter": "Powers for a While",
+   "heading": "Magic seed",
+   "kind": "moves",
+   "icon": "herb",
+   "text": "Tarayzan gives you a seed. Press ○ and it grows into a plant at once.",
+   "page": 6
+  },
+  {
+   "chapter": "Powers for a While",
+   "heading": "From other friends",
+   "kind": "moves",
+   "list": [
+    {
+     "name": "Super helicopter",
+     "text": "From the Musician. Tap ✕ to climb and steer where you like.",
+     "icon": "air"
+    },
+    {
+     "name": "Firefly",
+     "text": "From Joe. It follows your fist and lights dark caves.",
+     "icon": "light"
+    },
+    {
+     "name": "Flying blue elves",
+     "text": "Touch one to shrink, and touch one again to grow back."
+    }
+   ],
+   "page": 7
+  },
+  {
+   "chapter": "Improving Your Game",
+   "heading": "Pickups",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Power",
+     "text": "One more energy point. You start with three.",
+     "icon": "heart"
+    },
+    {
+     "name": "Double power",
+     "text": "Two more energy points.",
+     "icon": "heart"
+    },
+    {
+     "name": "Big Power",
+     "text": "Fills your energy.",
+     "icon": "heart"
+    },
+    {
+     "name": "Life",
+     "text": "One more try.",
+     "icon": "person"
+    },
+    {
+     "name": "Speed-up",
+     "text": "A faster fist, in three steps.",
+     "icon": "air"
+    },
+    {
+     "name": "Golden fist",
+     "text": "A stronger punch.",
+     "icon": "star"
+    }
+   ],
+   "tip": "Being hit takes away your fist upgrades.",
+   "page": 7
+  },
+  {
+   "chapter": "Improving Your Game",
+   "heading": "Tings",
+   "kind": "items",
+   "icon": "coin",
+   "text": "Collect 100 for an extra life, or spend them with the Magician. Losing a life loses them all.",
+   "page": 8
+  },
+  {
+   "chapter": "Improving Your Game",
+   "heading": "The Magician",
+   "kind": "characters",
+   "icon": "person",
+   "text": "He hides in the scenery. For 10 Tings he opens a bonus stage. Get every Ting there in time and you win a life, once.",
+   "page": 8
+  },
+  {
+   "chapter": "Improving Your Game",
+   "heading": "The Photographer",
+   "kind": "characters",
+   "icon": "save",
+   "text": "Let him take your picture. If you lose a life, you start again from that spot.",
+   "page": 8
+  },
+  {
+   "chapter": "Improving Your Game",
+   "heading": "Continues",
+   "kind": "modes",
+   "icon": "heart",
+   "text": "A Continue gives you four lives in the last level you played. Press any button to ring the alarm clock before Rayman reaches the Game Over sign.",
+   "page": 8
+  },
+  {
+   "chapter": "Saving",
+   "heading": "Where to save",
+   "kind": "saving",
+   "icon": "save",
+   "text": "On the world map, stop at a spot marked with the Magician's hat and press ✕.",
+   "page": 9
+  },
+  {
+   "chapter": "Saving",
+   "heading": "Password or card",
+   "kind": "saving",
+   "list": [
+    {
+     "name": "Password",
+     "text": "Keeps lives, Continues, lasting powers and open stages.",
+     "icon": "book"
+    },
+    {
+     "name": "Memory Card",
+     "text": "Saves the game itself.",
+     "icon": "save"
+    }
+   ],
+   "tip": "A game started from a password can't be saved to the card.",
+   "page": 9
+  },
+  {
+   "chapter": "Saving",
+   "heading": "Saved games",
+   "kind": "saving",
+   "text": "The card holds up to three games. COPY makes a spare you can go back to, and ERASE clears one.",
+   "page": 10
+  },
+  {
+   "chapter": "The Worlds",
+   "heading": "Six places to go",
+   "kind": "places",
+   "list": [
+    {
+     "name": "The Dream Forest",
+     "text": "Jungle over a swamp. Meet Tarayzan, then the giant mosquito Moskito.",
+     "icon": "herb"
+    },
+    {
+     "name": "Band Land",
+     "text": "Slippery sheet music and wrong notes, ruled by Mister Sax.",
+     "icon": "star"
+    },
+    {
+     "name": "Blue Mountains",
+     "text": "Rock slides, a lost guitar and Mister Stone.",
+     "icon": "earth"
+    },
+    {
+     "name": "Picture City",
+     "text": "Pirate and space film sets, and Space Mama with her rolling pin.",
+     "icon": "book"
+    },
+    {
+     "name": "The Caves of Skops",
+     "text": "In past Joe's snack shop, and down to Skops the Scorpion.",
+     "icon": "dark"
+    }
+   ],
+   "page": 11
+  },
+  {
+   "chapter": "The Worlds",
+   "heading": "Candy Chateau",
+   "kind": "places",
+   "icon": "skull",
+   "text": "A land of desserts and dangerous clowns, where Mister Dark is hiding.",
+   "page": 12
+  },
+  {
+   "chapter": "The Worlds",
+   "heading": "Watch your step",
+   "kind": "enemies",
+   "icon": "skull",
+   "text": "Antitoons are Mister Dark's foot soldiers. They are small, but they hurt. Bosses may turn up more than once.",
+   "page": 11
+  }
+ ],
+ "related": [
+  {
+   "title": "Rayman 2: The Great Escape",
+   "year": 1999,
+   "text": "The next big adventure, now in 3D.",
+   "source": "https://en.wikipedia.org/wiki/Rayman_3:_Hoodlum_Havoc"
+  },
+  {
+   "title": "Rayman 3: Hoodlum Havoc",
+   "year": 2003,
+   "text": "Rayman looks for a cure for his friend Globox.",
+   "source": "https://en.wikipedia.org/wiki/Rayman_3:_Hoodlum_Havoc"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "rayman-2_english",
+   "page": 2
+  },
+  {
+   "archive": "rayman-2_english",
+   "page": 6
+  },
+  {
+   "archive": "rayman-2_english",
+   "page": 3
+  },
+  {
+   "archive": "rayman-2_english",
+   "page": 4
+  },
+  {
+   "archive": "rayman-2_english",
+   "page": 7
+  },
+  {
+   "archive": "rayman-2_english",
+   "page": 8
+  },
+  {
+   "archive": "rayman-2_english",
+   "page": 9
+  },
+  {
+   "archive": "rayman-2_english",
+   "page": 10
+  },
+  {
+   "archive": "rayman-2_english",
+   "page": 11
+  },
+  {
+   "archive": "rayman-2_english",
+   "page": 12
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "rayman-2_english",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "rayman-2_english",
+   "page": 6,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Rayman/Controls",
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "rayman-2_english",
+   "page": 3,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "rayman-2_english",
+   "page": 4,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "rayman-2_english",
+   "page": 7,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "rayman-2_english",
+   "page": 8,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "rayman-2_english",
+   "page": 9,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "rayman-2_english",
+   "page": 10,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "rayman-2_english",
+   "page": 11,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "rayman-2_english",
+   "page": 12,
+   "date": "2026-12-28"
+  }
+ ]
+}

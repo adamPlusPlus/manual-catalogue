@@ -1,0 +1,101 @@
+{
+ "id": "the-granstream-saga-eu",
+ "title": "The Granstream Saga",
+ "region": "EU",
+ "manual": {
+  "archive": "granstream_saga_the_english",
+  "pages": 48,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Talk, check, confirm; attack in battle"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Cancel; shield in battle"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Magic"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Menu"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Menu"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Turn the view clockwise"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Turn the view counterclockwise"
+  },
+  {
+   "press": [
+    "L1 button",
+    "R1 button"
+   ],
+   "how": "together",
+   "does": "Reset the view"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "granstream_saga_the_english",
+   "page": 8
+  },
+  {
+   "archive": "granstream_saga_the_english",
+   "page": 9
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "granstream_saga_the_english",
+   "page": 8,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "granstream_saga_the_english",
+   "page": 9,
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,632 @@
+{
+ "id": "resident-evil-3-nemesis-us",
+ "title": "Resident Evil 3: Nemesis",
+ "region": "US",
+ "manual": {
+  "archive": "resident_evil_3_nemesis_english",
+  "pages": 27,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "palette": {
+  "paper": "#e4e3e8",
+  "panel": "#f7f8fb",
+  "ink": "#1c181c",
+  "accent": "#a01c22",
+  "accent2": "#3e3b42"
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Action, attack, open doors",
+   "short": "Action, attack"
+  },
+  {
+   "press": [
+    "□ button",
+    "Directional buttons up"
+   ],
+   "how": "hold",
+   "does": "Run"
+  },
+  {
+   "press": [
+    "□ button",
+    "Directional buttons down"
+   ],
+   "how": "hold",
+   "does": "Quick 180 degree turn",
+   "short": "Quick turn"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Draw the weapon at enemies; dodge when attacked",
+   "short": "Aim at enemies, dodge"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Draw the weapon at any target; dodge when attacked",
+   "short": "Aim at objects, dodge"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Change target",
+   "mode": "Weapon drawn"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Map"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Status screen"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Cancel"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Options; skip a scene",
+   "short": "Options, skip scene"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sections": [
+  {
+   "chapter": "Raccoon City",
+   "heading": "The outbreak",
+   "kind": "story",
+   "text": "It is September, six weeks after the mansion incident. In the Arklay Mountains, S.T.A.R.S. had found Umbrella's hidden lab and the T-Virus, but nobody in town believed the survivors, and most of the team left for Europe.",
+   "page": 8
+  },
+  {
+   "chapter": "Raccoon City",
+   "heading": "Too late",
+   "kind": "story",
+   "text": "Then came strange murders, and a sickness that turned neighbors into monsters. Raccoon City is about to fall.",
+   "page": 9
+  },
+  {
+   "chapter": "Raccoon City",
+   "heading": "Jill Valentine",
+   "kind": "characters",
+   "icon": "person",
+   "text": "S.T.A.R.S. survivor, 23, trained with Delta Force and good with explosives. S.T.A.R.S. is the Special Tactics and Rescue Service of the Raccoon City police.",
+   "page": 10
+  },
+  {
+   "chapter": "Raccoon City",
+   "heading": "Carlos Oliveira",
+   "kind": "characters",
+   "icon": "person",
+   "text": "Aged 21, from South America. A warm-hearted heavy weapons man in Umbrella's rescue force, the U.B.C.S., which is staffed by war criminals and exiled soldiers.",
+   "page": 11
+  },
+  {
+   "chapter": "Getting Started",
+   "heading": "New game",
+   "kind": "start",
+   "list": [
+    {
+     "name": "HARD MODE",
+     "text": "The tougher challenge.",
+     "icon": "skull"
+    },
+    {
+     "name": "EASY MODE",
+     "text": "A gentler game.",
+     "icon": "heart"
+    }
+   ],
+   "tip": "If your partner dies, the game is over too.",
+   "page": 12
+  },
+  {
+   "chapter": "Getting Started",
+   "heading": "Game config",
+   "kind": "screen",
+   "list": [
+    {
+     "name": "Button Config",
+     "text": "Three control layouts."
+    },
+    {
+     "name": "Vibration",
+     "text": "On or off."
+    },
+    {
+     "name": "Sound",
+     "text": "Stereo or mono, music and effects volume."
+    },
+    {
+     "name": "Monitor Tuning",
+     "text": "Screen brightness."
+    },
+    {
+     "name": "Reset",
+     "text": "Back to the Main Menu."
+    }
+   ],
+   "tip": "SELECT opens this menu during play.",
+   "page": 13
+  },
+  {
+   "chapter": "Moves",
+   "heading": "Basic actions",
+   "kind": "moves",
+   "list": [
+    {
+     "name": "Attack",
+     "text": "Hold R1 or R2, then press ✕. Up and down change your aim.",
+     "icon": "weapon"
+    },
+    {
+     "name": "Push",
+     "text": "Face the object and hold up.",
+     "icon": "box"
+    },
+    {
+     "name": "Climb on and off",
+     "text": "Face the object and press ✕."
+    },
+    {
+     "name": "Stairs",
+     "text": "Press up or down near them."
+    }
+   ],
+   "page": 14
+  },
+  {
+   "chapter": "Moves",
+   "heading": "Dodge",
+   "kind": "moves",
+   "text": "Press R1 or R2 at the moment an attack lands, or press ✕ while holding either one.",
+   "tip": "You can't dodge when badly hurt. It is easier in EASY MODE.",
+   "page": 15
+  },
+  {
+   "chapter": "Moves",
+   "heading": "Break free",
+   "kind": "moves",
+   "text": "When an enemy grabs you or you are falling, tap the directional buttons and the others quickly.",
+   "page": 15
+  },
+  {
+   "chapter": "Moves",
+   "heading": "Attack objects",
+   "kind": "moves",
+   "icon": "fire",
+   "text": "Drums and some other things in a room can be shot to hurt enemies nearby. R2 aims at them.",
+   "page": 15
+  },
+  {
+   "chapter": "Status Screen",
+   "heading": "Commands",
+   "kind": "screen",
+   "list": [
+    {
+     "name": "USE",
+     "text": "Use the chosen item.",
+     "icon": "potion"
+    },
+    {
+     "name": "COMBN",
+     "text": "Join it with another item.",
+     "icon": "herb"
+    },
+    {
+     "name": "CHECK",
+     "text": "Look closer, often for a clue.",
+     "icon": "star"
+    },
+    {
+     "name": "AUTO",
+     "text": "Switch a weapon between automatic and manual.",
+     "icon": "ammo"
+    },
+    {
+     "name": "FILE",
+     "text": "Read notes you found.",
+     "icon": "book"
+    },
+    {
+     "name": "MAP",
+     "text": "See where you have been.",
+     "icon": "map"
+    }
+   ],
+   "page": 16
+  },
+  {
+   "chapter": "Status Screen",
+   "heading": "Equip first",
+   "kind": "items",
+   "icon": "weapon",
+   "text": "Choose EQUIP on a weapon before you need it. Only one can be ready at a time.",
+   "page": 17
+  },
+  {
+   "chapter": "Status Screen",
+   "heading": "Item box",
+   "kind": "items",
+   "icon": "box",
+   "text": "You can carry only a few things. Leave the rest in an item box, which holds up to 64.",
+   "page": 18
+  },
+  {
+   "chapter": "Combining",
+   "heading": "Herbs and reloading",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Gun + its bullets",
+     "text": "Reloads it.",
+     "icon": "ammo"
+    },
+    {
+     "name": "Green + Red Herb",
+     "text": "Restores all health.",
+     "icon": "herb"
+    }
+   ],
+   "tip": "Other mixes have other effects, so try them.",
+   "page": 19
+  },
+  {
+   "chapter": "Combining",
+   "heading": "Making ammo",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Powder A + Reload Tool",
+     "text": "Handgun bullets.",
+     "icon": "ammo"
+    },
+    {
+     "name": "Powder B + Reload Tool",
+     "text": "Shotgun bullets.",
+     "icon": "ammo"
+    },
+    {
+     "name": "Powder A + Powder B",
+     "text": "Gun Powder C.",
+     "icon": "fire"
+    },
+    {
+     "name": "Powder C + Reload Tool",
+     "text": "Grenade bullets.",
+     "icon": "ammo"
+    }
+   ],
+   "tip": "The more you make, the better you get, and each batch grows.",
+   "page": 20
+  },
+  {
+   "chapter": "Exploring",
+   "heading": "Map and files",
+   "kind": "screen",
+   "icon": "map",
+   "text": "L2 opens the map. ✕ zooms outdoor maps and SELECT changes to another map you own. Notes you find are filed for you, and some hide hints.",
+   "page": 21
+  },
+  {
+   "chapter": "Exploring",
+   "heading": "Saving",
+   "kind": "saving",
+   "icon": "save",
+   "text": "Put an ink ribbon in a typewriter. Every save uses one ribbon, so spend them with care.",
+   "tip": "You need a Memory Card with one free block.",
+   "page": 22
+  },
+  {
+   "chapter": "Exploring",
+   "heading": "Live Selection",
+   "kind": "modes",
+   "text": "In moments of danger the game offers you a choice. Your pick changes the story.",
+   "tip": "Decide fast. Waiting can leave you worse off.",
+   "page": 23
+  },
+  {
+   "chapter": "Exploring",
+   "heading": "Partners",
+   "kind": "modes",
+   "icon": "person",
+   "text": "At times you play as your partner, with the same controls, or move together. Keep them alive.",
+   "page": 24
+  },
+  {
+   "chapter": "Exploring",
+   "heading": "Ranking",
+   "kind": "modes",
+   "icon": "star",
+   "text": "Finishing the game shows your time, how often you saved, and your grade.",
+   "page": 24
+  },
+  {
+   "chapter": "Can't Win?",
+   "heading": "Fighting",
+   "kind": "tips",
+   "list": [
+    {
+     "name": "Match the weapon",
+     "text": "Each enemy has one that suits it best.",
+     "icon": "weapon"
+    },
+    {
+     "name": "Look for blood",
+     "text": "It spreads once a zombie is really dead.",
+     "icon": "skull"
+    },
+    {
+     "name": "Use the room",
+     "text": "Shoot the drums.",
+     "icon": "fire"
+    },
+    {
+     "name": "Get away",
+     "text": "Dodge, turn quickly, or just run."
+    }
+   ],
+   "page": 25
+  },
+  {
+   "chapter": "Can't Win?",
+   "heading": "Weak or stuck",
+   "kind": "tips",
+   "icon": "herb",
+   "text": "Search every room for herbs and First Aid Spray. For puzzles, read the files and memos in each new place.",
+   "page": 25
+  }
+ ],
+ "related": [
+  {
+   "title": "Resident Evil",
+   "year": 1996,
+   "text": "Jill's first game, set in the mansion.",
+   "source": "https://strategywiki.org/wiki/Resident_Evil",
+   "id": "resident-evil-eu"
+  },
+  {
+   "title": "Resident Evil 2",
+   "year": 1998,
+   "text": "Same city and same outbreak, a day apart.",
+   "source": "https://strategywiki.org/wiki/Resident_Evil_2",
+   "id": "resident-evil-2-us"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 7
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 8
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 9
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 10
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 11
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 12
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 13
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 14
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 15
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 16
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 17
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 18
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 19
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 20
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 21
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 22
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 23
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 24
+  },
+  {
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 25
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 7,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "ocr-text",
+   "archive": "resident_evil_3_nemesis_english",
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 8,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 9,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 10,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 11,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 12,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 13,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 14,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 15,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 16,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 17,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 18,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 19,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 20,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 21,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 22,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 23,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 24,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_3_nemesis_english",
+   "page": 25,
+   "date": "2026-12-28"
+  }
+ ]
+}

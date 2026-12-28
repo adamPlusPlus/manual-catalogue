@@ -1,0 +1,132 @@
+{
+ "id": "mega-man-x5-us",
+ "title": "Mega Man X5",
+ "region": "US",
+ "manual": {
+  "archive": "mega_man_x5_english",
+  "pages": 15,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Directional buttons up"
+   ],
+   "does": "Climb a ladder, hold a rope"
+  },
+  {
+   "press": [
+    "Directional buttons down"
+   ],
+   "does": "Go down a ladder, crouch"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Jump"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Dash"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Fire the X-Buster",
+   "mode": "Mega Man"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Fire the X-Buster and a special weapon",
+   "mode": "Mega Man"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Slash with the Z-Saber",
+   "mode": "Zero"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Z-Saber and a special weapon",
+   "mode": "Zero"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Change special weapon"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Change special weapon"
+  },
+  {
+   "press": [
+    "L1 button",
+    "R1 button"
+   ],
+   "how": "together",
+   "does": "Back to the normal weapon"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Giga Attack"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Weapon select screen"
+  },
+  {
+   "press": [
+    "START button",
+    "SELECT button"
+   ],
+   "how": "together",
+   "does": "Reset the game"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "mega_man_x5_english",
+   "page": 2
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "mega_man_x5_english",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Mega_Man_X5/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

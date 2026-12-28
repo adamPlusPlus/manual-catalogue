@@ -1,0 +1,138 @@
+{
+ "id": "ape-escape-us",
+ "title": "Ape Escape",
+ "region": "US",
+ "serial": "SCUS-94423",
+ "manual": {
+  "archive": "Ape_Escape_1999_Sony_US_SCUS-94423",
+  "pages": 23,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Run; tilt slightly to walk"
+  },
+  {
+   "press": [
+    "L3 button"
+   ],
+   "how": "hold",
+   "does": "Crouch; push the stick to crawl"
+  },
+  {
+   "press": [
+    "Right stick"
+   ],
+   "does": "Use the gadget"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Jump"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Jump"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "how": "twice",
+   "does": "Double jump"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "how": "twice",
+   "does": "Double jump"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Choose a gadget"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Choose a gadget"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Choose a gadget"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Choose a gadget"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Free monkey cam, moved with the left stick"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Normal camera"
+  },
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Turn the camera"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Ape_Escape_1999_Sony_US_SCUS-94423",
+   "page": 5
+  },
+  {
+   "archive": "Ape_Escape_1999_Sony_US_SCUS-94423",
+   "page": 6
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Ape_Escape_1999_Sony_US_SCUS-94423",
+   "page": 5,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "Ape_Escape_1999_Sony_US_SCUS-94423",
+   "page": 6,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Ape_Escape/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

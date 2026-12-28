@@ -1,0 +1,130 @@
+{
+ "id": "g-police-eu",
+ "title": "G-Police",
+ "region": "EU",
+ "manual": {
+  "archive": "g-police_english",
+  "pages": 44,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Steer: up is nose down"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Fly forward; twice for the afterburner"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Reverse",
+   "mode": "Havoc and Venom"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Slow down",
+   "mode": "Corsair"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Primary weapon"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Secondary weapon"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Next secondary weapon"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Climb",
+   "mode": "Havoc and Venom"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Strafe left",
+   "mode": "Havoc and Venom"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Strafe right",
+   "mode": "Havoc and Venom"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Roll left",
+   "mode": "Corsair"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Roll right",
+   "mode": "Corsair"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Change view"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Menu"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "g-police_english",
+   "page": 8
+  },
+  {
+   "archive": "g-police_english",
+   "page": 9
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "g-police_english",
+   "page": 8,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "g-police_english",
+   "page": 9,
+   "date": "2026-12-28"
+  }
+ ]
+}

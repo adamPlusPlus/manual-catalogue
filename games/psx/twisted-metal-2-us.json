@@ -1,0 +1,129 @@
+{
+ "id": "twisted-metal-2-us",
+ "title": "Twisted Metal 2",
+ "region": "US",
+ "manual": {
+  "archive": "twisted_metal_2_english",
+  "pages": 17,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons up"
+   ],
+   "does": "Accelerate"
+  },
+  {
+   "press": [
+    "Directional buttons down"
+   ],
+   "does": "Reverse"
+  },
+  {
+   "press": [
+    "Directional buttons left/right"
+   ],
+   "does": "Steer"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Accelerate"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Brake"
+  },
+  {
+   "press": [
+    "✕ button",
+    "□ button"
+   ],
+   "does": "Tight turn"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Turbo"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Change weapon"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Change weapon"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Fire the chosen weapon"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Machine guns"
+  },
+  {
+   "press": [
+    "SELECT button",
+    "Directional buttons up/down"
+   ],
+   "does": "Change view"
+  },
+  {
+   "press": [
+    "SELECT button",
+    "Directional buttons left"
+   ],
+   "does": "Change the display"
+  },
+  {
+   "press": [
+    "SELECT button",
+    "Directional buttons right"
+   ],
+   "does": "Rear view mirror"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "twisted_metal_2_english",
+   "page": 2
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "twisted_metal_2_english",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Twisted_Metal_2/Controls",
+   "date": "2026-12-28"
+  }
+ ],
+ "note": "These are the STANDARD controls; the game has three other sets."
+}

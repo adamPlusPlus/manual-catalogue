@@ -1,0 +1,102 @@
+{
+ "id": "wipeout-xl-us",
+ "title": "Wipeout XL",
+ "region": "US",
+ "manual": {
+  "archive": "wipeout_xl_english",
+  "pages": 13,
+  "cover": 0,
+  "coverSide": "right",
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons left/right"
+   ],
+   "does": "Steer"
+  },
+  {
+   "press": [
+    "Directional buttons up"
+   ],
+   "does": "Nose down"
+  },
+  {
+   "press": [
+    "Directional buttons down"
+   ],
+   "does": "Nose up"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Thrust"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Use the weapon"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Discard the weapon"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Change view"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Left air brake"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Left air brake"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Right air brake"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Right air brake"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "wipeout_xl_english",
+   "page": 3
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "wipeout_xl_english",
+   "page": 3,
+   "date": "2026-12-28"
+  }
+ ]
+}

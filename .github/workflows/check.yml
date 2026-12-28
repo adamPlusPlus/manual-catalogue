@@ -1,0 +1,19 @@
+# Checks every change: each record's fields, buttons, sources and checks, and that v1 is built.
+name: Check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node --test scripts/build.test.js
+      - run: node scripts/build.js --check

@@ -1,0 +1,113 @@
+{
+ "id": "syphon-filter-us",
+ "title": "Syphon Filter",
+ "region": "US",
+ "serial": "SCUS-94240",
+ "manual": {
+  "archive": "Syphon_Filter_1999_Sony_US_SCUS-94240",
+  "pages": 32,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Fire"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Kneel; crouch-walk; climb down"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Roll"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Climb, use, reload"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Lock on; tap for the next target"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "how": "hold",
+   "does": "Aim by hand"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Strafe left; peek left"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Strafe right; peek right"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Next weapon; hold to choose with L2 and R2"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Syphon_Filter_1999_Sony_US_SCUS-94240",
+   "page": 3
+  },
+  {
+   "archive": "Syphon_Filter_1999_Sony_US_SCUS-94240",
+   "page": 4
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Syphon_Filter_1999_Sony_US_SCUS-94240",
+   "page": 3,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "Syphon_Filter_1999_Sony_US_SCUS-94240",
+   "page": 4,
+   "date": "2026-12-28"
+  }
+ ]
+}

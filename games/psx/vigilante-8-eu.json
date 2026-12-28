@@ -1,0 +1,107 @@
+{
+ "id": "vigilante-8-eu",
+ "title": "Vigilante 8",
+ "region": "EU",
+ "manual": {
+  "archive": "vigilante_8_english",
+  "pages": 28,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons up"
+   ],
+   "does": "Accelerate"
+  },
+  {
+   "press": [
+    "Directional buttons down"
+   ],
+   "does": "Reverse"
+  },
+  {
+   "press": [
+    "Directional buttons left/right"
+   ],
+   "does": "Steer"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Accelerate"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Brake; with left or right, handbrake turn"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Rear view"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Choose a target"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Previous weapon"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Next weapon"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Fire the chosen weapon"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Machine gun"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Change view"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "vigilante_8_english",
+   "page": 5
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "vigilante_8_english",
+   "page": 5,
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "wipeout-3-us",
+ "title": "Wipeout 3",
+ "region": "US",
+ "serial": "SLUS-00865",
+ "manual": {
+  "archive": "Wipeout_3_2000_Psygnosis_US_SLUS-00865",
+  "pages": 32,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Steer"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Steer"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Accelerate"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Fire"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Drop the weapon"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Change view"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Rear view"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Hyper-thrust"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Left airbrake"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Right airbrake"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Wipeout_3_2000_Psygnosis_US_SLUS-00865",
+   "page": 4
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Wipeout_3_2000_Psygnosis_US_SLUS-00865",
+   "page": 4,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Wipeout_3/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

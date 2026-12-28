@@ -1,0 +1,83 @@
+{
+ "id": "silent-bomber-us",
+ "title": "Silent Bomber",
+ "region": "US",
+ "manual": {
+  "archive": "silent_bomber_english",
+  "pages": 17,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Jump"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Set a bomb"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Set a liquid bomb"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Detonate"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Change liquid"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Change liquid"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Command menu"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "silent_bomber_english",
+   "page": 2
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "silent_bomber_english",
+   "page": 2,
+   "date": "2026-12-28"
+  }
+ ]
+}

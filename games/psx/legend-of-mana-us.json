@@ -1,0 +1,192 @@
+{
+ "id": "legend-of-mana-us",
+ "title": "Legend of Mana",
+ "region": "US",
+ "serial": "SLUS-01013",
+ "manual": {
+  "archive": "Legend_of_Mana_2001_Squaresoft_US_SLUS-01013",
+  "pages": 16,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Talk, inspect",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Run, with a direction",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Open the menu",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Open the menu",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Quick attack",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Power attack",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Ability",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Ability",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Special technique or magic",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Special technique or magic",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Special technique or magic",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Special technique or magic",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Confirm",
+   "mode": "Menu"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Cancel",
+   "mode": "Menu"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Change screen",
+   "mode": "Menu"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Change screen",
+   "mode": "Menu"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Choose an artifact",
+   "mode": "World map"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Show mana level",
+   "mode": "World map"
+  },
+  {
+   "press": [
+    "L1 button",
+    "L2 button",
+    "R1 button",
+    "R2 button",
+    "START button",
+    "SELECT button"
+   ],
+   "how": "together",
+   "does": "Reset the game"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "Legend_of_Mana_2001_Squaresoft_US_SLUS-01013",
+   "page": 2
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "Legend_of_Mana_2001_Squaresoft_US_SLUS-01013",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Legend_of_Mana/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

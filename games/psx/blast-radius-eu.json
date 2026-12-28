@@ -1,0 +1,113 @@
+{
+ "id": "blast-radius-eu",
+ "title": "Blast Radius",
+ "region": "EU",
+ "manual": {
+  "archive": "blast_radius_english",
+  "pages": 28,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Fly: up dives, down climbs"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Primary weapon"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Secondary weapon"
+  },
+  {
+   "press": [
+    "✕ button",
+    "○ button"
+   ],
+   "how": "together",
+   "does": "Charge the primary weapon"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Next secondary weapon"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Next ship on radar; hold to target the one ahead"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Accelerate"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Slow down"
+  },
+  {
+   "press": [
+    "L2 button",
+    "R2 button"
+   ],
+   "how": "together",
+   "does": "Turbo"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Roll counterclockwise"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Roll clockwise"
+  },
+  {
+   "press": [
+    "L1 button",
+    "R1 button"
+   ],
+   "how": "together",
+   "does": "Front or rear view"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "blast_radius_english",
+   "page": 8
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "blast_radius_english",
+   "page": 8,
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "id": "ace-combat-2-eu",
+ "title": "Ace Combat 2",
+ "region": "EU",
+ "manual": {
+  "archive": "ace_combat_2_english",
+  "pages": 27,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons up"
+   ],
+   "does": "Nose down"
+  },
+  {
+   "press": [
+    "Directional buttons down"
+   ],
+   "does": "Nose up"
+  },
+  {
+   "press": [
+    "Directional buttons left/right"
+   ],
+   "does": "Turn",
+   "mode": "Novice"
+  },
+  {
+   "press": [
+    "Directional buttons left/right"
+   ],
+   "does": "Roll",
+   "mode": "Expert"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Slow down"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Accelerate"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Yaw left",
+   "mode": "Expert"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Yaw right",
+   "mode": "Expert"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Fire missiles"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Fire machine guns"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Change target"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "how": "hold",
+   "does": "Ground map"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Change view"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "ace_combat_2_english",
+   "page": 6
+  },
+  {
+   "archive": "ace_combat_2_english",
+   "page": 7
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "ace_combat_2_english",
+   "page": 6,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "ace_combat_2_english",
+   "page": 7,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Ace_Combat_2/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "id": "final-fantasy-vii-eu",
+ "title": "Final Fantasy VII",
+ "region": "EU",
+ "manual": {
+  "archive": "final_fantasy_vii_english",
+  "pages": 23,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Talk, open, climb, confirm",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "how": "hold",
+   "does": "Run",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Menu",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Turn left",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Turn right",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Change view",
+   "mode": "World map"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Change view",
+   "mode": "World map"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Change the map",
+   "mode": "World map"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Show exits and your position",
+   "mode": "Field"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Confirm",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Next character",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "how": "hold",
+   "does": "Show barrier gauges",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "L1 button",
+    "R1 button"
+   ],
+   "how": "hold",
+   "does": "Run away",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Target cursor on or off",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Help window",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause",
+   "mode": "Battle"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Switch between Materia and Equip",
+   "mode": "Menu"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Cancel",
+   "mode": "Menu"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "final_fantasy_vii_english",
+   "page": 5
+  },
+  {
+   "archive": "final_fantasy_vii_english",
+   "page": 6
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "final_fantasy_vii_english",
+   "page": 5,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "final_fantasy_vii_english",
+   "page": 6,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Final_Fantasy_VII/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

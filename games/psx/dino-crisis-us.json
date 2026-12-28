@@ -1,0 +1,668 @@
+{
+ "id": "dino-crisis-us",
+ "title": "Dino Crisis",
+ "region": "US",
+ "manual": {
+  "archive": "dino_crisis_english",
+  "pages": 24,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "palette": {
+  "paper": "#ece6ea",
+  "panel": "#ffffff",
+  "ink": "#1e1d1d",
+  "accent": "#c2201e",
+  "accent2": "#615a61"
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons up"
+   ],
+   "does": "Move forward, push",
+   "short": "Forward, push"
+  },
+  {
+   "press": [
+    "Directional buttons down"
+   ],
+   "does": "Move backward"
+  },
+  {
+   "press": [
+    "Directional buttons left/right"
+   ],
+   "does": "Turn"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Action"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "how": "hold",
+   "does": "Draw the weapon",
+   "short": "Draw weapon"
+  },
+  {
+   "press": [
+    "R1 button",
+    "✕ button"
+   ],
+   "does": "Fire"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Run"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Change target"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Quick 180 degree turn",
+   "short": "Quick turn"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Inventory"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Cancel, close"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Options"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sections": [
+  {
+   "chapter": "The Mission",
+   "heading": "A dead man lives",
+   "kind": "story",
+   "text": "Three years ago Dr. Edward Kirk was believed killed in a blast during his work on Third Energy, a clean power source whose funding had ended. This year an agent on Ibis Island sent word that he is alive and running research at a military base in the Borginia Republic. Regina and her team are sent to bring him back.",
+   "page": 7
+  },
+  {
+   "chapter": "The Mission",
+   "heading": "People",
+   "kind": "characters",
+   "list": [
+    {
+     "name": "Regina",
+     "text": "Weapons specialist who rebuilds guns for fun. Quick, quiet and level-headed.",
+     "icon": "person"
+    },
+    {
+     "name": "Dr. Kirk",
+     "text": "Young energy expert who cares about his research and nothing else.",
+     "icon": "person"
+    }
+   ],
+   "page": 19
+  },
+  {
+   "chapter": "The Mission",
+   "heading": "The team",
+   "kind": "characters",
+   "list": [
+    {
+     "name": "Gail",
+     "text": "Veteran with cold judgment. A mission is a chess game to him, and people are pieces.",
+     "icon": "person"
+    },
+    {
+     "name": "Rick",
+     "text": "Computers, medicine and heavy vehicles. He puts his teammates first.",
+     "icon": "person"
+    }
+   ],
+   "page": 20
+  },
+  {
+   "chapter": "Getting Started",
+   "heading": "New game",
+   "kind": "start",
+   "text": "Press START at the title, pick NEW GAME, then EASY or NORMAL.",
+   "page": 5
+  },
+  {
+   "chapter": "Getting Started",
+   "heading": "Options",
+   "kind": "screen",
+   "list": [
+    {
+     "name": "KEY CONFIG",
+     "text": "Three button layouts, and vibration on or off."
+    },
+    {
+     "name": "SOUND",
+     "text": "Stereo or mono, with separate music and effects volume."
+    },
+    {
+     "name": "MONITOR TUNING",
+     "text": "Screen brightness."
+    },
+    {
+     "name": "RESET",
+     "text": "Put every setting back."
+    }
+   ],
+   "page": 5
+  },
+  {
+   "chapter": "Getting Started",
+   "heading": "Saving",
+   "kind": "saving",
+   "icon": "save",
+   "text": "The game offers to save as you leave certain rooms. To carry on later, choose LOAD GAME on the Game Mode menu.",
+   "tip": "Nothing is kept without a Memory Card.",
+   "page": 6
+  },
+  {
+   "chapter": "Regina's Moves",
+   "heading": "Weapon ready",
+   "kind": "moves",
+   "icon": "weapon",
+   "text": "Hold R1 to draw. She can still walk and turn while aiming.",
+   "page": 8
+  },
+  {
+   "chapter": "Regina's Moves",
+   "heading": "Quick turn",
+   "kind": "moves",
+   "text": "R2 spins her to face the other way, which helps when something is chasing her.",
+   "tip": "It doesn't work while she is walking or aiming.",
+   "page": 8
+  },
+  {
+   "chapter": "Regina's Moves",
+   "heading": "Push and climb",
+   "kind": "moves",
+   "icon": "box",
+   "text": "Face a loose object and keep pressing up to push it. The Action button opens doors and takes her up or down stairs, ladders and vents.",
+   "page": 8
+  },
+  {
+   "chapter": "Inventory",
+   "heading": "Four menus",
+   "kind": "screen",
+   "list": [
+    {
+     "name": "ITEM",
+     "text": "Use, check or sort what she carries.",
+     "icon": "potion"
+    },
+    {
+     "name": "EQUIP",
+     "text": "Ready a weapon and its bullets.",
+     "icon": "weapon"
+    },
+    {
+     "name": "MAP",
+     "text": "See the floor plan.",
+     "icon": "map"
+    },
+    {
+     "name": "MIX",
+     "text": "Join two supplies into something better.",
+     "icon": "herb"
+    }
+   ],
+   "tip": "Supplies take up limited space. Keys and puzzle items never do.",
+   "page": 9
+  },
+  {
+   "chapter": "Inventory",
+   "heading": "Weapons",
+   "kind": "items",
+   "icon": "ammo",
+   "text": "A weapon you pick up is not ready to fire. Open EQUIP, choose the weapon, then choose its ammunition.",
+   "page": 11
+  },
+  {
+   "chapter": "Inventory",
+   "heading": "Mixing",
+   "kind": "items",
+   "icon": "herb",
+   "text": "MIX joins two supplies. A hemostat with a multiplier, for one, gives you twice as many hemostats.",
+   "page": 10
+  },
+  {
+   "chapter": "Inventory",
+   "heading": "Medicine",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Med Pak",
+     "text": "Heals injuries.",
+     "icon": "heart"
+    },
+    {
+     "name": "Hemostat",
+     "text": "Stops bleeding.",
+     "icon": "potion"
+    }
+   ],
+   "page": 12
+  },
+  {
+   "chapter": "Finding Your Way",
+   "heading": "Reading the map",
+   "kind": "screen",
+   "list": [
+    {
+     "name": "Blue room",
+     "text": "Where Regina is.",
+     "icon": "person"
+    },
+    {
+     "name": "Red room",
+     "text": "Where she needs to go.",
+     "icon": "star"
+    },
+    {
+     "name": "Compass pointer",
+     "text": "The way she is heading.",
+     "icon": "map"
+    },
+    {
+     "name": "Red spaces",
+     "text": "Locked doors.",
+     "icon": "door"
+    },
+    {
+     "name": "S",
+     "text": "Save point.",
+     "icon": "save"
+    }
+   ],
+   "page": 13
+  },
+  {
+   "chapter": "Finding Your Way",
+   "heading": "Emergency boxes",
+   "kind": "items",
+   "icon": "box",
+   "text": "Red, green and yellow boxes hold medical supplies and can store your own. Plugs open them, and the colour decides how many you need. ACCESS reaches the other open boxes of the same colour.",
+   "page": 14
+  },
+  {
+   "chapter": "Finding Your Way",
+   "heading": "D.D.K. doors",
+   "kind": "places",
+   "icon": "door",
+   "text": "These doors need a digital disc key: one code disc and one input disc. Work out the code, enter the answer, and the door unlocks.",
+   "page": 15
+  },
+  {
+   "chapter": "Danger",
+   "heading": "Lost weapon",
+   "kind": "other",
+   "icon": "weapon",
+   "text": "An attack can knock the weapon out of her hand. A blue arrow marks where it fell.",
+   "page": 16
+  },
+  {
+   "chapter": "Danger",
+   "heading": "Force fields",
+   "kind": "other",
+   "icon": "light",
+   "text": "Red beams close off passages. Turn them on or off at a control switch.",
+   "page": 16
+  },
+  {
+   "chapter": "Danger",
+   "heading": "DANGER on screen",
+   "kind": "moves",
+   "icon": "skull",
+   "text": "Tap every button except START and SELECT, as fast as you can. Speed decides whether she lives.",
+   "page": 16
+  },
+  {
+   "chapter": "Danger",
+   "heading": "Reading her wounds",
+   "kind": "other",
+   "icon": "heart",
+   "text": "The worse she moves, the worse she is hurt. A trail of blood means she is bleeding and will keep getting weaker.",
+   "tip": "Med paks treat wounds. Only something that stops bleeding ends the trail.",
+   "page": 17
+  },
+  {
+   "chapter": "Danger",
+   "heading": "Game over",
+   "kind": "other",
+   "icon": "skull",
+   "text": "You can continue up to five times, each time in the room where she died.",
+   "page": 18
+  },
+  {
+   "chapter": "Arsenal",
+   "heading": "Guns",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Glock 34",
+     "text": "Handgun firing 9mm Parabellum rounds.",
+     "icon": "weapon"
+    },
+    {
+     "name": "Glock 35",
+     "text": "Modified handgun, 9mm or the stronger 40S&W.",
+     "icon": "weapon"
+    },
+    {
+     "name": "Shotgun PA3",
+     "text": "Pump-action, made by L. Franchi.",
+     "icon": "weapon"
+    },
+    {
+     "name": "Anesthetic darts",
+     "text": "Fired from a shotgun. They put a dinosaur to sleep for a while.",
+     "icon": "ammo"
+    }
+   ],
+   "page": 21
+  },
+  {
+   "chapter": "Hints",
+   "heading": "In a fight",
+   "kind": "tips",
+   "text": "Handguns are easy to use but weak; shotguns hit hard and kick back. Keep furniture between you and the enemy.",
+   "tip": "Some dinosaurs can open doors.",
+   "page": 22
+  },
+  {
+   "chapter": "Hints",
+   "heading": "Stuck?",
+   "kind": "tips",
+   "icon": "book",
+   "text": "Push shelves and boxes to see what they hide, and check your files again for clues.",
+   "page": 23
+  },
+  {
+   "chapter": "Hints",
+   "heading": "Sizes matter",
+   "kind": "tips",
+   "list": [
+    {
+     "name": "Large med pak",
+     "text": "Heals fully and stops bleeding.",
+     "icon": "heart"
+    },
+    {
+     "name": "Medium med pak",
+     "text": "Heals fully.",
+     "icon": "heart"
+    },
+    {
+     "name": "Small med pak",
+     "text": "Heals a little.",
+     "icon": "heart"
+    },
+    {
+     "name": "Large dart",
+     "text": "One shot that works for longer.",
+     "icon": "ammo"
+    },
+    {
+     "name": "Small dart",
+     "text": "Gives several shots.",
+     "icon": "ammo"
+    }
+   ],
+   "page": 23
+  }
+ ],
+ "related": [
+  {
+   "title": "Dino Crisis 2",
+   "year": 2000,
+   "text": "Regina returns with Dylan Morton, and the action is much faster.",
+   "source": "https://en.wikipedia.org/wiki/Dino_Crisis_2"
+  },
+  {
+   "title": "Resident Evil 3: Nemesis",
+   "year": 1999,
+   "text": "Capcom's other survival horror game that year.",
+   "source": "https://strategywiki.org/wiki/Resident_Evil_3:_Nemesis",
+   "id": "resident-evil-3-nemesis-us"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "dino_crisis_english",
+   "page": 4
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 5
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 6
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 7
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 8
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 9
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 10
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 11
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 12
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 13
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 14
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 15
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 16
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 17
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 18
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 19
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 20
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 21
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 22
+  },
+  {
+   "archive": "dino_crisis_english",
+   "page": 23
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 4,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "ocr-text",
+   "archive": "dino_crisis_english",
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 5,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 6,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 7,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 8,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 9,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 10,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 11,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 12,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 13,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 14,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 15,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 16,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 17,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 18,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 19,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 20,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 21,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 22,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "dino_crisis_english",
+   "page": 23,
+   "date": "2026-12-28"
+  }
+ ]
+}

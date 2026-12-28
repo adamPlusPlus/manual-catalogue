@@ -1,0 +1,139 @@
+{
+ "id": "ace-combat-3-electrosphere-eu",
+ "title": "Ace Combat 3: Electrosphere",
+ "region": "EU",
+ "manual": {
+  "archive": "ace_combat_3_electrosphere_english",
+  "pages": 27,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Fly: up is nose down, down is nose up"
+  },
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Look around"
+  },
+  {
+   "press": [
+    "Right stick"
+   ],
+   "does": "Look around"
+  },
+  {
+   "press": [
+    "R3 button"
+   ],
+   "does": "Rear view"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Slow down"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Accelerate"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Yaw left"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Yaw right"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Fire missiles"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Fire machine gun"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Change target; hold to look at it"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Radar view"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Change view; hold for level flight"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "ace_combat_3_electrosphere_english",
+   "page": 10
+  },
+  {
+   "archive": "ace_combat_3_electrosphere_english",
+   "page": 11
+  },
+  {
+   "archive": "ace_combat_3_electrosphere_english",
+   "page": 12
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "ace_combat_3_electrosphere_english",
+   "page": 10,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "ace_combat_3_electrosphere_english",
+   "page": 11,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "ace_combat_3_electrosphere_english",
+   "page": 12,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Ace_Combat_3:_Electrosphere/Controls",
+   "date": "2026-12-28"
+  }
+ ],
+ "note": "With an analog controller. With a digital one, the directional buttons fly the plane."
+}

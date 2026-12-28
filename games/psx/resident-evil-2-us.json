@@ -1,0 +1,128 @@
+{
+ "id": "resident-evil-2-us",
+ "title": "Resident Evil 2",
+ "region": "US",
+ "manual": {
+  "archive": "resident_evil_2-2_english",
+  "pages": 11,
+  "cover": 0,
+  "coverSide": "right",
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons up"
+   ],
+   "does": "Walk forward, push"
+  },
+  {
+   "press": [
+    "Directional buttons down"
+   ],
+   "does": "Walk backward"
+  },
+  {
+   "press": [
+    "Directional buttons left/right"
+   ],
+   "does": "Turn"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Move"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Action, open doors, check"
+  },
+  {
+   "press": [
+    "□ button",
+    "Directional buttons up"
+   ],
+   "how": "hold",
+   "does": "Run"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "how": "hold",
+   "does": "Draw the weapon"
+  },
+  {
+   "press": [
+    "R1 button",
+    "✕ button"
+   ],
+   "does": "Fire"
+  },
+  {
+   "press": [
+    "R1 button",
+    "L1 button"
+   ],
+   "does": "Change target"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Status screen"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "Cancel"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Options"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "resident_evil_2-2_english",
+   "page": 2
+  },
+  {
+   "archive": "resident_evil_2-2_english",
+   "page": 3
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_2-2_english",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "resident_evil_2-2_english",
+   "page": 3,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Resident_Evil_2/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}

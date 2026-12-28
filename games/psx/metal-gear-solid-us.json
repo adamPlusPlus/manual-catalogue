@@ -1,0 +1,130 @@
+{
+ "id": "metal-gear-solid-us",
+ "title": "Metal Gear Solid",
+ "region": "US",
+ "manual": {
+  "archive": "metal_gear_solid_english",
+  "pages": 60,
+  "cover": 0,
+  "lang": [
+   "en"
+  ]
+ },
+ "controls": [
+  {
+   "press": [
+    "Directional buttons"
+   ],
+   "does": "Run; look around in first person view"
+  },
+  {
+   "press": [
+    "Left stick"
+   ],
+   "does": "Run; look around in first person view"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Crouch; then move to crawl"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Punch, kick, action; tap a wall with your back to it"
+  },
+  {
+   "press": [
+    "□ button"
+   ],
+   "does": "Use the weapon; without one, throw or choke"
+  },
+  {
+   "press": [
+    "△ button"
+   ],
+   "does": "First person view"
+  },
+  {
+   "press": [
+    "L1 button"
+   ],
+   "does": "Quick change item"
+  },
+  {
+   "press": [
+    "R1 button"
+   ],
+   "does": "Quick change weapon"
+  },
+  {
+   "press": [
+    "L2 button"
+   ],
+   "does": "Equip item"
+  },
+  {
+   "press": [
+    "R2 button"
+   ],
+   "does": "Equip weapon"
+  },
+  {
+   "press": [
+    "SELECT button"
+   ],
+   "does": "Codec"
+  },
+  {
+   "press": [
+    "START button"
+   ],
+   "does": "Pause"
+  },
+  {
+   "press": [
+    "○ button"
+   ],
+   "does": "Select",
+   "mode": "Menu"
+  },
+  {
+   "press": [
+    "✕ button"
+   ],
+   "does": "Cancel",
+   "mode": "Menu"
+  }
+ ],
+ "sources": [
+  {
+   "archive": "metal_gear_solid_english",
+   "page": 6
+  },
+  {
+   "archive": "metal_gear_solid_english",
+   "page": 7
+  }
+ ],
+ "checks": [
+  {
+   "method": "page-picture",
+   "archive": "metal_gear_solid_english",
+   "page": 6,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "metal_gear_solid_english",
+   "page": 7,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "second-source",
+   "url": "https://strategywiki.org/wiki/Metal_Gear_Solid/Controls",
+   "date": "2026-12-28"
+  }
+ ]
+}
