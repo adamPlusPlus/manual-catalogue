@@ -1,13 +1,13 @@
 {
  "format": 1,
- "version": 6,
+ "version": 7,
  "updatedAt": "2026-12-28",
  "files": {
   "gba": {
    "path": "gba.json",
-   "version": 4,
-   "sha256": "83698d05303ad0ff9e7766b7116a0968a61ad0f719d8e2700cf8519ddbbef4e3",
-   "bytes": 41025,
+   "version": 5,
+   "sha256": "62fb8001ba956a76aab3e06fbbb78bf01d993572cd61646b71c263fced73bdbd",
+   "bytes": 41068,
    "count": 10
   },
   "ps2": {

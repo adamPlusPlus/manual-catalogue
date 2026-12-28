@@ -299,7 +299,7 @@
      "text": "Each holds 100 more.",
      "icon": "heart",
      "at": [
-      0.18,
+      0.13,
       0.1
      ]
     },
@@ -478,15 +478,18 @@
    "list": [
     {
      "name": "Morph Ball",
-     "text": "Rolls through small gaps."
+     "text": "Rolls through small gaps.",
+     "icon": "person"
     },
     {
      "name": "Hi-Jump and Jump Ball",
-     "text": "Jump higher, even as a ball."
+     "text": "Jump higher, even as a ball.",
+     "icon": "air"
     },
     {
      "name": "Speed Booster",
-     "text": "Run far enough and smash through."
+     "text": "Run far enough and smash through.",
+     "icon": "star"
     },
     {
      "name": "Space Jump",
