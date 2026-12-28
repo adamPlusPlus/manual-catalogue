@@ -19,31 +19,42 @@
    "it"
   ]
  },
+ "palette": {
+  "paper": "#dfebf3",
+  "panel": "#fafcfc",
+  "ink": "#12202e",
+  "accent": "#135c9f",
+  "accent2": "#b02a2a"
+ },
  "controls": [
   {
    "press": [
     "+ Control Pad left/right"
    ],
-   "does": "Move; keep holding to dash"
+   "does": "Move; keep holding to dash",
+   "short": "Move, dash"
   },
   {
    "press": [
     "+ Control Pad up"
    ],
-   "does": "Aim straight up, climb a ladder, leave Morph Ball"
+   "does": "Aim straight up, climb a ladder, leave Morph Ball",
+   "short": "Aim up, climb"
   },
   {
    "press": [
     "+ Control Pad down"
    ],
-   "does": "Crouch, climb down a ladder"
+   "does": "Crouch, climb down a ladder",
+   "short": "Crouch, climb down"
   },
   {
    "press": [
     "+ Control Pad down"
    ],
    "how": "twice",
-   "does": "Curl into Morph Ball"
+   "does": "Curl into Morph Ball",
+   "short": "Morph Ball"
   },
   {
    "press": [
@@ -75,7 +86,8 @@
     "B Button"
    ],
    "how": "hold",
-   "does": "Charge Beam: let go to fire"
+   "does": "Charge Beam: let go to fire",
+   "short": "Charge Beam"
   },
   {
    "press": [
@@ -177,22 +189,607 @@
  ],
  "sections": [
   {
-   "heading": "Abilities to find",
-   "kind": "items",
-   "text": "Speed Booster, Morph Ball and Charge Beam are lost at the start and must be recovered. Missiles, bombs and Power Bombs come as data downloads.",
-   "page": 4
+   "chapter": "Metroids",
+   "heading": "The last hatchling",
+   "kind": "story",
+   "text": "On planet SR388 Samus wiped out the Metroids, all but one. It hatched in front of her and took her for its mother. Later it died saving her from Mother Brain, and with it went the last Metroid.",
+   "page": 2
   },
   {
-   "heading": "X Parasites",
+   "chapter": "Samus's Journal",
+   "heading": "Infected",
+   "kind": "story",
+   "text": "Samus went back to SR388 as a guard for the scientists of Biologic Space Labs. Something unknown touched her there. She blacked out in flight and her ship was lost, though a pod carried her clear.",
+   "page": 3
+  },
+  {
+   "chapter": "Samus's Journal",
+   "heading": "Saved again",
+   "kind": "story",
+   "icon": "heart",
+   "text": "Surgeons had to cut away parts of her Power Suit. Her odds were under one per cent, until a vaccine made from that hatchling's cells cured her in moments. Then the space station where the suit parts were sent called for help.",
+   "page": 3
+  },
+  {
+   "chapter": "X Parasites",
+   "heading": "What they are",
    "kind": "enemies",
-   "text": "The X copy the creatures they infect. Beat a host, then touch the X that floats out of it to win back energy and missiles.",
+   "icon": "skull",
+   "text": "The X come from SR388, where Metroids hunted them. With the Metroids gone, they spread. An X takes over a creature's body, then copies its shape and its habits.",
    "page": 4
   },
   {
-   "heading": "Saving",
-   "kind": "saving",
-   "text": "A game can be saved only in a Save Room, and play resumes from the last one used.",
+   "chapter": "X Parasites",
+   "heading": "Absorb them",
+   "kind": "enemies",
+   "icon": "heart",
+   "text": "Beat an infected creature and the X floats out. Touch it to win back energy and missiles. The vaccine made this possible.",
+   "tip": "They sense the Metroid in Samus and won't stop attacking.",
+   "page": 4
+  },
+  {
+   "chapter": "Samus's Actions",
+   "heading": "Jumping",
+   "kind": "moves",
+   "text": "Jump while moving to spin. With the Charge Beam, a charged spin jump hurts some enemies.",
    "page": 5
+  },
+  {
+   "chapter": "Samus's Actions",
+   "heading": "Ledges and ladders",
+   "kind": "moves",
+   "text": "Jump toward a ledge or a ladder and she grabs it. On a ladder she can still aim and shoot. To let go, choose a direction and jump.",
+   "page": 5
+  },
+  {
+   "chapter": "Samus's Actions",
+   "heading": "Narrow gaps",
+   "kind": "moves",
+   "text": "Press down twice to become a Morph Ball. If the gap is up high, hang from its edge and press up once to roll in.",
+   "tip": "You have to win the Morph Ball back first.",
+   "page": 5
+  },
+  {
+   "chapter": "Starting and Saving",
+   "heading": "New game",
+   "kind": "start",
+   "text": "Choose a language, press START GAME, and pick one of three files.",
+   "page": 5
+  },
+  {
+   "chapter": "Starting and Saving",
+   "heading": "Save Rooms",
+   "kind": "saving",
+   "icon": "save",
+   "text": "You can save only in a Save Room. Stand on the Save Station and choose YES.",
+   "tip": "If the power goes off, you start again from your last save.",
+   "page": 5
+  },
+  {
+   "chapter": "Starting and Saving",
+   "heading": "Copy or erase",
+   "kind": "saving",
+   "text": "Both are on the Samus Data Screen. To erase all three files, hold L and R while you turn the power on.",
+   "page": 6
+  },
+  {
+   "chapter": "Starting and Saving",
+   "heading": "Navigation Rooms",
+   "kind": "places",
+   "icon": "map",
+   "text": "Your ship's computer gives you orders here. Its short, logical way of talking reminds Samus of Adam Malkovich, who was once her commander, so she named it Adam.",
+   "page": 6
+  },
+  {
+   "chapter": "The Game Screen",
+   "heading": "What you see",
+   "kind": "screen",
+   "list": [
+    {
+     "name": "Energy",
+     "text": "At zero, with no full tanks left, the game is over.",
+     "icon": "heart",
+     "at": [
+      0.07,
+      0.1
+     ]
+    },
+    {
+     "name": "Energy tanks",
+     "text": "Each holds 100 more.",
+     "icon": "heart",
+     "at": [
+      0.18,
+      0.1
+     ]
+    },
+    {
+     "name": "Missiles",
+     "text": "How many you can still fire.",
+     "icon": "ammo",
+     "at": [
+      0.31,
+      0.08
+     ]
+    },
+    {
+     "name": "Power Bombs",
+     "text": "How many you have left.",
+     "icon": "fire",
+     "at": [
+      0.38,
+      0.08
+     ]
+    },
+    {
+     "name": "Map",
+     "text": "The rooms around you.",
+     "icon": "map",
+     "at": [
+      0.94,
+      0.1
+     ]
+    }
+   ],
+   "page": 7
+  },
+  {
+   "chapter": "The Map Screen",
+   "heading": "Reading the map",
+   "kind": "screen",
+   "icon": "map",
+   "text": "START pauses the game and opens the map. Places you have been are pink. Press A to see your objective.",
+   "tip": "Green areas are hidden ones, and they often hold secrets.",
+   "page": 7
+  },
+  {
+   "chapter": "The Map Screen",
+   "heading": "Rooms to look for",
+   "kind": "places",
+   "list": [
+    {
+     "name": "Navigation Room",
+     "text": "Orders from the computer.",
+     "icon": "person"
+    },
+    {
+     "name": "Save Station",
+     "text": "Saves your game.",
+     "icon": "save"
+    },
+    {
+     "name": "Data Room",
+     "text": "Downloads a new ability.",
+     "icon": "star"
+    }
+   ],
+   "page": 7
+  },
+  {
+   "chapter": "The Map Screen",
+   "heading": "More on the map",
+   "kind": "places",
+   "list": [
+    {
+     "name": "Recharge Station",
+     "text": "Refills energy and missiles.",
+     "icon": "heart"
+    },
+    {
+     "name": "Elevator",
+     "text": "Press up or down to ride."
+    },
+    {
+     "name": "Found and remaining items",
+     "text": "Two different marks show what you have missed.",
+     "icon": "gem"
+    }
+   ],
+   "tip": "Press R on the map to see your abilities.",
+   "page": 8
+  },
+  {
+   "chapter": "The Map Screen",
+   "heading": "Sleep Mode",
+   "kind": "other",
+   "text": "Press L on the map to save battery during a short break. L, R and SELECT together wake the game.",
+   "tip": "Sleep Mode isn't a save. If the battery dies, you go back to your last one.",
+   "page": 8
+  },
+  {
+   "chapter": "Biologic Space Labs",
+   "heading": "Decks",
+   "kind": "places",
+   "list": [
+    {
+     "name": "Docking Bays",
+     "text": "Where Samus arrives and leaves her ship."
+    },
+    {
+     "name": "Main Deck",
+     "text": "Elevators and storage."
+    },
+    {
+     "name": "Also on board",
+     "text": "Operations Deck, Habitation Deck, Reactor Silo."
+    }
+   ],
+   "page": 9
+  },
+  {
+   "chapter": "Biologic Space Labs",
+   "heading": "The six sectors",
+   "kind": "places",
+   "list": [
+    {
+     "name": "Sector 1 (SRX)",
+     "text": "A copy of SR388.",
+     "icon": "star"
+    },
+    {
+     "name": "Sector 2 (TRO)",
+     "text": "Humid, for creatures that like it damp.",
+     "icon": "herb"
+    },
+    {
+     "name": "Sector 3 (PYR)",
+     "text": "Extreme heat.",
+     "icon": "fire"
+    },
+    {
+     "name": "Sector 4 (AQA)",
+     "text": "Sea life.",
+     "icon": "water"
+    },
+    {
+     "name": "Sector 5 (ARC)",
+     "text": "Extreme cold.",
+     "icon": "air"
+    },
+    {
+     "name": "Sector 6 (NOC)",
+     "text": "Creatures of the night.",
+     "icon": "dark"
+    }
+   ],
+   "page": 9
+  },
+  {
+   "chapter": "Samus's Abilities",
+   "heading": "Winning them back",
+   "kind": "items",
+   "icon": "star",
+   "text": "The surgery cost her almost every ability. Download new data as headquarters sends it, or absorb a Core-X.",
+   "page": 9
+  },
+  {
+   "chapter": "Samus's Abilities",
+   "heading": "Core-X",
+   "kind": "enemies",
+   "icon": "skull",
+   "text": "A giant X inside a thorny shell. Break the shell with something strong, such as a missile, then absorb the core.",
+   "tip": "Low on energy? A Core-X lets smaller X go when you shoot it.",
+   "page": 9
+  },
+  {
+   "chapter": "Samus's Abilities",
+   "heading": "Special abilities",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Morph Ball",
+     "text": "Rolls through small gaps."
+    },
+    {
+     "name": "Hi-Jump and Jump Ball",
+     "text": "Jump higher, even as a ball."
+    },
+    {
+     "name": "Speed Booster",
+     "text": "Run far enough and smash through."
+    },
+    {
+     "name": "Space Jump",
+     "text": "Spin jump again and again in the air.",
+     "icon": "air"
+    },
+    {
+     "name": "Screw Attack",
+     "text": "Spin jumps hurt what they hit.",
+     "icon": "weapon"
+    }
+   ],
+   "tip": "Underwater, the last three need the Gravity Suit.",
+   "page": 10
+  },
+  {
+   "chapter": "Samus's Abilities",
+   "heading": "Bombs",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Bomb",
+     "text": "Never runs out. Breaks some walls and floors.",
+     "icon": "fire"
+    },
+    {
+     "name": "Power Bomb",
+     "text": "Blasts the whole screen.",
+     "icon": "fire"
+    }
+   ],
+   "page": 10
+  },
+  {
+   "chapter": "Samus's Abilities",
+   "heading": "Beams",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Normal",
+     "text": "What you start with.",
+     "icon": "light"
+    },
+    {
+     "name": "Charge",
+     "text": "Hold B for a stronger shot.",
+     "icon": "light"
+    },
+    {
+     "name": "Wide",
+     "text": "Three beams at once.",
+     "icon": "light"
+    },
+    {
+     "name": "Plasma",
+     "text": "Goes through enemies.",
+     "icon": "light"
+    },
+    {
+     "name": "Wave",
+     "text": "Goes through obstacles.",
+     "icon": "light"
+    }
+   ],
+   "page": 10
+  },
+  {
+   "chapter": "Samus's Abilities",
+   "heading": "Missiles",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Normal",
+     "text": "Your first download.",
+     "icon": "ammo"
+    },
+    {
+     "name": "Super",
+     "text": "Hits harder.",
+     "icon": "ammo"
+    },
+    {
+     "name": "Ice",
+     "text": "Freezes enemies so you can stand on them.",
+     "icon": "water"
+    },
+    {
+     "name": "Diffusion",
+     "text": "Hold R to charge, for a blast all around.",
+     "icon": "ammo"
+    }
+   ],
+   "page": 10
+  },
+  {
+   "chapter": "Samus's Abilities",
+   "heading": "Suits",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Fusion Suit",
+     "text": "The one she starts with.",
+     "icon": "shield"
+    },
+    {
+     "name": "Varia Suit",
+     "text": "Less damage, and safe in heat and cold.",
+     "icon": "shield"
+    },
+    {
+     "name": "Gravity Suit",
+     "text": "Even less damage, free movement in water, safe in lava.",
+     "icon": "shield"
+    }
+   ],
+   "page": 11
+  },
+  {
+   "chapter": "Items",
+   "heading": "Hidden tanks",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Energy Tank",
+     "text": "One more tank, and all of them refilled.",
+     "icon": "heart"
+    },
+    {
+     "name": "Missile Tank",
+     "text": "Carry more missiles.",
+     "icon": "ammo"
+    },
+    {
+     "name": "Power Bomb Tank",
+     "text": "Carry more Power Bombs.",
+     "icon": "fire"
+    }
+   ],
+   "page": 11
+  },
+  {
+   "chapter": "Special Blocks",
+   "heading": "How to break them",
+   "kind": "places",
+   "list": [
+    {
+     "name": "Fake Block",
+     "text": "Bombs or beams. Some look like plain wall.",
+     "icon": "box"
+    },
+    {
+     "name": "Pit Block",
+     "text": "Falls apart under your feet.",
+     "icon": "trap"
+    },
+    {
+     "name": "Missile Block",
+     "text": "Missiles.",
+     "icon": "ammo"
+    },
+    {
+     "name": "Boost Block",
+     "text": "Speed Booster.",
+     "icon": "air"
+    },
+    {
+     "name": "Bomb Block",
+     "text": "Bombs only.",
+     "icon": "fire"
+    },
+    {
+     "name": "Power Bomb Block",
+     "text": "Power Bombs.",
+     "icon": "fire"
+    },
+    {
+     "name": "Screw Attack Block",
+     "text": "Screw Attack.",
+     "icon": "weapon"
+    }
+   ],
+   "tip": "For Boost Blocks, start running in the room before.",
+   "page": 11
+  },
+  {
+   "chapter": "Hatches",
+   "heading": "Security levels",
+   "kind": "places",
+   "text": "Shoot a hatch to open it. Higher levels must be unlocked first.",
+   "list": [
+    {
+     "name": "Gray",
+     "text": "Level 0",
+     "icon": "door"
+    },
+    {
+     "name": "Blue",
+     "text": "Level 1",
+     "icon": "door"
+    },
+    {
+     "name": "Green",
+     "text": "Level 2",
+     "icon": "door"
+    },
+    {
+     "name": "Yellow",
+     "text": "Level 3",
+     "icon": "door"
+    },
+    {
+     "name": "Red",
+     "text": "Level 4",
+     "icon": "door"
+    }
+   ],
+   "page": 12
+  },
+  {
+   "chapter": "Hatches",
+   "heading": "Other doors",
+   "kind": "places",
+   "list": [
+    {
+     "name": "Special hatch",
+     "text": "Opens when you have done something first.",
+     "icon": "key"
+    },
+    {
+     "name": "Hatch-blocking enemy",
+     "text": "Destroy it with missiles.",
+     "icon": "skull"
+    },
+    {
+     "name": "Shutter",
+     "text": "Shoot its lamp with a beam.",
+     "icon": "light"
+    }
+   ],
+   "page": 12
+  },
+  {
+   "chapter": "Enemies",
+   "heading": "Copied by the X",
+   "kind": "enemies",
+   "list": [
+    {
+     "name": "Hornoad",
+     "text": "Leaping, frog-like cave dweller from SR388.",
+     "icon": "skull"
+    },
+    {
+     "name": "Arachnus",
+     "text": "Rolls into a ball to attack. Dodge, then use missiles.",
+     "icon": "skull"
+    },
+    {
+     "name": "Zombie Researcher",
+     "text": "Station staff taken over by the X.",
+     "icon": "skull"
+    },
+    {
+     "name": "Zebesian Space Pirate",
+     "text": "Clings to walls.",
+     "icon": "skull"
+    }
+   ],
+   "page": 12
+  },
+  {
+   "chapter": "A Little History",
+   "heading": "Why Metroids exist",
+   "kind": "other",
+   "icon": "book",
+   "text": "The ancient Chozo made the Metroids to keep the X in check. In their language the word means something like \"ultimate warrior\". With Metroid cells in her blood, Samus may have earned the name.",
+   "page": 13
+  }
+ ],
+ "related": [
+  {
+   "title": "Metroid",
+   "year": 1986,
+   "text": "Where it began: Samus against Mother Brain.",
+   "source": "https://strategywiki.org/wiki/Metroid"
+  },
+  {
+   "title": "Metroid II: Return of Samus",
+   "year": 1991,
+   "text": "The hunt on SR388, and the hatchling.",
+   "source": "https://strategywiki.org/wiki/Metroid_II:_Return_of_Samus"
+  },
+  {
+   "title": "Super Metroid",
+   "year": 1994,
+   "text": "Space Pirates steal the last Metroid.",
+   "source": "https://strategywiki.org/wiki/Super_Metroid"
+  },
+  {
+   "title": "Metroid: Zero Mission",
+   "year": 2004,
+   "text": "The first game again, remade for Game Boy Advance.",
+   "source": "https://strategywiki.org/wiki/Metroid:_Zero_Mission",
+   "id": "metroid-zero-mission-eu"
   }
  ],
  "sources": [
@@ -210,6 +807,42 @@
    "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
    "page": 8,
    "printed": "16-17"
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 2
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 3
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 6
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 7
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 9
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 10
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 11
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 12
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 13
   }
  ],
  "checks": [
@@ -229,13 +862,66 @@
    "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
    "page": 5,
    "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 2,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 3,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 6,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 7,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 8,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 9,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 10,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 11,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 12,
+   "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-fusion-en-de-fr-es-it",
+   "page": 13,
+   "date": "2026-12-28"
   }
- ],
- "palette": {
-  "paper": "#dfebf3",
-  "panel": "#fafcfc",
-  "ink": "#12202e",
-  "accent": "#135c9f",
-  "accent2": "#c8a018"
- }
+ ]
 }

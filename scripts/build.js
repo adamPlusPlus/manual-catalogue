@@ -130,6 +130,8 @@ function faults(rec, fileId, buttons) {
     if (g.text !== undefined && !isText(g.text, 90)) bad(`${at}: text must be 90 characters at most`);
     if (!/^https:\/\/\S+$/.test(g.source || "")) bad(`${at}: needs a source link`);
   });
+  const chapters = (rec.sections || []).map((s) => s.chapter).filter((c, i, l) => c !== l[i - 1]);
+  chapters.forEach((c, i) => { if (c && chapters.indexOf(c) < i) bad(`sections: chapter "${c}" is split; keep its sections together`); });
   if ((rec.sections || []).length > 40) bad("40 sections at most");
   if ((controls.length || (rec.sections || []).length) && !(rec.sources || []).length) bad("controls and sections need sources");
   (rec.sources || []).forEach((s, i) => {

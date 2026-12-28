@@ -989,6 +989,20 @@
    "year": 2006,
    "text": "A later PlayStation 2 adventure from the same company.",
    "source": "https://en.wikipedia.org/wiki/Final_Fantasy_XII"
+  },
+  {
+   "title": "Parasite Eve",
+   "year": 1998,
+   "text": "Another dark role-playing game from Square.",
+   "source": "https://strategywiki.org/wiki/Parasite_Eve",
+   "id": "parasite-eve-us"
+  },
+  {
+   "title": "Xenogears",
+   "year": 1998,
+   "text": "Square role-playing on a grand scale.",
+   "source": "https://strategywiki.org/wiki/Xenogears",
+   "id": "xenogears-us"
   }
  ],
  "sources": [
