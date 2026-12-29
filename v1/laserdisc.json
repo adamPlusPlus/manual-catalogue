@@ -1,0 +1,10 @@
+{"format":1,"kind":"manuals","system":"laserdisc","version":1,"updatedAt":"2026-12-29","records":[
+{"id":"crimepatrol","title":"crimepatrol","manual":{"archive":"CrimePatrol","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"drugwars","title":"drugwars","manual":{"archive":"CrimePatrol2DrugWars","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"johnnyrock","title":"johnnyrock","manual":{"archive":"WhoShotJohnnyRock","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"lbh","title":"lbh","manual":{"archive":"TheLastBountyHunter","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"maddog","title":"maddog","manual":{"archive":"MadDogMcCreeManual","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"maddog2","title":"maddog2","manual":{"archive":"MadDogIITheLostGold","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"spacepirates","title":"spacepirates","manual":{"archive":"SpacePiratesDVD","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"timetraveler","title":"timetraveler","manual":{"archive":"vgmuseum_miscgame_timetraveler-manual","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"}
+]}

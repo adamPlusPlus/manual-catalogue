@@ -1,0 +1,18 @@
+{"system": "wiiu", "unseen": true, "manuals": [
+{"id": "disney-infinity", "title": "Disney Infinity", "archive": "disney-infinity-wii-u", "lang": ["en"]},
+{"id": "fifa-soccer-13", "title": "FIFA Soccer 13", "archive": "fifa-soccer-13", "lang": ["en"]},
+{"id": "lego-city-undercover", "title": "LEGO City Undercover", "archive": "lego-city-undercover", "lang": ["en"]},
+{"id": "madden-nfl-13", "title": "Madden NFL 13", "archive": "madden-nfl-13", "lang": ["en"]},
+{"id": "manual-de-nintendo-wii-u-en-espanol", "title": "Manual de Nintendo Wii U en español", "archive": "wii-u-manual", "lang": ["en"]},
+{"id": "metroid-other-m-wii-u-manual-jp-ja", "title": "メトロイド アザーエム 取扱説明書", "archive": "metroid-other-m-wii-u-manual-jp", "lang": ["ja"]},
+{"id": "super-smash-bros-for-wii-u", "title": "Super Smash Bros. For Wii U", "archive": "super-smash-bros.-for-wii-u", "lang": ["en"]},
+{"id": "the-amazing-spider-man-the-ultimate-edition", "title": "The Amazing Spider Man: The Ultimate Edition", "archive": "amazing-spider-man-the-ultimate-edition", "lang": ["en"]},
+{"id": "vc-ja", "title": "メトロイド Vc 取扱説明書", "archive": "metroid-wii-u-vc-manual-jp", "lang": ["ja"], "others": ["super-metroid-wii-u-vc-manual-jp"]},
+{"id": "wii-u-guia-rapida", "title": "Wii U. Guía rápida", "archive": "wii-u-qsg", "lang": ["en"]},
+{"id": "wii-u-mario-and-sonic-at-the-rio-2016-olympic-games-de", "title": "Wii U – Mario & Sonic at the Rio 2016 Olympic Games", "archive": "electronic-manual-wii-u-mario-sonic-at-the-rio-2016-olympic-games", "lang": ["de"]},
+{"id": "wii-u-mario-and-sonic-at-the-sochi-2014-olympic-winter-games-de", "title": "Wii U – Mario & Sonic at the Sochi 2014 Olympic Winter Games", "archive": "electronic-manual-wii-u-mario-sonic-at-the-sochi-2014-olympic-winter-games", "lang": ["de"]},
+{"id": "wii-u-mario-party-10-de", "title": "Wii U – Mario Party 10", "archive": "electronic-manual-wii-u-mario-party-10", "lang": ["de"]},
+{"id": "wii-u-mario-tennis-ultra-smash-de", "title": "Wii U – Mario Tennis: Ultra Smash", "archive": "electronic-manual-wii-u-mario-tennis-ultra-smash", "lang": ["de"]},
+{"id": "wii-u-na-viewing-the-electronic", "title": "Wii U NA Viewing The Electronic", "archive": "wii-u-na-viewing-the-electronic-manual", "lang": ["en"]},
+{"id": "wii-u-post-repair-instructions-oem", "title": "Wii U Post Repair Instructions OEM", "archive": "wii-u-postrepair-oem", "lang": ["en"]}
+]}

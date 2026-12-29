@@ -1,0 +1,8 @@
+{"format":1,"kind":"manuals","system":"bbcmicro","version":1,"updatedAt":"2026-12-29","records":[
+{"id":"elite-bbc-micro-acornsoft","title":"Elite BBC Micro AcornSoft","manual":{"archive":"elite_acornsoft_manual","pages":65,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"fire-track","title":"Fire Track","manual":{"archive":"Fire_Track_1987_Electric_Dreams","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"locomotion","title":"Locomotion","manual":{"archive":"locomotion-bbc-electron","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"repton-3-bbc-micro","title":"Repton 3 BBC Micro","manual":{"archive":"repton3_bbcmicro","pages":9,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"space-warp","title":"Space Warp","manual":{"archive":"sewage_system","pages":8,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"the-antagonists","title":"The Antagonists","manual":{"archive":"Antagonists","pages":54,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"}
+]}

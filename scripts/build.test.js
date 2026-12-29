@@ -116,3 +116,11 @@ test("colours must be readable, and icons known", () => {
   assert.match(f, /no icon "sandwich"/);
   assert.match(f, /source link/);
 });
+
+test("an unseen scan may lack its page count, but can't have controls", () => {
+  const [r] = fromSet({ system: "gba", unseen: true, manuals: [{ id: "a-game-de", title: "A Game", archive: "a-game", lang: ["de"], others: ["a-game-2"] }] });
+  assert.deepEqual(faults(r, "a-game-de", BUTTONS), []);
+  assert.equal(r.manual.unseen, true);
+  r.controls = good().controls; r.region = "EU"; r.sources = good().sources;
+  assert.match(faults(r, "a-game-de", BUTTONS).join(), /someone opened it/);
+});

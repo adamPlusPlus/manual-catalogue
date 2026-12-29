@@ -1,0 +1,333 @@
+"""Turn the big manual collections into sets/*.json lines: archive.org's own collections and retrokit's list.
+
+  python3 -I scripts/import/lists.py <folder with the listings> <retrokit checkout> [--write]
+
+The folder holds console.jsonl, computer.jsonl and handheld.jsonl (archive.org's scrape API: collection:consolemanuals,
+collection:gamemanuals, collection:manuals-handheld-games) and md/<item>.json (the files of items that hold many manuals).
+Every line written is marked "unseen": nobody has opened that scan yet, so its title is what the source calls it.
+"""
+import collections
+import glob
+import html
+import json
+import os
+import re
+import sys
+import unicodedata
+from urllib.parse import unquote
+
+HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+SRC, RK = sys.argv[1], sys.argv[2]
+
+# archive.org collection -> console
+COLL = dict(line.split() for line in """
+playstationmanuals psx
+playstation-archive psx
+manuals_snes snes
+famicommanuals nes
+segasaturnmanuals saturn
+segadreamcastmanuals dreamcast
+xboxmanuals xbox
+xbox360manuals xbox360
+sega_master_system_manuals sms
+turbografix16manuals pce
+tabor62gbamanual gba
+gameboyadvancemanuals gba
+sonyplaystation2manuals ps2
+neogeomanuals neogeo
+megacdmanuals segacd
+colecovisionmanuals coleco
+atari2600manuals atari2600
+a2600-kirklands-manual-labor atari2600
+nintendo64manuals n64
+segagenesismanuals genesis
+sg1000manuals sg1000
+odysseymanuals odyssey2
+atarilynxmanuals lynx
+atari5200manuals atari5200
+atari7800manuals atari7800
+3domanuals 3do
+atarijaguarmanuals jaguar
+sega32xmanuals 32x
+intellivisionmanuals intv
+cd32manuals amigacd32
+ballyastrocademanuals astrocade
+virtualboymanuals vb
+amstradgx4000manuals gx4000
+philipscdimanuals cdi
+amigacdtvmanuals cdtv
+amstradcpcmanuals cpc
+gamemanuals_atari8bit atari800
+gamemanuals_msx msx
+gamemanuals_c64 c64
+ps2-kirklands-manual-labor ps2
+snes-kirklands-manual-labor snes
+archimedesmanuals archimedes
+dragondatamanuals dragon32
+""".strip().split("\n"))
+# not manuals that came with a game: art, overlays, code wheels, a computer's own books, sets already read by hand
+SKIP = {"amstradgx4000artwork", "colecovisionoverlays", "gamemanuals_ephemera", "vg-manga", "apf_imagination_machine",
+        "eg2000colourgeniesmanuals", "msxpalcommanuals", "commodorec16manuals", "microkeyprimomanuals", "aamberpegasusmanuals",
+        "commodore128manuals", "dicksmithsystem80manuals", "jupiteracemanuals", "exidysorcerermanuals", "homelabmanuals"}
+WORDS = [(a, re.compile(b, re.I)) for a, b in [
+    ("ps3", r"\bps ?3\b|playstation ?3|\bbl[ueja]s[- ]?\d{5}"), ("ps4", r"\bps4\b|playstation ?4"), ("psvita", r"vita\b|\bpcs[a-h]\d{5}"),
+    ("psp", r"\bpsp\b|playstation portable"), ("ps2", r"\bps2\b|playstation ?2"), ("psx", r"\bpsx\b|\bps1\b|ps ?one\b|play ?station"),
+    ("wiiu", r"\bwii ?u\b"), ("wii", r"\bwii\b|\brvl\b"), ("ngc", r"game ?cube|\bngc\b|\bgcn\b"), ("switch", r"nintendo switch"),
+    ("3ds", r"\b3ds\b"), ("nds", r"\bnds\b|nintendo ds|\bds\b|\bntr\b"), ("gba", r"\bgba\b|game ?boy advance|\bagb\b"),
+    ("gbc", r"\bgbc\b|game ?boy colou?r|\bcgb\b"), ("vb", r"virtual boy"), ("gb", r"\bgb\b|game ?boy|\bdmg\b"),
+    ("n64", r"\bn64\b|nintendo 64"), ("fds", r"\bfds\b|dis[kc] system"), ("snes", r"\bsnes\b|super nintendo|super famicom|\bsfc\b|\bshvc\b"),
+    ("nes", r"\bnes\b|famicom|\bfc\b|nintendo entertainment"), ("gameandwatch", r"\bgnw\b|game ?(&|and) ?watch"),
+    ("xboxone", r"xbox one"), ("xbox360", r"xbox ?360|\bx360\b"), ("xbox", r"\bxbox\b"), ("dreamcast", r"dreamcast"),
+    ("32x", r"\b32x\b"), ("segacd", r"sega cd|mega[- ]?cd"), ("gamegear", r"game gear"), ("sms", r"master system|mark iii"),
+    ("sg1000", r"sg-?1000|sc-?3000"), ("saturn", r"saturn"), ("genesis", r"genesis|mega ?drive"), ("pcfx", r"pc-?fx"),
+    ("pcecd", r"pc engine cd|cd-rom2|turbografx-?cd|super cd"), ("pce", r"pc engine|turbografx|\bpce\b|hu-?card"),
+    ("ngpc", r"neo ?geo pocket"), ("neogeocd", r"neo ?geo cd"), ("neogeo", r"neo ?geo"), ("wsc", r"wonderswan colou?r|swancrystal"),
+    ("ws", r"wonderswan"), ("3do", r"\b3do\b"), ("cdi", r"\bcd-?i\b"), ("jaguar", r"atari jaguar"), ("lynx", r"atari lynx"),
+    ("atari7800", r"atari 7800"), ("atari5200", r"atari 5200"), ("atari2600", r"atari 2600|\bvcs\b"), ("intv", r"intellivision"),
+    ("coleco", r"colecovision"), ("vectrex", r"vectrex"), ("odyssey2", r"odyssey ?[²2]|videopac"), ("x68000", r"x68000|x68k"),
+    ("pc98", r"pc-?98"), ("pc88", r"pc-?88"), ("fmtowns", r"fm[- ]?towns"), ("x1", r"sharp x1"), ("msx", r"\bmsx"),
+    ("c64", r"\bc64\b|commodore 64"), ("amiga", r"\bamiga\b"), ("atarist", r"atari st\b"), ("atari800", r"atari 8|atari ?800|atari xl"),
+    ("apple2", r"apple ?(ii|2|\]\[)|^apple manual:"), ("zx", r"zx spectrum|sinclair"), ("cpc", r"amstrad"), ("coco", r"trs-80 color"),
+    ("trs80", r"trs-?80"), ("bbcmicro", r"bbc micro"), ("mac", r"\bmac\b|macintosh"), ("dos", r"\b(ms-?)?dos\b|ibm pc"),
+    ("pc", r"\bwindows\b|\bpc\b|cd-?rom")]]
+RKSYS = {"atarijaguar": "jaguar", "atarilynx": "lynx", "intellivision": "intv", "mastersystem": "sms", "megadrive": "genesis",
+         "pc": "dos", "pce-cd": "pcecd", "pcengine": "pce", "sega32x": "32x", "sg-1000": "sg1000", "supergrafx": "sgfx",
+         "videopac": "odyssey2", "wonderswan": "ws", "wonderswancolor": "wsc", "arcade": "mame", "daphne": "laserdisc", "mess": "gameandwatch"}
+NOT_GAME = re.compile(r"\b(service|operations?|operator'?s|technical|owner'?s|repair|maintenance) (manual|guide)|\buser'?s? guide\b|hint ?book|clue ?book|"
+                      r"strategy guide|walkthrough|phrase ?book|code ?wheel|quick ?start|\bsetup guide|power supply|memory card|"
+                      r"\bconsole (instruction|manual)|programm(ing|er)|\bposter\b|\bmap\b|registration card|catalogu?e|demo dis[ck]|schematic|\bstickers?\b|\bmouse\b|\badapt[oe]r\b|\bcontroller\b|\bcables?\b|\bnes advantage\b|game genie|gameshark|action replay|travel bag|\bhardware\b|charge kit|headset|wireless|\bconsole manual|light ?gun|memory unit|\bremote\b|\bdock\b", re.I)
+JUNK_ID = re.compile(r"^(manualzilla|manualzz|manualsonline|manualsbase|adoc)", re.I)
+REG = {"us": "US", "usa": "US", "u": "US", "ntsc-u": "US", "ntsc-us": "US", "north america": "US", "e": "EU", "eu": "EU", "eur": "EU", "europe": "EU", "pal": "EU", "uk": "EU",
+       "eng": "", "j": "JP", "jp": "JP", "jpn": "JP", "japan": "JP", "ntsc-j": "JP", "au": "AU", "aus": "AU", "australia": "AU", "kr": "KR", "korea": "KR", "world": "World"}
+LANG = {"english": "en", "eng": "en", "en": "en", "japanese": "ja", "jpn": "ja", "jp": "ja", "ja": "ja", "french": "fr", "fre": "fr", "fra": "fr", "fr": "fr",
+        "german": "de", "ger": "de", "deu": "de", "de": "de", "noe": "de", "spanish": "es", "spa": "es", "es": "es", "esp": "es", "italian": "it", "ita": "it", "it": "it",
+        "dutch": "nl", "dut": "nl", "nld": "nl", "nl": "nl", "portuguese": "pt", "por": "pt", "pt": "pt", "br": "pt", "pt-br": "pt", "swedish": "sv", "swe": "sv", "sv": "sv",
+        "danish": "da", "dan": "da", "da": "da", "finnish": "fi", "fin": "fi", "fi": "fi", "norwegian": "no", "nor": "no", "no": "no", "polish": "pl", "pol": "pl", "pl": "pl",
+        "korean": "ko", "kor": "ko", "ko": "ko", "russian": "ru", "rus": "ru", "ru": "ru", "chinese": "zh", "chi": "zh", "zho": "zh", "zh": "zh", "czech": "cs", "cze": "cs", "cs": "cs", "gr": "el", "gre": "el"}
+
+
+def aslist(v):
+    return v if isinstance(v, list) else [v] if v else []
+
+
+def slug(t):
+    t = "".join(c for c in unicodedata.normalize("NFKD", t) if not unicodedata.combining(c)).replace("'", "").lower().replace("&", " and ")
+    return re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", t))
+
+
+def the(t):
+    """'Show, The' and 'Show, The - Subtitle' -> 'The Show'"""
+    m = re.match(r"^(.+?), (The|A|An|Les|Le|La|Die|Der|Das|El|Los)( ?[-:] .*|)$", t)
+    return "%s %s%s" % (m[2], m[1], m[3]) if m else t
+
+
+def clean(raw):
+    """a source's title -> (title, region, languages)"""
+    t = html.unescape(str(raw)).strip()
+    region, langs = "", []
+    t = re.sub(r"^(sony |sega |atari |nintendo |3do )?[\w² -]{0,22}manual: ?", "", t, flags=re.I)
+    for tag in re.findall(r"[(\[]([^()\[\]]*)[)\]]", t):
+        for part in re.split(r"[,/_+]| - ", tag):
+            p = part.strip().lower()
+            region = region or REG.get(p, "")
+            if p in LANG and p not in ("no", "it", "da", "de") or (p in LANG and len(tag) <= 14):
+                langs.append(LANG[p])
+        m = re.search(r"-(USA|EUR|JPN|NOE|UKV|FRA|FAH|ESP|ITA|AUS)(-\d)?$", tag.strip())
+        if m:
+            region = region or {"USA": "US", "JPN": "JP", "AUS": "AU"}.get(m[1], "EU")
+    t = re.sub(r"\s*[(\[][^()\[\]]*[)\]]", " ", t)
+    t = re.sub(r"[(\[].*$", "", t) if t.count("(") != t.count(")") else t
+    t = re.sub(r"\s*[-–|:,]*\s*\b(high quality |hq |full |complete |digital |original |instruction |game |video ?game |user'?s? |owner'?s |"
+               r"official |us |usa |uk |eu |pal |ntsc |japanese |german |french |spanish |italian |dutch |english |ps[1-4x] |psp |ds |gba |gbc |gb |n64 |wii ?u? |nes |snes |pc |"
+               r"xbox ?(360)? |gamecube |playstation ?[1-4]? |nintendo |sega |saturn |dreamcast |genesis |windows |for )*(manual|booklet|instructions|handbuch|manuel|anleitung)s?\b"
+               r"( ?(scans?|and|&|cover|box|art|cart|full|only|hq|pdf|usa?|uk|eu|pal|jpn?|\d+ ?dpi|version|english|,|-))*\s*$", "", t, flags=re.I)
+    t = re.sub(r"^(manual|instrucciones|manuel)\s*[-:_]\s*", "", t, flags=re.I)
+    t = re.sub(r"[_]+", " ", t)
+    t = re.sub(r"\s+-\s+(19[6-9]|20[0-2])\d(\s+-\s+.*)?$", "", t)
+    t = re.sub(r"(?<=\w{3})\W+((game|instruction|user) )?(manual|booklet|gebrauchsanleitung|handbuch|manuel d|instrucciones|brugervejledning|spielanleitung)\b.*$", "", t, flags=re.I)
+    t = re.sub(r"\s*[-–,]\s*(box|cover|cart|card|disc|scans?)( ?(,|and|&|box|cover|cart|card|disc|scans?))*\s*$", "", t, flags=re.I)
+    t = re.sub(r"\s*[-–]?\s*(\.pdf|\d{3,4} ?dpi|scans?)\s*$", "", t, flags=re.I)
+    t = re.sub(r"\s+", " ", t).strip(" -–:,;.")
+    if t and t == t.lower():
+        t = " ".join(w if w in ("of", "the", "and", "in", "to", "a", "for") and i else w.upper() if re.fullmatch(r"[ivx]+|nba|nfl|nhl|mlb|wwf|wcw|f1|fifa", w) else w[:1].upper() + w[1:]
+                     for i, w in enumerate(t.split()))
+    if " " in t and len(t) > 6 and t == t.upper():
+        t = " ".join(w if re.fullmatch(r"[IVX]+|NBA|NFL|NHL|MLB|WWF|WCW|FIFA|F1|\W*\d\S*", w) else w.lower() if w in ("OF", "THE", "AND", "IN", "TO", "A", "FOR") and i else w[:1] + w[1:].lower()
+                     for i, w in enumerate(t.split()))
+    return the(t)[:120].strip(), region, sorted(set(langs), key=langs.index)
+
+
+def rows_from_archive():
+    for name in ("console", "computer", "handheld"):
+        for line in open(os.path.join(SRC, name + ".jsonl"), encoding="utf-8"):
+            r = json.loads(line)
+            i, title = r["identifier"], str(aslist(r.get("title"))[0] if r.get("title") else r["identifier"].replace("_", " "))
+            if r.get("mediatype") != "texts":
+                yield None, "not a page scan", i, title
+                continue
+            colls = [c for c in aslist(r.get("collection")) if not c.startswith("fav-")]
+            if JUNK_ID.match(i) or NOT_GAME.search(title) or any(c in SKIP for c in colls):
+                yield None, "not a game's manual", i, title
+                continue
+            system = next((COLL[c] for c in colls if c in COLL), None)
+            text = title + " " + i.replace("-", " ").replace("_", " ")
+            hit = next((a for a, b in WORDS if b.search(title)), None) or next((a for a, b in WORDS if b.search(text)), None)
+            if system in ("nes", "pce", "gba", "sms", "msx") and hit in ("fds", "pcecd", "gb", "gbc", "gba", "gamegear", "sgfx"):
+                system = hit
+            system = system or hit or next((a for a, b in WORDS if b.search(" ; ".join(map(str, aslist(r.get("subject")))))), None)
+            if name == "handheld":
+                system = system if system == "gameandwatch" else "handheld"
+            system = system or ("computer" if name == "computer" else None)
+            t, region, langs = clean(title)
+            if not system or len(t) < 2:
+                yield None, "no console named", i, title
+                continue
+            said = [LANG[x.lower()] for x in map(str, aslist(r.get("language"))) if x.lower() in LANG]
+            if region == "JP" and (not said or said == ["en"]):
+                said = ["ja"]  # this source says English for nearly everything
+            m = {"archive": i, "lang": langs or said[:6] or ["en"]}
+            if r.get("imagecount"):
+                m["pages"] = int(r["imagecount"])
+            yield system, t, region, m
+
+
+def rows_from_retrokit(known):
+    names = {}
+    for f in glob.glob(os.path.join(RK, "cache/fbneo/*")) + glob.glob(os.path.join(RK, "cache/mame/*.dat")):
+        for m in re.finditer(r'<(?:game|machine) name="([^"]+)"[^>]*>\s*(?:<comment>.*?</comment>\s*)?<description>([^<]+)', open(f, encoding="utf-8", errors="ignore").read()):
+            names.setdefault(m[1], html.unescape(m[2]))
+    md = {}
+    for f in sorted(glob.glob(os.path.join(RK, "data/*.json"))):
+        s = os.path.basename(f)[:-5]
+        if s in ("ports", "tic80"):
+            continue
+        system = RKSYS.get(s, s)
+        for key, g in json.load(open(f, encoding="utf-8")).items():
+            for m in (g or {}).get("manuals") or []:
+                langs = [l[:2] for l in m["languages"]]
+                langs = sorted(set(langs), key=langs.index)
+                title = names.get(key, "") if s == "arcade" else key
+                u = re.match(r"https?://(?:www\.)?archive\.org/(?:download|details|stream)/([^/?#]+)/?([^?#]*)", m["url"])
+                if s == "arcade" and not title:
+                    yield None, "arcade board without a name", key, m["url"]
+                    continue
+                if s == "mess":
+                    w = re.search(r"/\d+_([a-z0-9-]+)_([a-z0-9-]+)_[a-z]+\.zip", m["url"])
+                    title = w[1].replace("-", " ").title() if w else ""
+                t, region, _ = clean(title)
+                if s != "arcade":
+                    t = the(re.sub(r"\s*\([^)]*\)", "", title)).strip()[:120]
+                file = unquote(u[2]) if u else ""
+                region = clean(file.split("/")[-1].rsplit(".", 1)[0])[1] or region or ("JP" if langs == ["ja"] else "EU" if "en-gb" in m["languages"] else "")
+                if not t:
+                    yield None, "no name", key, m["url"]
+                    continue
+                out = {"lang": langs}
+                item = u[1] if u else ""
+                if u and item not in ("retrokit-manuals", "exov5_2") and not item.startswith(("c64-dreams", "Ultimate_Tape")):
+                    p = os.path.join(SRC, "md", item + ".json")
+                    if item not in md:
+                        md[item] = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
+                    d = md[item]
+                    if d and (d.get("dark") or not d["files"]) or (not d and item not in known):
+                        yield None, "the scan is gone", key, m["url"]
+                        continue
+                    pdfs = [x[0] for x in d["files"] if x[0].lower().endswith(".pdf") and not x[0].lower().endswith("_text.pdf")] if d else []
+                    out["archive"] = item
+                    if len(pdfs) > 1 and file.lower().endswith(".pdf"):
+                        if file not in pdfs:
+                            yield None, "the scan is gone", key, m["url"]
+                            continue
+                        if re.search(r"[#%?]", file):
+                            yield None, "no working address", key, m["url"]
+                            continue
+                        out["file"] = file
+                    elif item in known and known[item].get("pages"):
+                        out["pages"] = known[item]["pages"]
+                    elif d and d.get("imagecount"):
+                        out["pages"] = int(d["imagecount"])
+                else:
+                    yield "later", system, key, dict(out, title=t, region=region, url=m["url"], zip="%s/%s-compressed.zip" % (s, s))
+                    continue
+                if s == "arcade":
+                    out["serial"] = key
+                yield system, t, region, out
+
+
+def main():
+    left, later = collections.defaultdict(list), []
+    known, sets = {}, collections.defaultdict(dict)
+    arch = []
+    for system, t, region, m in rows_from_archive():
+        if system is None:
+            left[t].append([region, m])
+        else:
+            arch.append((system, t, region, m))
+            known[m["archive"]] = m
+    # what the catalogue already has, by hand
+    have, used = set(), set()
+    for f in glob.glob(os.path.join(HERE, "games/*/*.json")):
+        r = json.load(open(f, encoding="utf-8"))
+        have.add((f.split(os.sep)[-2], r["id"]))
+        used.add((r.get("manual", {}).get("archive"), r.get("manual", {}).get("file")))
+    for f in glob.glob(os.path.join(HERE, "sets/*.json")):
+        if os.path.basename(f).startswith("all-"):
+            continue
+        s = json.load(open(f, encoding="utf-8"))
+        for m in s["manuals"]:
+            rg = m.get("region") or s.get("region")
+            have.add((s["system"], slug(m["title"]) + ("-" + rg.lower() if rg else "")))
+            used.add((m.get("archive") or s.get("archive"), m.get("file")))
+    base = {(s, re.sub(r"-(us|eu|jp|au|kr|world)$", "", i)) for s, i in have}
+    n = collections.Counter()
+
+    def add(system, t, region, m, src):
+        key = (m["archive"], m.get("file"))
+        if key in used:
+            n["already here"] += 1
+            return
+        used.add(key)
+        i = (slug(t) or slug(m["archive"])) + ("-" + region.lower() if region else "-" + m["lang"][0] if m["lang"] != ["en"] else "")
+        i = i[:90].strip("-")
+        if (system, i) in have or (not region and m["lang"] == ["en"] and (system, slug(t)) in base):
+            n["already here"] += 1
+            return
+        o = sets[system].get(i)
+        if o:
+            if len(o.get("others", [])) < 5 and not m.get("file") and re.fullmatch(r"[A-Za-z0-9][\w.-]{1,99}", m["archive"], re.A):
+                o.setdefault("others", []).append(m["archive"])
+            n["another scan of the same"] += 1
+            return
+        row = {"id": i, "title": t}
+        if region:
+            row["region"] = region
+        row.update({k: m[k] for k in ("serial", "others", "archive", "file", "pages", "lang") if k in m})
+        if not re.fullmatch(r"[A-Za-z0-9][\w.-]{1,99}", m["archive"], re.A):
+            left["no working address"].append([t, m["archive"]])
+            return
+        sets[system][i] = row
+        n[src] += 1
+
+    for system, t, region, m in rows_from_retrokit(known):
+        if system is None:
+            left[t].append([region, m])
+        elif system == "later":
+            later.append([t, region, m])
+        else:
+            add(system, t, region, m, "from retrokit")
+    for system, t, region, m in arch:
+        add(system, t, region, m, "from archive.org")
+    print(dict(n), "total", sum(map(len, sets.values())))
+    print({k: len(v) for k, v in left.items()}, "later", len(later))
+    print(sorted(((len(v), k) for k, v in sets.items()), reverse=True))
+    json.dump(left, open(os.path.join(SRC, "left.json"), "w"), ensure_ascii=False)
+    json.dump(later, open(os.path.join(SRC, "later.json"), "w"), ensure_ascii=False)
+    json.dump(sets, open(os.path.join(SRC, "sets.json"), "w"), ensure_ascii=False)
+    if "--write" in sys.argv:
+        for system, rows in sets.items():
+            head = {"system": system, "unseen": True, "manuals": []}
+            body = json.dumps(head, ensure_ascii=False)[:-2] + "\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for _, r in sorted(rows.items())) + "\n]}\n"
+            open(os.path.join(HERE, "sets", "all-%s.json" % system), "w", encoding="utf-8").write(body)
+
+
+main()

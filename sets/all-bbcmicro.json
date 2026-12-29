@@ -1,0 +1,8 @@
+{"system": "bbcmicro", "unseen": true, "manuals": [
+{"id": "elite-bbc-micro-acornsoft", "title": "Elite BBC Micro AcornSoft", "archive": "elite_acornsoft_manual", "pages": 65, "lang": ["en"]},
+{"id": "fire-track", "title": "Fire Track", "archive": "Fire_Track_1987_Electric_Dreams", "pages": 1, "lang": ["en"]},
+{"id": "locomotion", "title": "Locomotion", "archive": "locomotion-bbc-electron", "lang": ["en"]},
+{"id": "repton-3-bbc-micro", "title": "Repton 3 BBC Micro", "archive": "repton3_bbcmicro", "pages": 9, "lang": ["en"]},
+{"id": "space-warp", "title": "Space Warp", "archive": "sewage_system", "pages": 8, "lang": ["en"]},
+{"id": "the-antagonists", "title": "The Antagonists", "archive": "Antagonists", "pages": 54, "lang": ["en"]}
+]}

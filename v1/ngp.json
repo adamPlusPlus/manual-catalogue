@@ -1,0 +1,5 @@
+{"format":1,"kind":"manuals","system":"ngp","version":1,"updatedAt":"2026-12-29","records":[
+{"id":"king-of-fighters-r-1-pocket-fighting-series","title":"King of Fighters R-1 - Pocket Fighting Series","manual":{"archive":"neo-geo-pocket-manuals","file":"kof_r1-english.pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"pocket-tennis-pocket-sports-series-jp","title":"Pocket Tennis - Pocket Sports Series","region":"JP","manual":{"archive":"neo-geo-pocket-manuals","file":"pocket_tennis-japanese.pdf","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"samurai-shodown-pocket-fighting-series","title":"Samurai Shodown! - Pocket Fighting Series","manual":{"archive":"neo-geo-pocket-manuals","file":"samurai_shodown-english.pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"}
+]}

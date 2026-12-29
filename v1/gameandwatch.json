@@ -1,0 +1,19 @@
+{"format":1,"kind":"manuals","system":"gameandwatch","version":1,"updatedAt":"2026-12-29","records":[
+{"id":"boxing-micro-vs-system-sv","title":"Boxing Micro Vs System","manual":{"archive":"boxing-micro-vs-system.manual.swedish.svenska","cover":0,"lang":["sv"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"donkey-kong","title":"Donkey Kong","manual":{"archive":"donkey-kong-multi-screen-manual-gnw","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"donkey-kong-3-instruction","title":"Donkey Kong 3 Instruction","manual":{"archive":"donkey-kong-3-micro-vs-system-manual-gnw","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"donkey-kong-circus","title":"Donkey Kong Circus","manual":{"archive":"donkey-kong-circus-panorama-screen-manual-gnw","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"donkey-kong-game-and-watch-swedish-sv","title":"Donkey Kong Game & Watch Swedish","manual":{"archive":"donkey-kong-ga-w-sv","cover":0,"lang":["sv"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"donkey-kong-hockey","title":"Donkey Kong Hockey","manual":{"archive":"donkey-kong-hockey-micro-vs-system-manual-gnw","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"donkey-kong-jr-manual-game-and-watch","title":"Donkey Kong Jr. Manual Game & Watch","manual":{"archive":"donkey-kong-jr-tabletop-manual-gnw","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"game-and-watch","title":"Game & Watch","manual":{"archive":"donkeykongiicautionshowtoplay_201909","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"game-and-watch-super-mario-bros-information","title":"Game And Watch Super Mario Bros Information","manual":{"archive":"game-and-watch-super-mario-bros-information","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"green-house","title":"Green House","manual":{"archive":"green-house-multi-screen-manual-gnw","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"mario-bros","title":"Mario Bros","manual":{"archive":"mario-bros-multi-screen-manual-gnw","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"mario-bros-multi-screen-game-and-watch","title":"Mario Bros Multi Screen Game & Watch","manual":{"archive":"mario-bros-multi-screen-manual","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"mario-the-juggler","title":"Mario The Juggler","manual":{"archive":"mario-the-juggler-wide-screen-manual-gnw","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"marios-bombs-away","title":"Mario's Bombs Away","manual":{"archive":"marios-bombs-away-panorama-screen-manual-gnw","cover":0,"lang":["en"],"unseen":true,"others":["marios-bombs-away-panorama-screen-manual-gnw.pdf"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"marios-cement-factory","title":"Mario's Cement Factory","manual":{"archive":"marios-cement-factory-tabletop-manual-gnw","cover":0,"lang":["en"],"unseen":true,"others":["marios-cement-factory-wide-screen-manual-gnw"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"nintendo-mini-classics-zelda","title":"Nintendo Mini Classics Zelda","manual":{"archive":"zelda-mini-classics-manual-1200dpi-ozidual","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"super-mario-bros","title":"Super Mario Bros","manual":{"archive":"super-mario-bros-crystal-screen-manual-gnw-1","cover":0,"lang":["en"],"unseen":true,"others":["super-mario-bros-wide-screen-manual-gnw-1.pdf"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"}
+]}

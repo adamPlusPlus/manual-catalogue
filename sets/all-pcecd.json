@@ -1,0 +1,19 @@
+{"system": "pcecd", "unseen": true, "manuals": [
+{"id": "efera-and-jiliora-the-emblem-from-darkness-jp", "title": "Efera & Jiliora - The Emblem from Darkness", "region": "JP", "archive": "EferaJilioraManualJPPCEngine", "lang": ["ja"]},
+{"id": "emerald-dragon-jp", "title": "Emerald Dragon", "region": "JP", "archive": "emerald-dragon-manual-scan-jp-pc-engine", "lang": ["ja"]},
+{"id": "fushigi-no-umi-no-nadia-ja", "title": "Fushigi No Umi No Nadia", "archive": "fushigi-no-umi-no-nadia", "lang": ["ja"]},
+{"id": "hatsukoi-monogatari-jp", "title": "Hatsukoi Monogatari", "region": "JP", "archive": "hatsukoi-monogatari-manual-scan-jp-pcengine", "lang": ["ja"]},
+{"id": "j-b-harold-murder-club", "title": "J. B. Harold Murder Club", "archive": "J.B._Harold_Murder_Club_1991_NEC_US", "pages": 18, "lang": ["en"]},
+{"id": "langrisser-hikari-no-matsuei-jp", "title": "Langrisser - Hikari no Matsuei", "region": "JP", "archive": "LangrisserManualScanJPPCEngine", "lang": ["ja"]},
+{"id": "legend-of-xanadu-kaze-no-densetsu-xanadu-jp", "title": "Legend of Xanadu - Kaze no Densetsu Xanadu", "region": "JP", "archive": "legendofxanaduthepcenginehiresscans", "lang": ["ja"]},
+{"id": "nec-pc-engine-cd-rom2-ja", "title": "NEC PC Engine CD-ROM2", "archive": "nec-pc-engine-core-grafx-cd-rom2", "pages": 33, "lang": ["ja"]},
+{"id": "princess-maker-1-jp", "title": "Princess Maker 1", "region": "JP", "archive": "princess-maker-1-pce-manual", "lang": ["ja"]},
+{"id": "princess-maker-2-jp", "title": "Princess Maker 2", "region": "JP", "archive": "princess-maker-2-pce-manual", "lang": ["ja"]},
+{"id": "rayxanber-ii-ii-ja", "title": "Rayxanber II / ライザンバーII", "archive": "rayxanber-ii-pc-engine-cd-manual", "lang": ["ja"]},
+{"id": "rayxanber-iii-iii-ja", "title": "Rayxanber III / ライザンバーIII", "archive": "rayxanber-iii-pc-engine-cd-manual_202212", "lang": ["ja"]},
+{"id": "super-air-zonk-rockabilly-paradise", "title": "Super Air Zonk: Rockabilly-Paradise", "archive": "super-air-zonk-rockabilly-paradise-turbografx-cd-us-manual", "lang": ["en"]},
+{"id": "super-cd-rom2-taiken-soft-shuu-jp", "title": "Super CD-ROM² Taiken Soft-shuu", "region": "JP", "archive": "super_cdrom_taiken_soft_shuu", "lang": ["ja"]},
+{"id": "wizardry-iii-iv-jp", "title": "Wizardry III, IV", "region": "JP", "archive": "wizardry-iii-and-iv-manual-pce", "lang": ["ja"]},
+{"id": "ys-iv-the-dawn-of-ys-jp", "title": "Ys IV - The Dawn of Ys", "region": "JP", "archive": "ysivthedawnofyspcenginehirescans", "lang": ["ja"]},
+{"id": "yuu-yuu-hakusho-yami-shoubu-ankoku-bujutsu-kai-jp", "title": "Yuu Yuu Hakusho - Yami Shoubu!! Ankoku Bujutsu-kai", "region": "JP", "archive": "yuu-yuu-jinsei-manual", "lang": ["ja"]}
+]}

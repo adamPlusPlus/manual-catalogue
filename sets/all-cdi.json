@@ -1,0 +1,22 @@
+{"system": "cdi", "unseen": true, "manuals": [
+{"id": "arcade-classics", "title": "Arcade Classics", "archive": "ArcadeClassicsManualCDI", "lang": ["en"], "others": ["Arcade_Classics_1996_Phillips"]},
+{"id": "atlantis-the-last-resort-philips-cd-i", "title": "Atlantis The Last Resort - Philips CD-i", "archive": "atlantis-the-last-resort", "lang": ["en"]},
+{"id": "burn-cycle", "title": "Burn Cycle", "archive": "BurnCycleManualCDI", "lang": ["en"], "others": ["Burn_Cycle_1994_Phillips"]},
+{"id": "burn-cycle-philips-cd-i", "title": "Burn Cycle - Philips CD-i", "archive": "burn-cycle_202502", "lang": ["en"]},
+{"id": "cd-shoot-philips-cd-i-it", "title": "CD Shoot - Philips CD-i", "archive": "cd-shoot", "lang": ["it"]},
+{"id": "chaos-control-cd-i", "title": "Chaos Control CD-i", "archive": "chaos-control-cdi", "lang": ["en"], "others": ["chaos-control-german"]},
+{"id": "cluedo", "title": "Cluedo", "archive": "CluedoManualCDI", "lang": ["en"]},
+{"id": "hotel-mario-philips-cd-i-us", "title": "Hotel Mario Philips CD-i", "region": "US", "archive": "HotelMarioUSAManual", "lang": ["en"]},
+{"id": "lemmings", "title": "Lemmings", "archive": "LemmingsManualCDI", "lang": ["en"], "others": ["Lemmings_1993_Psygnosis"]},
+{"id": "link-the-faces-of-evil", "title": "Link - The Faces of Evil", "archive": "LinkTheFacesOfEvilManualCDI", "lang": ["en"], "others": ["Link_The_Faces_of_Evil_1993_Nintendo"]},
+{"id": "mad-dog-ii-the-lost-gold", "title": "Mad Dog II -The Lost Gold", "archive": "MadDogIITheLostGoldManualCDI", "lang": ["en"], "others": ["Mad_Dog_II_the_Lost_Gold_1994_American_Laser_Games"]},
+{"id": "mutant-rampage-bodyslam", "title": "Mutant Rampage BodySlam", "archive": "Mutant_Rampage_BodySlam_1994_Phillips", "pages": 14, "lang": ["en"]},
+{"id": "mystic-midway-phantom-express-philips-cd-i", "title": "Mystic Midway - Phantom Express - Philips CD-i", "archive": "mystic-midway-phantom-express", "lang": ["en"]},
+{"id": "othello", "title": "Othello", "archive": "Othello_1993_Phillips", "pages": 20, "lang": ["en"]},
+{"id": "philips-cd-i-210-multilingual-en", "title": "Philips CD-i 210 multilingual", "archive": "CD-i210", "lang": ["en", "fr", "es", "nl", "de", "it"]},
+{"id": "philips-cd-i-220-multilingual-en", "title": "Philips CD-i 220 multilingual", "archive": "CD-i220", "lang": ["en", "fr", "es", "nl", "de", "it"]},
+{"id": "philips-cd-i-740-multilingual-en", "title": "Philips CD-i 740 multilingual", "archive": "CD-i740", "lang": ["en", "fr", "es", "nl", "de", "it"]},
+{"id": "strip-poker-live", "title": "Strip Poker Live", "archive": "Strip_Poker_Live_1991_Phillips", "pages": 4, "lang": ["en"]},
+{"id": "zelda-the-wand-of-gamelon", "title": "Zelda The Wand Of Gamelon", "archive": "ZeldaTheWandOfGamelonManualCDI", "lang": ["en"], "others": ["Zelda_the_Wand_Of_Gamelon_1995_Nintendo"]},
+{"id": "zeldas-adventure", "title": "Zelda's Adventure", "archive": "ZeldasAdventureManualCDI", "lang": ["en"], "others": ["Zeldas_Adventure_1995_Nintendo"]}
+]}

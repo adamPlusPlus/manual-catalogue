@@ -1,0 +1,13 @@
+{"system": "atarist", "unseen": true, "manuals": [
+{"id": "aliants", "title": "Aliants", "archive": "aliants-game-manual-atari-st-1987", "lang": ["en"]},
+{"id": "alien-syndrome", "title": "Alien Syndrome", "archive": "alien-syndrome-game-manual-atari-st-1987", "lang": ["en"]},
+{"id": "atari-st-night-breed-disk", "title": "Atari ST Night Breed Disk", "archive": "atari-st-night-breed-disk", "lang": ["en"]},
+{"id": "carrier-command-mission-briefing", "title": "Carrier Command Mission Briefing", "archive": "carrier-command-mission-briefing-1988", "pages": 68, "lang": ["en"]},
+{"id": "chessmaster-2000-game-instructions-atari-st", "title": "Chessmaster 2000 game instructions Atari ST", "archive": "chessmaster-2000-game-manual-atari-st-1987", "lang": ["en"]},
+{"id": "datasofts-alternate-reality-the-city-atari-st-guidebook-and-reference", "title": "Datasoft's Alternate Reality: The City Atari ST Guidebook and Reference", "archive": "alternate-reality-the-city-atari-st-guidebook-datasoft", "lang": ["en"]},
+{"id": "empire-strikes-back-star-wars", "title": "Empire Strikes Back Star Wars", "archive": "empire-strikes-back-game-manual-atari-st-1988", "lang": ["en"]},
+{"id": "harrier-strike-mission", "title": "Harrier Strike Mission", "archive": "harrier-strike-mission-game-manual-atari-st-1985", "lang": ["en"]},
+{"id": "italy-90-soccer-it", "title": "Italy '90 Soccer", "archive": "Italy90SoccerSTPC", "lang": ["it"]},
+{"id": "striker-g-b-h-gold", "title": "Striker - G.B.H Gold", "archive": "Striker_Gremlin_AtariST", "lang": ["en"]},
+{"id": "wizball", "title": "Wizball", "archive": "wiz-ball-game-manual-atari-st-commodore-1987", "lang": ["en"]}
+]}

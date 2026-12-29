@@ -1,0 +1,6 @@
+{"format":1,"kind":"manuals","system":"xboxone","version":1,"updatedAt":"2026-12-29","records":[
+{"id":"call-of-duty-wwii-pl","title":"Call Of Duty: WWII","manual":{"archive":"cod-ww-ii-pl-manual","cover":0,"lang":["pl"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"fallout-76","title":"Fallout 76","manual":{"archive":"fall-seven-2","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"final-fantasy-xiii-corridor-of-memory-episode-i-jp","title":"Final Fantasy XIII Corridor Of Memory Episode I","region":"JP","manual":{"archive":"final-fantasy-xiii-corridor-of-memory-episode-i-jp-scan","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"microsoft-xbox-one-kinect-voice-gesture-library","title":"Microsoft Xbox One Kinect Voice Gesture Library","manual":{"archive":"xbox-one-kinect-vgl","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"}
+]}

@@ -1,0 +1,8 @@
+{"format":1,"kind":"manuals","system":"switch","version":1,"updatedAt":"2026-12-29","records":[
+{"id":"astral-chain-command-list","title":"Astral Chain Command List","manual":{"archive":"astralchain-cmd-list","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"cotton-reboot","title":"Cotton Reboot","manual":{"archive":"cotton-reboot-manual2","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"manual-to-arzette-the-jewel-of-faramore","title":"Manual to Arzette: The Jewel of Faramore","manual":{"archive":"arzette-manual","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"nintendo-switch","title":"Nintendo Switch","manual":{"archive":"nintendo-switch-important-information","pages":24,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"skylanders-imaginators-nintendo-switch","title":"Skylanders Imaginators Nintendo Switch","manual":{"archive":"SISwitchManual","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"sonic-frontiers-switch-ja","title":"Sonic Frontiers Switch","manual":{"archive":"sonic-frontiers-switch-manual-jp","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"}
+]}

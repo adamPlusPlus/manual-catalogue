@@ -1,0 +1,13 @@
+{"format":1,"kind":"manuals","system":"atarist","version":1,"updatedAt":"2026-12-29","records":[
+{"id":"aliants","title":"Aliants","manual":{"archive":"aliants-game-manual-atari-st-1987","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"alien-syndrome","title":"Alien Syndrome","manual":{"archive":"alien-syndrome-game-manual-atari-st-1987","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"atari-st-night-breed-disk","title":"Atari ST Night Breed Disk","manual":{"archive":"atari-st-night-breed-disk","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"carrier-command-mission-briefing","title":"Carrier Command Mission Briefing","manual":{"archive":"carrier-command-mission-briefing-1988","pages":68,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"chessmaster-2000-game-instructions-atari-st","title":"Chessmaster 2000 game instructions Atari ST","manual":{"archive":"chessmaster-2000-game-manual-atari-st-1987","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"datasofts-alternate-reality-the-city-atari-st-guidebook-and-reference","title":"Datasoft's Alternate Reality: The City Atari ST Guidebook and Reference","manual":{"archive":"alternate-reality-the-city-atari-st-guidebook-datasoft","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"empire-strikes-back-star-wars","title":"Empire Strikes Back Star Wars","manual":{"archive":"empire-strikes-back-game-manual-atari-st-1988","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"harrier-strike-mission","title":"Harrier Strike Mission","manual":{"archive":"harrier-strike-mission-game-manual-atari-st-1985","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"italy-90-soccer-it","title":"Italy '90 Soccer","manual":{"archive":"Italy90SoccerSTPC","cover":0,"lang":["it"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"striker-g-b-h-gold","title":"Striker - G.B.H Gold","manual":{"archive":"Striker_Gremlin_AtariST","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"wizball","title":"Wizball","manual":{"archive":"wiz-ball-game-manual-atari-st-commodore-1987","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"}
+]}

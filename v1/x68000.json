@@ -1,0 +1,13 @@
+{"format":1,"kind":"manuals","system":"x68000","version":1,"updatedAt":"2026-12-29","records":[
+{"id":"bells-avenue-1-2-3-ja","title":"Bell's Avenue 1/2/3","manual":{"archive":"bells-avenue-123-manuals","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"fatal-fury-2-x68000","title":"Fatal Fury 2 X68000","manual":{"archive":"fatal-fury-2-x68000-manual","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"geograph-seal-ja","title":"Geograph Seal / ジオグラフシール","manual":{"archive":"geograph-seal-sharp-x68000-manual","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"mr-do-and-mr-do-vs-unicorns-jp","title":"Mr. Do! & Mr. Do! Vs Unicorns","region":"JP","manual":{"archive":"Mr.DoMr.DoVsUnicornsManual","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"nemesis-90-kai","title":"Nemesis '90 Kai","manual":{"archive":"nemesis-90-kai-manual","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"tenshitachi-no-gogo-4-yuuko","title":"Tenshitachi no Gogo 4 Yuuko","manual":{"archive":"afternoon-angels-4-manual","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"x68000-ja","title":"X68000 コットン 取扱説明書","manual":{"archive":"X68000COTTONUM","cover":0,"lang":["ja"],"unseen":true,"others":["X68000STARLUSTERUM"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"x68000-ra955-ja","title":"X68000 コナミ Ra955 パロディウスだ！ 取扱説明書","manual":{"archive":"X68000KONAMIRA955PARODIUSDAUM","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"x68000-ra957-ii-ja","title":"X68000 コナミ Ra957 グラディウスii 取扱説明書","manual":{"archive":"X68000KONAMIRA957GRADIUSIIUM","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"x68000-ra958-ja","title":"X68000 コナミ Ra958 でたな！！ツインビー 取扱説明書","manual":{"archive":"X68000KONAMIRA958DETANATWINBEEUM","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"x68000-ra960-ja","title":"X68000 コナミ Ra960 悪魔城ドラキュラ 取扱説明書","manual":{"archive":"X68000KONAMIRA960DRACULAUM","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"}
+]}

@@ -27,7 +27,7 @@ const ICONS = ["heart", "magic", "weapon", "ammo", "shield", "key", "map", "save
 const DIRECTIONS = ["up", "down", "left", "right", "up/down", "left/right", "diagonally down"];
 const FIELDS = {
   record: ["id", "title", "alt", "region", "serial", "manual", "controls", "sections", "palette", "related", "sources", "checks", "note"],
-  manual: ["archive", "file", "pages", "cover", "coverSide", "spreads", "lang", "region"],
+  manual: ["archive", "file", "pages", "cover", "unseen", "others", "coverSide", "spreads", "lang", "region"],
   control: ["press", "how", "does", "short", "mode"],
   section: ["chapter", "heading", "kind", "icon", "text", "list", "tip", "page"],
   entry: ["name", "text", "icon", "at"],
@@ -75,7 +75,10 @@ function faults(rec, fileId, buttons) {
     if (!isItem(m.archive)) bad("manual.archive must be an archive.org item name");
     if (!isIndex(m.cover)) bad("manual.cover must be a scan picture's number, from 0");
     if (m.coverSide !== undefined && !["left", "right"].includes(m.coverSide)) bad("manual.coverSide must be left or right");
-    if (!isIndex(m.pages) || m.pages <= m.cover) bad("manual.pages must be the number of scan pictures");
+    if (m.unseen !== undefined && m.unseen !== true) bad("manual.unseen can only be true");
+    if (m.pages === undefined ? !m.unseen : !isIndex(m.pages) || m.pages <= m.cover) bad("manual.pages must be the number of scan pictures");
+    if (m.unseen && (rec.controls || rec.sections)) bad("manual.unseen: controls and sections mean that someone opened it");
+    if (m.others !== undefined && !(Array.isArray(m.others) && m.others.length && m.others.every(isItem))) bad("manual.others must list archive.org items");
     if (m.file !== undefined && !(isText(m.file, 200) && /\.pdf$/i.test(m.file) && !/[/\\]/.test(m.file))) bad("manual.file must be the PDF's name in the item");
     if (m.spreads !== undefined && typeof m.spreads !== "boolean") bad("manual.spreads must be true (two pages in a picture) or false");
     if (!Array.isArray(m.lang) || !m.lang.length || !m.lang.every((l) => /^[a-z]{2}$/.test(l))) bad("manual.lang must list language codes");
@@ -164,13 +167,16 @@ function slug(title) {
 function fromSet(set) {
   return (set.manuals || []).map((m) => {
     const region = m.region || set.region;
-    const rec = { id: slug(m.title) + (region ? "-" + region.toLowerCase() : ""), title: m.title };
+    const rec = { id: m.id || slug(m.title) + (region ? "-" + region.toLowerCase() : ""), title: m.title };
     if (m.alt) rec.alt = m.alt;
     if (region) rec.region = region;
     if (m.serial) rec.serial = m.serial;
     rec.manual = { archive: m.archive || set.archive };
     if (m.file) rec.manual.file = m.file;
-    Object.assign(rec.manual, { pages: m.pages, cover: m.cover || 0, lang: m.lang || set.lang });
+    if (m.pages) rec.manual.pages = m.pages;
+    Object.assign(rec.manual, { cover: m.cover || 0, lang: m.lang || set.lang });
+    if (set.unseen) rec.manual.unseen = true;
+    if (m.others) rec.manual.others = m.others;
     return rec;
   });
 }
@@ -246,10 +252,12 @@ function build(root, today) {
   const gamesDir = path.join(dir, "games");
   const now = fs.readdirSync(gamesDir).filter((d) => fs.statSync(path.join(gamesDir, d)).isDirectory());
   const setsDir = path.join(dir, "sets");
-  const sets = (fs.existsSync(setsDir) ? fs.readdirSync(setsDir) : []).filter((n) => n.endsWith(".json")).sort().map((n) => Object.assign({ name: n }, read(path.join(setsDir, n))));
+  const sets = (fs.existsSync(setsDir) ? fs.readdirSync(setsDir) : []).filter((n) => n.endsWith(".json"))
+    // sets of scans that someone looked at come first, so they win over the big unseen lists
+    .sort((a, b) => a.startsWith("all-") - b.startsWith("all-") || (a < b ? -1 : 1)).map((n) => Object.assign({ name: n }, read(path.join(setsDir, n))));
   const all = new Set(now.concat(sets.map((s) => s.system)).concat(Object.keys((prevIndex && prevIndex.files) || {})));
   for (const system of [...all].sort()) {
-    if (!buttons[system]) { errors.push(`games/${system}: add the console's buttons to buttons.json first`); continue; }
+    if (!buttons[system] && now.includes(system)) { errors.push(`games/${system}: add the console's buttons to buttons.json first`); continue; }
     const records = [];
     const sysDir = path.join(gamesDir, system);
     for (const f of (fs.existsSync(sysDir) ? fs.readdirSync(sysDir) : []).filter((n) => n.endsWith(".json")).sort()) {
@@ -264,7 +272,7 @@ function build(root, today) {
     for (const set of sets.filter((s) => s.system === system)) {
       const mine = new Set();
       for (const rec of fromSet(set)) {
-        const found = faults(rec, rec.id, buttons[system]);
+        const found = faults(rec, rec.id, buttons[system] || []);
         if (mine.has(rec.id)) found.push("two lines give this id");
         mine.add(rec.id);
         found.forEach((m) => errors.push(`sets/${set.name}: ${rec.title}: ${m}`));

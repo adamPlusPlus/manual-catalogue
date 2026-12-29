@@ -1,35 +1,567 @@
 {
  "format": 1,
- "version": 7,
- "updatedAt": "2026-12-28",
+ "version": 8,
+ "updatedAt": "2026-12-29",
  "files": {
+  "32x": {
+   "path": "32x.json",
+   "version": 1,
+   "sha256": "a6fcac20f28d25510a79d36de226827e72cc9ad9b99bc87b2bb2de96dba73eae",
+   "bytes": 26630,
+   "count": 105
+  },
+  "3do": {
+   "path": "3do.json",
+   "version": 1,
+   "sha256": "877006faf945361b7295f37bf45d38a1a2d343b511103c391cc9a6ef933b726b",
+   "bytes": 48461,
+   "count": 178
+  },
+  "3ds": {
+   "path": "3ds.json",
+   "version": 1,
+   "sha256": "f62290cf8625939af5330c289329c00c852a08fae63cfce9119597baea8f1572",
+   "bytes": 4194,
+   "count": 17
+  },
+  "amiga": {
+   "path": "amiga.json",
+   "version": 1,
+   "sha256": "abbead00c8ca026173d63b64dbcb92eb483fa58979e4c61535a83b1662459cee",
+   "bytes": 28726,
+   "count": 146
+  },
+  "amigacd32": {
+   "path": "amigacd32.json",
+   "version": 1,
+   "sha256": "926418415e971065fed258f08b54351cc3ad22afd877edd82fa1d13d6a241078",
+   "bytes": 14315,
+   "count": 64
+  },
+  "apple2": {
+   "path": "apple2.json",
+   "version": 1,
+   "sha256": "ecf7d857c994095b753e0abc15882b0a1dec63eab69047b7ebf3c4ce330269ad",
+   "bytes": 105756,
+   "count": 509
+  },
+  "archimedes": {
+   "path": "archimedes.json",
+   "version": 1,
+   "sha256": "d53ec94c8b08f46acf861b6bed39542731cfc55cc628594ad7d2181951f4d3a0",
+   "bytes": 1915,
+   "count": 6
+  },
+  "astrocade": {
+   "path": "astrocade.json",
+   "version": 1,
+   "sha256": "2fc752ebe35f4530ea6ac2a180d2678f1b719c962bb9ff4f102111e632fc1da0",
+   "bytes": 13082,
+   "count": 55
+  },
+  "atari2600": {
+   "path": "atari2600.json",
+   "version": 1,
+   "sha256": "c0cd937c81c323212f51a42210c188cdc251322d9559425cd8799c493da57131",
+   "bytes": 134626,
+   "count": 617
+  },
+  "atari5200": {
+   "path": "atari5200.json",
+   "version": 1,
+   "sha256": "e10213d4d6676c7d8f2850901fb8f5ef5c17ba241d16697aa5f673450a202ded",
+   "bytes": 31689,
+   "count": 148
+  },
+  "atari7800": {
+   "path": "atari7800.json",
+   "version": 1,
+   "sha256": "656909582a71751e4a0906c2883a219cd979bda8a5975353557f9af6aeec8af6",
+   "bytes": 32810,
+   "count": 143
+  },
+  "atari800": {
+   "path": "atari800.json",
+   "version": 1,
+   "sha256": "d4f2c0799a2ebb25b30f62a1cd89ffa0292b0aa57461f4bf268a6ca417f29de0",
+   "bytes": 129551,
+   "count": 660
+  },
+  "atarist": {
+   "path": "atarist.json",
+   "version": 1,
+   "sha256": "585360730f149c10bc0b1e2df216fc94ecfeed5ec67729a7585042ee2c95ecb8",
+   "bytes": 2551,
+   "count": 11
+  },
+  "bbcmicro": {
+   "path": "bbcmicro.json",
+   "version": 1,
+   "sha256": "e44f1b62fa8f33c74558456dc6f3747be5e310b9dc94cb98298edbeda294f2f7",
+   "bytes": 1242,
+   "count": 6
+  },
+  "c64": {
+   "path": "c64.json",
+   "version": 1,
+   "sha256": "04233f176907201835c1486e8ce0f2578af8b44c31bf82832da4063bcd11f8c1",
+   "bytes": 150139,
+   "count": 698
+  },
+  "cdi": {
+   "path": "cdi.json",
+   "version": 1,
+   "sha256": "54db8e5356d6d726b42bc4f13917d35bddcfc58383c192095fcd56134fd76d64",
+   "bytes": 4521,
+   "count": 20
+  },
+  "cdtv": {
+   "path": "cdtv.json",
+   "version": 1,
+   "sha256": "342f9d81923599317fa75f92beafa4ae665e337812d2ef30e327ef87ccb9d24f",
+   "bytes": 5014,
+   "count": 22
+  },
+  "channelf": {
+   "path": "channelf.json",
+   "version": 1,
+   "sha256": "a6d9bccb221a13d73aca5dd4b5deb341b16e5d4e387fac106b030b688fe8dd61",
+   "bytes": 4985,
+   "count": 22
+  },
+  "coleco": {
+   "path": "coleco.json",
+   "version": 1,
+   "sha256": "9b086c7d5942325fbd7665a4bf44b8240b5ecc547924f52d09d55e8b6f6bc5da",
+   "bytes": 62431,
+   "count": 272
+  },
+  "computer": {
+   "path": "computer.json",
+   "version": 1,
+   "sha256": "3cad1092074d8a034dc11aaa28056f719b5b2d0f2b3f3558f87e047149c64348",
+   "bytes": 427946,
+   "count": 2032
+  },
+  "cpc": {
+   "path": "cpc.json",
+   "version": 1,
+   "sha256": "e7c016c24ac0779192a6e684dc3188aff15bca31159cfd7c56faedb92d5e36dc",
+   "bytes": 7976,
+   "count": 33
+  },
+  "dos": {
+   "path": "dos.json",
+   "version": 1,
+   "sha256": "cc6a648679e98028f73dd1e209c30d93b2a6a2081c17fd873a8577dd5d1f0841",
+   "bytes": 137529,
+   "count": 631
+  },
+  "dragon32": {
+   "path": "dragon32.json",
+   "version": 1,
+   "sha256": "92f6f028266412752f5aa14c6cf339e52a0e7798843bb824958e6d6d1b530445",
+   "bytes": 11808,
+   "count": 58
+  },
+  "dreamcast": {
+   "path": "dreamcast.json",
+   "version": 1,
+   "sha256": "23b566b8a86254f4818d683badbe0aa4a6c63a60c983e6dbbad1e37ed0a8ee8a",
+   "bytes": 174784,
+   "count": 717
+  },
+  "fds": {
+   "path": "fds.json",
+   "version": 1,
+   "sha256": "f20cfe417eb868d1ee8432cf7c73b907b76be1a8b541c2c7ae8cb765762a8359",
+   "bytes": 35611,
+   "count": 141
+  },
+  "fmtowns": {
+   "path": "fmtowns.json",
+   "version": 1,
+   "sha256": "217fd86f10b96649ef27312832447f215eec476bf508ba45a455222c3fd1a97e",
+   "bytes": 605,
+   "count": 2
+  },
+  "gameandwatch": {
+   "path": "gameandwatch.json",
+   "version": 1,
+   "sha256": "3a3724a98cc9f5bf963625c1342c679d4889607601ecedd8a2d5940090fb320e",
+   "bytes": 3955,
+   "count": 17
+  },
+  "gamegear": {
+   "path": "gamegear.json",
+   "version": 1,
+   "sha256": "f3e9f5487b464f651dfde716f8a134b96210a38b87381eb6b929e07fd7420580",
+   "bytes": 10926,
+   "count": 47
+  },
+  "gb": {
+   "path": "gb.json",
+   "version": 1,
+   "sha256": "e208b8a6695807e1a668f32da6f370fe07f11525e9a0e30e63348e09ea06aeec",
+   "bytes": 119495,
+   "count": 517
+  },
   "gba": {
    "path": "gba.json",
-   "version": 5,
-   "sha256": "62fb8001ba956a76aab3e06fbbb78bf01d993572cd61646b71c263fced73bdbd",
-   "bytes": 41068,
-   "count": 10
+   "version": 6,
+   "sha256": "b288d980a3c4950d7f7d7b945b6f96c1334afc1ce39e2076c62d4bb4043d01b1",
+   "bytes": 190158,
+   "count": 616
+  },
+  "gbc": {
+   "path": "gbc.json",
+   "version": 1,
+   "sha256": "3e0f899b32b65e38bbbab64cfcd30a630dcc22505ac5f237f72e5f08bf6d1b17",
+   "bytes": 48323,
+   "count": 195
+  },
+  "genesis": {
+   "path": "genesis.json",
+   "version": 1,
+   "sha256": "3dc29ec51f103ba7106b4445e3c24a3608031510fcba3ee3dd347fbab4d08112",
+   "bytes": 49065,
+   "count": 223
+  },
+  "gx4000": {
+   "path": "gx4000.json",
+   "version": 1,
+   "sha256": "1d13be200a3ae7ed3db779397b06b04da02dac838c8cf456899fccf6da2d4293",
+   "bytes": 5303,
+   "count": 27
+  },
+  "handheld": {
+   "path": "handheld.json",
+   "version": 1,
+   "sha256": "7d64f46836c63ea49fba4fcc179ddac823b4bc780eae0641ae6982afa8a1f6cc",
+   "bytes": 55631,
+   "count": 263
+  },
+  "intv": {
+   "path": "intv.json",
+   "version": 1,
+   "sha256": "273d00a2ee2c129e03a2fe721943ac7569e3ca374b7138b0206a1e24f920e73e",
+   "bytes": 19531,
+   "count": 90
+  },
+  "jaguar": {
+   "path": "jaguar.json",
+   "version": 1,
+   "sha256": "3f4917914ec6935b48f2eea7ef319ca446f5e1b4b9885c1d6edddfbdfa3fab4d",
+   "bytes": 23416,
+   "count": 103
+  },
+  "laserdisc": {
+   "path": "laserdisc.json",
+   "version": 1,
+   "sha256": "b04b00edac417f9b43acb7978cd3553343b94013ffeecf68c8922a9ed8b5d037",
+   "bytes": 1459,
+   "count": 8
+  },
+  "lynx": {
+   "path": "lynx.json",
+   "version": 1,
+   "sha256": "0f5b166485769d0048cbe044b49a16212c96179f1a43915942c6a2a89a62dab1",
+   "bytes": 50310,
+   "count": 222
+  },
+  "mac": {
+   "path": "mac.json",
+   "version": 1,
+   "sha256": "c9926a9bee706d68be28d7c021212b446de91954156aaa4cf776d8c0c912f6c4",
+   "bytes": 21514,
+   "count": 84
+  },
+  "msx": {
+   "path": "msx.json",
+   "version": 1,
+   "sha256": "3c1d218175e86cce55b212e23e6fc27085caea0817f74cf5cd84acc4c1c4b020",
+   "bytes": 78795,
+   "count": 382
+  },
+  "n64": {
+   "path": "n64.json",
+   "version": 1,
+   "sha256": "3e4fabfcd9d7d936c0942c3ebfc3732b919f962c7f69f6bc74b42c6cebcc0edf",
+   "bytes": 95705,
+   "count": 420
+  },
+  "nds": {
+   "path": "nds.json",
+   "version": 1,
+   "sha256": "448bc6fd6f19493e17425d46052ad20ce57c65e8e871d9bcd65b352249ab4434",
+   "bytes": 74653,
+   "count": 313
+  },
+  "neogeo": {
+   "path": "neogeo.json",
+   "version": 1,
+   "sha256": "8e6243e636e760a31237f349b3b86201dd28f4267542ccdff78f5e4aec8d581b",
+   "bytes": 47448,
+   "count": 191
+  },
+  "neogeocd": {
+   "path": "neogeocd.json",
+   "version": 1,
+   "sha256": "f8d3923d1e7bed485347e2c891428c327318cec7ed634f695f71c3daafbe9b18",
+   "bytes": 330,
+   "count": 1
+  },
+  "nes": {
+   "path": "nes.json",
+   "version": 1,
+   "sha256": "ff94ae680c46d68d7c7a6a4c19d2160daf2461d36a346874a9c506a03da55b67",
+   "bytes": 303026,
+   "count": 1266
+  },
+  "ngc": {
+   "path": "ngc.json",
+   "version": 1,
+   "sha256": "e0f97e0a5cd7c244ed78b49b011c339f987a50ba15526e66ef4a6ad6fd4cbd01",
+   "bytes": 29462,
+   "count": 120
+  },
+  "ngp": {
+   "path": "ngp.json",
+   "version": 1,
+   "sha256": "69c695681ae91d7e107501ecb1337bb419f9be4f4d2eb042950ab0a4fa94d52e",
+   "bytes": 915,
+   "count": 3
+  },
+  "ngpc": {
+   "path": "ngpc.json",
+   "version": 1,
+   "sha256": "de428cefa2e3ac4d4e40076507830f21afa34f613440ee846669938282e134cb",
+   "bytes": 11423,
+   "count": 45
+  },
+  "odyssey2": {
+   "path": "odyssey2.json",
+   "version": 1,
+   "sha256": "fe91aaf4ae50497fa3a818a1a2b06078279bc28adb35699552b183c60ae56e53",
+   "bytes": 38225,
+   "count": 163
+  },
+  "pc": {
+   "path": "pc.json",
+   "version": 1,
+   "sha256": "1553ecc6984e994a679bbb6f64beb26387cd5268d027f55603d67dbe448b89aa",
+   "bytes": 179850,
+   "count": 843
+  },
+  "pc88": {
+   "path": "pc88.json",
+   "version": 1,
+   "sha256": "a8b2edc7cc1421c6f32864045fa50f370eac1ecaac0b1b40bb82978a207f6985",
+   "bytes": 1677,
+   "count": 8
+  },
+  "pc98": {
+   "path": "pc98.json",
+   "version": 1,
+   "sha256": "a135bde8f135d57f9e37954543fb0b8f254856485b5c0402df4e4573904798f8",
+   "bytes": 85511,
+   "count": 418
+  },
+  "pce": {
+   "path": "pce.json",
+   "version": 1,
+   "sha256": "88cc5d8bef759eb822ba1d1dccf96a116f8ce55be9064a6040d41e5097a36737",
+   "bytes": 77198,
+   "count": 332
+  },
+  "pcecd": {
+   "path": "pcecd.json",
+   "version": 1,
+   "sha256": "c30e16484abf3c7019a3c5f1bc0f1e968704ccf3ee3258659aba53e7221c4162",
+   "bytes": 4030,
+   "count": 17
+  },
+  "pcfx": {
+   "path": "pcfx.json",
+   "version": 1,
+   "sha256": "6c29658edcb7ca10368738540d6e89fd9fc3849f84cab5b8d000e35c9315e3a2",
+   "bytes": 528,
+   "count": 2
+  },
+  "pokemini": {
+   "path": "pokemini.json",
+   "version": 1,
+   "sha256": "cbf049191bd7fbe85d009d363907d12850657c48d6605703f43d3e4527b2bddc",
+   "bytes": 312,
+   "count": 1
   },
   "ps2": {
    "path": "ps2.json",
-   "version": 2,
-   "sha256": "2daf4bd7d0724a59d90bda4d7013143a82fa8908b8028777b178032d74dd4954",
-   "bytes": 562595,
-   "count": 1904
+   "version": 3,
+   "sha256": "a911c24e62b8517637a1ce11efb4468346c9d7621c76c231957b20432244c35b",
+   "bytes": 627865,
+   "count": 2184
+  },
+  "ps3": {
+   "path": "ps3.json",
+   "version": 1,
+   "sha256": "1d84a4ef4e4646b02ab333b0cddb19900768b163d3e42036c6d2960938ba79d3",
+   "bytes": 18805,
+   "count": 86
+  },
+  "ps4": {
+   "path": "ps4.json",
+   "version": 1,
+   "sha256": "4bb39cfe22511b5b041695f071b242ceb066f3e628ff812e7687e40a2f2622a3",
+   "bytes": 3195,
+   "count": 12
+  },
+  "psp": {
+   "path": "psp.json",
+   "version": 1,
+   "sha256": "e1d01f3baefeda876c158a02be420c5588ff843485a385046aa1674341afa272",
+   "bytes": 128446,
+   "count": 476
+  },
+  "psvita": {
+   "path": "psvita.json",
+   "version": 1,
+   "sha256": "5695607cd218bd8e1f0620d8349b485ee91896554aa57d45775159aa3a624ca4",
+   "bytes": 2476,
+   "count": 9
   },
   "psx": {
    "path": "psx.json",
-   "version": 5,
-   "sha256": "b90f9dc6a094fac83473bbff2f9dab18f6bcf884e6e24a54f1b505516aeb1fe9",
-   "bytes": 143007,
-   "count": 114
+   "version": 6,
+   "sha256": "1ad1f2b4254defe18902671450881edac20ae233b1f21de5d170677b95afbc8b",
+   "bytes": 401698,
+   "count": 1267
+  },
+  "saturn": {
+   "path": "saturn.json",
+   "version": 1,
+   "sha256": "7092914a50262f8ec7c48e6b9122b99f85facfdbe59e6cc13c3862a91ce95781",
+   "bytes": 209062,
+   "count": 808
+  },
+  "segacd": {
+   "path": "segacd.json",
+   "version": 1,
+   "sha256": "2216daaaa785c87dc5727b6d9dcf4f1ef92f50ee7691b034adb7f6e36c1d4db8",
+   "bytes": 63639,
+   "count": 258
+  },
+  "sg1000": {
+   "path": "sg1000.json",
+   "version": 1,
+   "sha256": "c05e55583f69dae400d71fe5168ef625f405c327fff3e39697367bd975a8fec4",
+   "bytes": 41940,
+   "count": 195
+  },
+  "sms": {
+   "path": "sms.json",
+   "version": 1,
+   "sha256": "97f711d9248ff7434b940446e4e8a2cf68587cb94e07dbfcd34c447657716b97",
+   "bytes": 148223,
+   "count": 627
   },
   "snes": {
    "path": "snes.json",
+   "version": 2,
+   "sha256": "acffbb4b06c592793d3fdbe0c6a9c9f150bd7d7d77d164dfba2df59e2926d05d",
+   "bytes": 471991,
+   "count": 1864
+  },
+  "switch": {
+   "path": "switch.json",
    "version": 1,
-   "sha256": "bca608f9a4a554553c8af2870cce365209f61e4138d352c6e244fc2209c3160f",
-   "bytes": 206204,
-   "count": 724
+   "sha256": "56b7892f4f77f9adbeff93dd63e6f84c4741e5d9ddeabf95fafcecf48486e74b",
+   "bytes": 1353,
+   "count": 6
+  },
+  "trs80": {
+   "path": "trs80.json",
+   "version": 1,
+   "sha256": "3165a127e8146cfdb44963ceda81594bb0d7704ec60e38490ea9ef36e127e8b6",
+   "bytes": 758,
+   "count": 3
+  },
+  "vb": {
+   "path": "vb.json",
+   "version": 1,
+   "sha256": "1bb6f858e661110a3e35031b9f2a5de48f0e1dba73013d5682de1fb91dea887e",
+   "bytes": 9112,
+   "count": 38
+  },
+  "vectrex": {
+   "path": "vectrex.json",
+   "version": 1,
+   "sha256": "4b2893ae4e1df09aeebfdddcafaf96d01a2771f638d4f5e79c530df644a3164f",
+   "bytes": 455,
+   "count": 2
+  },
+  "wii": {
+   "path": "wii.json",
+   "version": 1,
+   "sha256": "cca1eb3050703bb37fa562f80e5ab82bc9ab148f186df257f81a84e611153245",
+   "bytes": 28473,
+   "count": 130
+  },
+  "wiiu": {
+   "path": "wiiu.json",
+   "version": 1,
+   "sha256": "8a4913d08ee6886313e4c26f3d71027e57cacbb7b1f0971064e158875d909f7f",
+   "bytes": 3734,
+   "count": 16
+  },
+  "ws": {
+   "path": "ws.json",
+   "version": 1,
+   "sha256": "67be8df248b2c9065e142e93fd040c7066168ef3c2858bbe9c60db02e4fa7d21",
+   "bytes": 12375,
+   "count": 44
+  },
+  "wsc": {
+   "path": "wsc.json",
+   "version": 1,
+   "sha256": "6ca9fcbb1ac9f1ee93a6f63f6e23b13a113ce37cad7b3917277951e161b036b0",
+   "bytes": 12659,
+   "count": 43
+  },
+  "x68000": {
+   "path": "x68000.json",
+   "version": 1,
+   "sha256": "1411c64580e7008d3afb90cdd81865d3886274a34e00b6359c2187717e7548dc",
+   "bytes": 2528,
+   "count": 11
+  },
+  "xbox": {
+   "path": "xbox.json",
+   "version": 1,
+   "sha256": "029861867884b16b4b35945cf40c07a192b7259a8ee7177460e67933a49214af",
+   "bytes": 115622,
+   "count": 562
+  },
+  "xbox360": {
+   "path": "xbox360.json",
+   "version": 1,
+   "sha256": "bc575ecba9c9fe5e1482952681fdd720fd6fd84d091b31b721f1bc2732e066bb",
+   "bytes": 21994,
+   "count": 100
+  },
+  "xboxone": {
+   "path": "xboxone.json",
+   "version": 1,
+   "sha256": "054489c71d6f8a2266a29a2871007829cbd3adc296bb75f37262855f13f3f242",
+   "bytes": 999,
+   "count": 4
+  },
+  "zx": {
+   "path": "zx.json",
+   "version": 1,
+   "sha256": "afea7d1a27ae2724f0e4bb28fd5f65b45a60f54c16c7877f29d92b3859de15e1",
+   "bytes": 2660,
+   "count": 11
   }
  }
 }

@@ -10,7 +10,7 @@ Read it at `https://raw.githubusercontent.com/adamPlusPlus/manual-catalogue/main
 | `v1/index.json` | Each console's file, with its version, sha256, size and record count. Read this first. |
 | `v1/<console>.json` | One record per game edition. The console ids are those of [emulator-catalogue](https://github.com/adamPlusPlus/emulator-catalogue). |
 | `games/<console>/<id>.json` | The files people edit. `v1` is built from them and from `sets/`. |
-| `sets/*.json` | Long lists of scans that have no contents yet, one manual on each line. A game's own file in `games/` replaces its line here. |
+| `sets/*.json` | Long lists of scans that have no contents yet, one manual on each line. A game's own file in `games/` replaces its line here. The `all-*` lists are made by `scripts/import/lists.py`. |
 | `buttons.json` | Each console's buttons, named as the console prints them. |
 
 ## A record
@@ -18,7 +18,7 @@ Read it at `https://raw.githubusercontent.com/adamPlusPlus/manual-catalogue/main
 | Field | Meaning |
 |---|---|
 | `id`, `title`, `alt`, `region`, `serial` | The game's edition. `alt` lists other names it goes by. `region` is missing when the scan's region hasn't been looked at. |
-| `manual` | A scan on archive.org: `archive` (the item), `file` (when the item holds many manuals), `cover` and `pages` (scan pictures, counted from 0), `coverSide` (when that picture shows the back cover too, the half with the front), `spreads` (true: two pages in one picture; missing: not looked at), `lang`. |
+| `manual` | A scan on archive.org: `archive` (the item), `file` (when the item holds many manuals), `cover` and `pages` (scan pictures, counted from 0), `coverSide` (when that picture shows the back cover too, the half with the front), `spreads` (true: two pages in one picture; missing: not looked at), `lang`, `others` (more scans of the same manual). `unseen: true` means nobody has opened this scan yet, so its title is what the source calls it and `pages` may be missing. |
 | `controls` | `button` is the line to print. `press` lists the same buttons one by one, `how` says hold, twice or together, `mode` says when it applies, `does` says what happens, and `short` says it in 24 characters. |
 | `sections` | The manual's contents, in its own order. See below. |
 | `palette` | Colours that suit the game, picked from its cover or pages: `paper`, `panel`, `ink`, `accent`, `accent2`. |
@@ -49,8 +49,11 @@ Small enough to read at a glance: aim for 300 characters or less.
 spaces as `%20` and leave every other character as it is: archive.org fails on `%28`, `%5B`, `%26` and `%27`. A file with
 `#` in its name has no working address, so it isn't listed.
 
-The US PlayStation 2 and Super Nintendo scans are Kirkland's Manual Labor sets. The PlayStation list holds only scans whose
-first picture was looked at and is the manual's front cover.
+Two ids aren't consoles: `computer` holds manuals whose source doesn't say which computer, and `handheld` holds
+electronic handheld games. `pc` is Windows, or a PC game whose source doesn't say more.
+
+The US PlayStation 2 and Super Nintendo scans are Kirkland's Manual Labor sets. The PlayStation list in
+`sets/psx-us.json` holds only scans whose first picture was looked at and is the manual's front cover.
 
 ## What "checked" means
 
