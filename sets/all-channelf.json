@@ -49,6 +49,7 @@
 {"id": "spitfire", "title": "Spitfire", "archive": "fairchild-channel-f-videocart-4-spitfire-manual", "lang": ["en"], "pages": 6},
 {"id": "spitfire-de", "title": "Spitfire", "archive": "retrokit-manuals", "pack": "channelf/channelf-compressed.zip", "file": "Spitfire (de).pdf", "lang": ["de"]},
 {"id": "spitfire-sv", "title": "Spitfire", "archive": "retrokit-manuals", "pack": "channelf/channelf-compressed.zip", "file": "Spitfire (sv).pdf", "lang": ["sv"]},
+{"id": "super-chess", "title": "Super Chess", "archive": "tosec-pix-full-2022-07-10", "pack": "Fairchild/VES & Channel F/Manuals/Games/Fairchild VES & Channel F - Manuals - Games.7z", "file": "Super Chess (1976)(Fairchild)/Super Chess (1976)(Fairchild).pdf", "lang": ["en"]},
 {"id": "tic-tac-toe-shooting-gallery-doodle-quadra-doodle", "title": "Tic-Tac-Toe, Shooting Gallery, Doodle, Quadra-Doodle", "archive": "retrokit-manuals", "pack": "channelf/channelf-compressed.zip", "file": "Tic-Tac-Toe, Shooting Gallery, Doodle, Quadra-Doodle (en).pdf", "lang": ["en"]},
 {"id": "tic-tac-toe-shooting-gallery-doodle-quadra-doodle-de", "title": "Tic-Tac-Toe, Shooting Gallery, Doodle, Quadra-Doodle", "archive": "retrokit-manuals", "pack": "channelf/channelf-compressed.zip", "file": "Tic-Tac-Toe, Shooting Gallery, Doodle, Quadra-Doodle (de).pdf", "lang": ["de"]},
 {"id": "tic-tac-toe-shooting-gallery-doodle-quadra-doodle-sv", "title": "Tic-Tac-Toe, Shooting Gallery, Doodle, Quadra-Doodle", "archive": "retrokit-manuals", "pack": "channelf/channelf-compressed.zip", "file": "Tic-Tac-Toe, Shooting Gallery, Doodle, Quadra-Doodle (sv).pdf", "lang": ["sv"]},
@@ -56,5 +57,7 @@
 {"id": "video-blackjack-de", "title": "Video Blackjack", "archive": "retrokit-manuals", "pack": "channelf/channelf-compressed.zip", "file": "Video Blackjack (de).pdf", "lang": ["de"]},
 {"id": "video-blackjack-sv", "title": "Video Blackjack", "archive": "retrokit-manuals", "pack": "channelf/channelf-compressed.zip", "file": "Video Blackjack (sv).pdf", "lang": ["sv"]},
 {"id": "video-whizball", "title": "Video Whizball", "archive": "fairchild-channel-f-videocart-20-video-whizball-manual", "lang": ["en"], "pages": 8},
-{"id": "video-whizball-de", "title": "Video Whizball", "archive": "retrokit-manuals", "pack": "channelf/channelf-compressed.zip", "file": "Video Whizball (de).pdf", "lang": ["de"]}
+{"id": "video-whizball-de", "title": "Video Whizball", "archive": "retrokit-manuals", "pack": "channelf/channelf-compressed.zip", "file": "Video Whizball (de).pdf", "lang": ["de"]},
+{"id": "videocart-1", "title": "Videocart-1", "archive": "tosec-pix-full-2022-07-10", "pack": "Fairchild/VES & Channel F/Manuals/Games/Fairchild VES & Channel F - Manuals - Games.7z", "file": "Videocart-1 (1976)(Fairchild)/Videocart-1 (1976)(Fairchild).pdf", "lang": ["en"]},
+{"id": "videocart-3", "title": "Videocart-3", "archive": "tosec-pix-full-2022-07-10", "pack": "Fairchild/VES & Channel F/Manuals/Games/Fairchild VES & Channel F - Manuals - Games.7z", "file": "Videocart-3 (1976)(Fairchild)/Videocart-3 (1976)(Fairchild).pdf", "lang": ["en"]}
 ]}

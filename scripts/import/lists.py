@@ -281,6 +281,55 @@ def rows_from_whole():
                     yield WHOLE[r["id"]], t, region, {"archive": r["id"], "file": f[0], "lang": langs or ["en"]}
 
 
+TOSEC = "tosec-pix-full-2022-07-10"
+TOSEC_SYS = {"3DO/3DO Interactive Multiplayer": "3do", "Acorn/Archimedes": "archimedes", "Acorn/BBC": "bbcmicro", "Amstrad/CPC": "cpc", "Amstrad/GX4000": "gx4000",
+             "APF/Imagination Machine": "apfimag", "Apple/II": "apple2", "Atari/2600 & VCS": "atari2600", "Atari/5200": "atari5200", "Atari/7800": "atari7800",
+             "Atari/8bit": "atari800", "Atari/Jaguar": "jaguar", "Atari/Jaguar CD": "jaguarcd", "Atari/Lynx": "lynx", "Atari/ST": "atarist",
+             "Bally/Professional Arcade & Astrocade": "astrocade", "Bandai/Playdia": "playdia", "Coleco/ColecoVision": "coleco", "Coleco/ColecoVision ADAM": "adam",
+             "Commodore/Amiga": "amiga", "Commodore/Amiga CD32": "amigacd32", "Commodore/Amiga CDTV": "cdtv", "Commodore/C16, C116 & Plus-4": "plus4",
+             "Commodore/C64": "c64", "Commodore/VIC20": "vic20", "Dragon Data/Dragon": "dragon32", "EACA/EG2000 Colour Genie": "cgenie", "Entex/Adventure Vision": "advision",
+             "Fairchild/VES & Channel F": "channelf", "IBM/PC Compatibles": "dos", "Mattel/HyperScan": "hyperscan", "Mattel/Intellivision": "intv", "Microsoft/Xbox": "xbox",
+             "Microsoft/Xbox 360": "xbox360", "MSX/Palcom": "msx", "Multi-format": "computer", "NEC/PC-Engine & TurboGrafx-16": "pce",
+             "NEC/PC-Engine CD & TurboGrafx-16 CD": "pcecd", "Nintendo/3DS": "3ds", "Nintendo/64": "n64", "Nintendo/DS": "nds", "Nintendo/Game Boy Advance": "gba",
+             "Nintendo/Super Famicom & Super Entertainment System": "snes", "Nintendo/Virtual Boy": "vb", "Nintendo/Wii": "wii", "Nintendo/Wii U": "wiiu", "Philips/CD-i": "cdi",
+             "Sega/32X": "32x", "Sega/Dreamcast": "dreamcast", "Sega/Mark III & Master System": "sms", "Sega/Mega Drive & Genesis": "genesis", "Sega/Mega-CD & Sega CD": "segacd",
+             "Sega/Pico": "pico", "Sega/Saturn": "saturn", "SNK/Neo-Geo AES": "neogeo", "Sony/PlayStation": "psx", "Sony/PlayStation Portable": "psp",
+             "Tandy Radio Shack/TRS-80 Color Computer": "coco", "Technosys/Aamber Pegasus": "pegasus", "Texas Instruments/TI-73": "ti73", "Texas Instruments/TI-99 4A": "ti99",
+             "VTech/V.Flash Home Edutainment System": "vflash", "iQue/Player": "ique"}
+TOSEC_PART = re.compile(r"\[[^\]]*(reference|ref card|map|poster|survey|codes?\b|codewheel|newspaper|quick ?start|letter|overlay|inlay|insert|addendum|supplement|data card|cluebook|"
+                        r"hint|registration|advert|catalog|sticker|card)[^\]]*\]", re.I)
+
+
+def bare(t):
+    t = slug(t).replace("-", " ")
+    return re.sub(r"\b(the|and|a)\b|\s", "", t)
+
+
+def rows_from_tosec():
+    """tosec-pix.jsonl: the PDFs inside TOSEC-PIX's archives, "Title (year)(publisher)(region)[note].pdf" """
+    p = os.path.join(HERE, "scripts/import/tosec-pix.jsonl")
+    for line in open(p, encoding="utf-8") if os.path.exists(p) else ():
+        r = json.loads(line)
+        name = r["file"].split("/")[-1][:-4]
+        m = re.match(r"(.+?) \((\d\d|\d{4}|[\dx]{4})(?:-\d\d)*\)(.*)$", name)
+        system = TOSEC_SYS.get(r["system"])
+        if not m or not system:
+            yield None, "TOSEC name not understood", r["system"], name
+            continue
+        if TOSEC_PART.search(m[3]):
+            yield None, "TOSEC: a card, map or other part", r["system"], name
+            continue
+        tags = re.findall(r"\(([^()]*)\)", m[3])
+        tags = tags[1:]  # the first is the publisher
+        region = next((REG[t.lower()] for t in tags if t.lower() in REG), "") or ("EU" if {"GB", "DE", "FR", "ES", "IT", "NL"} & set(tags) else "")
+        langs = [x for t in tags for x in t.split("-") if re.fullmatch("[a-z]{2}(-[a-z]{2})*", t) and x in LANG.values()]
+        langs = langs or [{"DE": "de", "FR": "fr", "ES": "es", "IT": "it", "NL": "nl", "JP": "ja", "KR": "ko", "CN": "zh", "BR": "pt"}[t] for t in map(str.upper, tags)
+                          if t in ("DE", "FR", "ES", "IT", "NL", "JP", "KR", "CN", "BR")][:1]
+        if system == "dos" and m[2] >= "1996":
+            system = "pc"
+        yield system, the(m[1]).strip()[:120], region, {"archive": TOSEC, "pack": r["archive"], "file": r["file"], "lang": langs or ["en"]}
+
+
 def with_pages(rows, left):
     """Fills in how many page pictures each scan has; names the file when an item holds several; drops items with nothing to open."""
     p = os.path.join(SRC, "pages.jsonl")
@@ -425,6 +474,25 @@ def main():
         if system == "mame":
             row["serial"] = key
         add(system, m["title"], m["region"], row, "from retrokit's zips")
+    # TOSEC-PIX, only what isn't there yet: names differ between sources, so compare them loosely
+    there = collections.defaultdict(set)
+    group = {"pc": "computers", "dos": "computers", "computer": "computers", "dragon32": "computers", "coco": "computers"}
+    for system, rows in sets.items():
+        for r in rows.values():
+            there[group.get(system, system), bare(r["title"])].add(r.get("region", ""))
+    for system, i in have:
+        g = re.match(r"(.*?)(?:-(us|eu|jp|au|kr|world))?$", i)
+        there[group.get(system, system), bare(g[1])].add({"world": "World"}.get(g[2], (g[2] or "").upper()))
+    for system, t, region, m in rows_from_tosec():
+        if system is None:
+            left[t].append([region, m])
+            continue
+        seen = there[group.get(system, system), bare(t)]
+        if seen and (not region or region in seen or "" in seen):
+            n["TOSEC has it too"] += 1
+            continue
+        add(system, t, region, m, "from TOSEC")
+        seen.add(region)
     flat = with_pages({(s, i): r for s, rows in sets.items() for i, r in rows.items()}, left)
     sets = collections.defaultdict(dict)
     for (s, i), r in flat.items():

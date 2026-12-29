@@ -37,6 +37,7 @@
 {"id": "arctic-tale-us", "title": "Arctic Tale", "region": "US", "archive": "arctic-tale-usa-manual", "lang": ["en"], "pages": 20},
 {"id": "astro-boy-omega-factor", "title": "Astro Boy - Omega Factor", "archive": "astro-boy-omega-factor-ukv-manual", "lang": ["en"], "pages": 48},
 {"id": "astro-boy-omega-factor-jp", "title": "Astro Boy - Omega Factor", "region": "JP", "archive": "Astroboy_2003_Sega_JP", "pages": 14, "lang": ["ja"]},
+{"id": "astroboy-jp", "title": "Astroboy", "region": "JP", "archive": "tosec-pix-full-2022-07-10", "pack": "Nintendo/Game Boy Advance/Manuals/Games/Nintendo Game Boy Advance - Manuals - Games.7z", "file": "Astroboy (2003)(Sega)(JP)/Astroboy (2003)(Sega)(JP).pdf", "lang": ["ja"]},
 {"id": "atari-anniversary-advance", "title": "Atari Anniversary Advance", "archive": "retrokit-manuals", "pack": "gba/gba-compressed.zip", "file": "Atari Anniversary Advance (en).pdf", "lang": ["en"]},
 {"id": "atlantis-the-lost-empire", "title": "Atlantis - The Lost Empire", "archive": "disneys-atlantis-the-lost-empire-gba-manual", "lang": ["en"], "pages": 17},
 {"id": "atlantis-the-lost-empire-pt", "title": "Atlantis - The Lost Empire", "archive": "atlantis-the-lost-empire-agb-atlx-hol", "lang": ["pt"], "pages": 32},

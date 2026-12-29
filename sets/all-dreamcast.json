@@ -492,6 +492,7 @@
 {"id": "q-bert", "title": "Q-bert", "archive": "retrokit-manuals", "pack": "dreamcast/dreamcast-compressed.zip", "file": "Q-bert (en).pdf", "lang": ["en"]},
 {"id": "q-bert-us", "title": "Q Bert", "region": "US", "archive": "Q-Bert_2000_U", "pages": 16, "lang": ["en"]},
 {"id": "quake-iii-arena", "title": "Quake III Arena", "archive": "Quake_III_Arena_2000_E-Fr", "pages": 33, "lang": ["en"], "others": ["Quake_III_Arena_Dreamcast"]},
+{"id": "quake-iii-arena-broadband-adapter-insert-us", "title": "Quake III Arena Broadband Adapter Insert", "region": "US", "archive": "tosec-pix-full-2022-07-10", "pack": "Sega/Dreamcast/Manuals/Games/Sega Dreamcast - Manuals - Games.7z", "file": "Quake III Arena Broadband Adapter Insert (2000)(Sega)(US)/Quake III Arena Broadband Adapter Insert (2000)(Sega)(US).pdf", "lang": ["en"]},
 {"id": "quake-iii-arena-eu", "title": "Quake III - Arena", "region": "EU", "archive": "SEGADreamcastManuals_201812", "file": "Quake III Arena (Europe).pdf", "lang": ["fr"], "pages": 33},
 {"id": "quake-iii-arena-pt", "title": "Quake III Arena", "archive": "Quake_III_Arena_200x_Br", "pages": 36, "lang": ["pt"]},
 {"id": "quake-iii-arena-us", "title": "Quake III Arena", "region": "US", "archive": "Quake_III_Arena_2000_Sega_US", "pages": 18, "lang": ["en"], "others": ["Quake_III_Arena_2000_U_color"]},

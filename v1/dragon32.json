@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"dragon32","version":2,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"dragon32","version":3,"updatedAt":"2026-12-29","records":[
 {"id":"android-attack","title":"Android Attack","manual":{"archive":"Android_Attack_1982_Microdeal","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"backgammon","title":"Backgammon","manual":{"archive":"Backgammon_1983_Oasis","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"blochead","title":"Blochead","manual":{"archive":"Blochead_1983_Dragon_Data","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
@@ -10,6 +10,7 @@
 {"id":"dragon-chess","title":"Dragon Chess","manual":{"archive":"Dragon_Chess_1983_Oasis","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"dragon-hawk","title":"Dragon Hawk","manual":{"archive":"Dragon_Hawk_1983_Microdeal","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"dragon-trek","title":"Dragon Trek","manual":{"archive":"Dragon_Trek_1983_Salamander_Software","pages":12,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"drone-datatank","title":"Drone Datatank","manual":{"archive":"tosec-pix-full-2022-07-10","pack":"Dragon Data/Dragon/Manuals/Games/Dragon Data Dragon - Manuals - Games.7z","file":"Drone Datatank (1983)(Cable Software)/Drone Datatank (1983)(Cable Software).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"dungeon-raid","title":"Dungeon Raid","manual":{"archive":"Dungeon_Raid_1984_Microdeal","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"eight-ball","title":"Eight Ball","manual":{"archive":"Eight_Ball_1983_Microdeal","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"el-diablero","title":"El Diablero","manual":{"archive":"El_Diablero_1982_Dragon_Data","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

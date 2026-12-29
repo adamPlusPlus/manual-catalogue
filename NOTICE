@@ -3,3 +3,6 @@ The manuals themselves belong to their publishers; this repository links to scan
 
 Many scan links, titles and languages in sets/all-*.json come from retrokit's manual list (github.com/obrie/retrokit, GPL-3.0),
 and from the Internet Archive's Console Manuals, Computer Game Manuals and Handheld Game Manuals collections.
+
+The list in scripts/import/tosec-pix.jsonl is the file names of TOSEC-PIX (https://www.tosecdev.org), a catalogue of
+scans by The Old School Emulation Center, as kept in archive.org's item tosec-pix-full-2022-07-10.

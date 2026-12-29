@@ -79,8 +79,8 @@ function faults(rec, fileId, buttons) {
     if (m.pages === undefined ? !m.unseen : !isIndex(m.pages) || m.pages <= m.cover) bad("manual.pages must be the number of scan pictures");
     if (m.unseen && (rec.controls || rec.sections)) bad("manual.unseen: controls and sections mean that someone opened it");
     if (m.others !== undefined && !(Array.isArray(m.others) && m.others.length && m.others.every(isItem))) bad("manual.others must list archive.org items");
-    if (m.file !== undefined && !(isText(m.file, 200) && /\.pdf$/i.test(m.file) && !/[/\\]/.test(m.file))) bad("manual.file must be the PDF's name in the item");
-    if (m.pack !== undefined && !(isText(m.pack, 200) && /^[a-z0-9-]+\/[a-z0-9-]+\.zip$/.test(m.pack) && m.file && m.pages === undefined)) bad("manual.pack must be a zip in the item, with manual.file in it and no page count");
+    if (m.file !== undefined && !(isText(m.file, 250) && /\.pdf$/i.test(m.file) && !(m.pack ? /\\/ : /[/\\]/).test(m.file))) bad("manual.file must be the PDF's name in the item");
+    if (m.pack !== undefined && !(isText(m.pack, 200) && /^[^/\\]+(\/[^/\\]+)*\.(zip|7z)$/.test(m.pack) && m.file && m.pages === undefined)) bad("manual.pack must be a zip or 7z file in the item, with manual.file in it and no page count");
     if (m.spreads !== undefined && typeof m.spreads !== "boolean") bad("manual.spreads must be true (two pages in a picture) or false");
     if (!Array.isArray(m.lang) || !m.lang.length || !m.lang.every((l) => /^[a-z]{2}$/.test(l))) bad("manual.lang must list language codes");
     if (m.region && !REGIONS.includes(m.region)) bad("manual.region is not a known region");

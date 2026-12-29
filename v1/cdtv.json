@@ -1,10 +1,11 @@
-{"format":1,"kind":"manuals","system":"cdtv","version":2,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"cdtv","version":3,"updatedAt":"2026-12-29","records":[
 {"id":"3-5-external-disk-drive-model-1411","title":"3.5 External Disk Drive Model 1411","manual":{"archive":"3.5_External_Disk_Drive_Model_1411_1991-09_Commodore","pages":23,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"a-long-hard-day-at-the-ranch","title":"A Long Hard Day at the Ranch","manual":{"archive":"Long_Hard_Day_at_the_Ranch_A_1991_Discis","pages":15,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"cdtv-hook-up","title":"CDTV Hook Up","manual":{"archive":"CDTV_Hook_Up_Manual_1991_Commodore","pages":34,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"cinderella-the-original-fairy-tale","title":"Cinderella - The Original Fairy Tale","manual":{"archive":"Cinderella_The_Original_Fairy_Tale_1991_Discis","pages":15,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"classic-board-games","title":"Classic Board Games","manual":{"archive":"Classic_Board_Games_1991_Merit_Software","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"cubulus-and-magic-serpent","title":"Cubulus & Magic Serpent","manual":{"archive":"Cubulus_Magic_Serpent_1991_Software_2000","pages":9,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"e-s-s-mega","title":"E.S.S. Mega","manual":{"archive":"tosec-pix-full-2022-07-10","pack":"Commodore/Amiga CDTV/Manuals/Games/Commodore Amiga CDTV - Manuals - Games.7z","file":"E.S.S. Mega (1992)(Tomahawk)/E.S.S. Mega (1992)(Tomahawk).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"lemmings","title":"Lemmings","manual":{"archive":"Lemmings_1994_Psygnosis","pages":18,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"log-cal","title":"Log!cal","manual":{"archive":"Logcal_1992_Rainbow_Arts","pages":7,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"moving-gives-me-a-stomach-ache","title":"Moving Gives Me A Stomach Ache","manual":{"archive":"Moving_Gives_Me_A_Stomach_Ache_1991_Discis","pages":15,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
