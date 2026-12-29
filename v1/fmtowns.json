@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"fmtowns","version":1,"updatedAt":"2026-12-29","records":[
-{"id":"asuka-120-burning-fest-box-ja","title":"Asuka 120% Burning Fest. Box","manual":{"archive":"asuka-120-burning-fest-fmtowns-hiresscans","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
-{"id":"psychic-detective-series-vol-4-orgel-box-ja","title":"Psychic Detective Series Vol. 4 - Orgel Box","manual":{"archive":"psychic-detective-series-vol.-4-orgel-fmtowns-hiresscans","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"}
+{"format":1,"kind":"manuals","system":"fmtowns","version":2,"updatedAt":"2026-12-29","records":[
+{"id":"asuka-120-burning-fest-box-ja","title":"Asuka 120% Burning Fest. Box","manual":{"archive":"asuka-120-burning-fest-fmtowns-hiresscans","pages":20,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"psychic-detective-series-vol-4-orgel-box-ja","title":"Psychic Detective Series Vol. 4 - Orgel Box","manual":{"archive":"psychic-detective-series-vol.-4-orgel-fmtowns-hiresscans","pages":12,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"}
 ]}

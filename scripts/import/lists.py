@@ -3,7 +3,8 @@
   python3 -I scripts/import/lists.py <folder with the listings> <retrokit checkout> [--write]
 
 The folder holds console.jsonl, computer.jsonl and handheld.jsonl (archive.org's scrape API: collection:consolemanuals,
-collection:gamemanuals, collection:manuals-handheld-games) and md/<item>.json (the files of items that hold many manuals).
+collection:gamemanuals, collection:manuals-handheld-games) md/<item>.json (the files of items that hold many manuals)
+and pages.jsonl (page counts, from pages.py; optional, and it needs the ids of a first run).
 Every line written is marked "unseen": nobody has opened that scan yet, so its title is what the source calls it.
 """
 import collections
@@ -191,12 +192,18 @@ def rows_from_archive():
             yield system, t, region, m
 
 
+def packs():
+    """names.jsonl: the PDFs inside retrokit's own zips, one line per console"""
+    p = os.path.join(HERE, "scripts/import/names.jsonl")
+    return {r["system"]: {f[0] for f in r["files"]} for r in map(json.loads, open(p, encoding="utf-8"))} if os.path.exists(p) else {}
+
+
 def rows_from_retrokit(known):
     names = {}
     for f in glob.glob(os.path.join(RK, "cache/fbneo/*")) + glob.glob(os.path.join(RK, "cache/mame/*.dat")):
         for m in re.finditer(r'<(?:game|machine) name="([^"]+)"[^>]*>\s*(?:<comment>.*?</comment>\s*)?<description>([^<]+)', open(f, encoding="utf-8", errors="ignore").read()):
             names.setdefault(m[1], html.unescape(m[2]))
-    md = {}
+    md, zips = {}, packs()
     for f in sorted(glob.glob(os.path.join(RK, "data/*.json"))):
         s = os.path.basename(f)[:-5]
         if s in ("ports", "tic80"):
@@ -223,6 +230,9 @@ def rows_from_retrokit(known):
                     yield None, "no name", key, m["url"]
                     continue
                 out = {"lang": langs}
+                inside = {"pack": "%s/%s-compressed.zip" % (s, s), "pdf": "%s (%s).pdf" % (key, ",".join(m["languages"]))}
+                if inside["pdf"] not in zips.get(s, ()):
+                    inside = {}
                 item = u[1] if u else ""
                 if u and item not in ("retrokit-manuals", "exov5_2") and not item.startswith(("c64-dreams", "Ultimate_Tape")):
                     p = os.path.join(SRC, "md", item + ".json")
@@ -230,16 +240,17 @@ def rows_from_retrokit(known):
                         md[item] = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
                     d = md[item]
                     if d and (d.get("dark") or not d["files"]) or (not d and item not in known):
-                        yield None, "the scan is gone", key, m["url"]
+                        yield "later", system, key, dict(out, title=t, region=region, url=m["url"], **inside)
                         continue
                     pdfs = [x[0] for x in d["files"] if x[0].lower().endswith(".pdf") and not x[0].lower().endswith("_text.pdf")] if d else []
                     out["archive"] = item
+                    out["inside"] = inside
                     if len(pdfs) > 1 and file.lower().endswith(".pdf"):
                         if file not in pdfs:
-                            yield None, "the scan is gone", key, m["url"]
+                            yield "later", system, key, dict(out, title=t, region=region, url=m["url"], **inside)
                             continue
                         if re.search(r"[#%?]", file):
-                            yield None, "no working address", key, m["url"]
+                            yield "later", system, key, dict(out, title=t, region=region, url=m["url"], **inside)
                             continue
                         out["file"] = file
                     elif item in known and known[item].get("pages"):
@@ -247,11 +258,95 @@ def rows_from_retrokit(known):
                     elif d and d.get("imagecount"):
                         out["pages"] = int(d["imagecount"])
                 else:
-                    yield "later", system, key, dict(out, title=t, region=region, url=m["url"], zip="%s/%s-compressed.zip" % (s, s))
+                    yield "later", system, key, dict(out, title=t, region=region, url=m["url"], **inside)
                     continue
                 if s == "arcade":
                     out["serial"] = key
                 yield system, t, region, out
+
+
+# items that hold a whole console's manuals, one PDF for each game
+WHOLE = {"AtariSTManuals_201812": "atarist", "Apple2Manuals": "apple2"}
+
+
+def rows_from_whole():
+    p = os.path.join(SRC, "pages.jsonl")
+    for line in open(p, encoding="utf-8") if os.path.exists(p) else ():
+        r = json.loads(line)
+        for f in r["f"] if r["id"] in WHOLE else ():
+            if f[0].lower().endswith(".pdf") and f[1] == "original" and not re.search(r"[#%?/]", f[0]) and not NOT_GAME.search(f[0]):
+                t, region, langs = clean(f[0][:-4])
+                t = re.sub(r"\s*\([^)]*\)", "", t).strip()
+                if len(t) > 1:
+                    yield WHOLE[r["id"]], t, region, {"archive": r["id"], "file": f[0], "lang": langs or ["en"]}
+
+
+def with_pages(rows, left):
+    """Fills in how many page pictures each scan has; names the file when an item holds several; drops items with nothing to open."""
+    p = os.path.join(SRC, "pages.jsonl")
+    if not os.path.exists(p):
+        for row in rows.values():
+            row.pop("inside", None)
+        return rows
+    info = {}
+    for line in open(p, encoding="utf-8"):
+        r = json.loads(line)
+        info[r["id"]] = r
+    out, n = {}, collections.Counter()
+    for i, row in rows.items():
+        inside = row.pop("inside", {})
+        if row.get("pack"):
+            n["in a zip"] += 1
+            out[i] = row
+            continue
+        r = info.get(row["archive"])
+        if not r:
+            n["not asked"] += 1
+            out[i] = row
+            continue
+        zips = {f[0].rsplit("_jp2.", 1)[0]: int(f[3]) for f in r["f"] if re.search(r"_jp2\.(zip|tar)$", f[0]) and f[3]}
+        if row.get("file"):
+            base = row["file"].rsplit(".", 1)[0]
+        elif len(zips) > 1:
+            good = [z for z in zips if not re.search(r"[#%?/]", z) and z + ".pdf" in {f[0] for f in r["f"]}
+                    and not re.search(r"cartridge|\bbox|cover|label|poster|\bmap\b|install|disc\b|inlay|registration|warranty", z, re.I)]
+            named = [z for z in good if re.search(r"manual|manuel|handbuch|booklet|instruction", z, re.I)] or good
+            words = set(re.findall(r"[a-z]{4,}|[0-9]{2,}", slug(row["title"]))) - {"manual", "manuals", "nintendo", "sega", "atari", "playstation", "game"}
+            if len(zips) > 5:  # many different manuals: only one that is plainly this game's
+                named = [z for z in named if words & set(slug(z).split("-"))]
+            base = max(named, key=lambda z: zips[z], default=None)
+            if not base:
+                left["several manuals in one item"].append([row["title"], row["archive"], len(zips)])
+                n["several manuals in one item"] += 1
+                continue
+            if base:
+                row["file"] = base + ".pdf"
+                n["file named"] += 1
+        else:
+            base = next(iter(zips), None)
+        if base not in zips:
+            # archive.org made no page pictures: the PDF can still be downloaded, so the record stays, without a page count
+            row.pop("pages", None)
+            if inside.get("pdf"):  # retrokit's own copy is sure to be there
+                row.pop("others", None)
+                row.update(archive="retrokit-manuals", pack=inside["pack"], file=inside["pdf"])
+                n["in a zip"] += 1
+                out[i] = row
+                continue
+            pdfs = [f[0] for f in r["f"] if re.search(r"\.(pdf|cb[rz])$", f[0], re.I)]
+            if pdfs and (not row.get("file") or row["file"] in pdfs):
+                n["only a file"] += 1
+                out[i] = row
+            else:
+                n["nothing to open"] += 1
+                left["nothing to open"].append([row["title"], row["archive"], row.get("file")])
+            continue
+        n["counted"] += 1
+        n["count corrected"] += "pages" in row and row["pages"] != zips[base]
+        row["pages"] = zips[base]
+        out[i] = row
+    print(dict(n))
+    return out
 
 
 def main():
@@ -269,7 +364,7 @@ def main():
     for f in glob.glob(os.path.join(HERE, "games/*/*.json")):
         r = json.load(open(f, encoding="utf-8"))
         have.add((f.split(os.sep)[-2], r["id"]))
-        used.add((r.get("manual", {}).get("archive"), r.get("manual", {}).get("file")))
+        used.add((r.get("manual", {}).get("archive"), None, r.get("manual", {}).get("file")))
     for f in glob.glob(os.path.join(HERE, "sets/*.json")):
         if os.path.basename(f).startswith("all-"):
             continue
@@ -277,12 +372,12 @@ def main():
         for m in s["manuals"]:
             rg = m.get("region") or s.get("region")
             have.add((s["system"], slug(m["title"]) + ("-" + rg.lower() if rg else "")))
-            used.add((m.get("archive") or s.get("archive"), m.get("file")))
+            used.add((m.get("archive") or s.get("archive"), None, m.get("file")))
     base = {(s, re.sub(r"-(us|eu|jp|au|kr|world)$", "", i)) for s, i in have}
     n = collections.Counter()
 
     def add(system, t, region, m, src):
-        key = (m["archive"], m.get("file"))
+        key = (m["archive"], m.get("pack"), m.get("file"))
         if key in used:
             n["already here"] += 1
             return
@@ -301,7 +396,7 @@ def main():
         row = {"id": i, "title": t}
         if region:
             row["region"] = region
-        row.update({k: m[k] for k in ("serial", "others", "archive", "file", "pages", "lang") if k in m})
+        row.update({k: m[k] for k in ("inside", "serial", "others", "archive", "pack", "file", "pages", "lang") if k in m})
         if not re.fullmatch(r"[A-Za-z0-9][\w.-]{1,99}", m["archive"], re.A):
             left["no working address"].append([t, m["archive"]])
             return
@@ -312,11 +407,28 @@ def main():
         if system is None:
             left[t].append([region, m])
         elif system == "later":
-            later.append([t, region, m])
+            later.append([t, region, m])  # t is the console here, region the game's key
         else:
             add(system, t, region, m, "from retrokit")
+    for system, t, region, m in rows_from_whole():
+        add(system, t, region, m, "from a console's item")
     for system, t, region, m in arch:
+        if m["archive"] in WHOLE:
+            continue
         add(system, t, region, m, "from archive.org")
+    # last, so that a scan with page pictures wins: PDFs that are only in retrokit's own zips
+    for system, key, m in later:
+        if not m.get("pdf"):
+            left["not in retrokit's zips"].append([m["title"], m["url"]])
+            continue
+        row = {"archive": "retrokit-manuals", "pack": m["pack"], "file": m["pdf"], "lang": m["lang"]}
+        if system == "mame":
+            row["serial"] = key
+        add(system, m["title"], m["region"], row, "from retrokit's zips")
+    flat = with_pages({(s, i): r for s, rows in sets.items() for i, r in rows.items()}, left)
+    sets = collections.defaultdict(dict)
+    for (s, i), r in flat.items():
+        sets[s][i] = r
     print(dict(n), "total", sum(map(len, sets.values())))
     print({k: len(v) for k, v in left.items()}, "later", len(later))
     print(sorted(((len(v), k) for k, v in sets.items()), reverse=True))

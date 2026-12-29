@@ -1,14 +1,14 @@
 {"system": "ps4", "unseen": true, "manuals": [
-{"id": "divinity-original-sin-2-survival-journey-guide-jp", "title": "Divinity Original Sin 2 Survival Journey Guide", "region": "JP", "archive": "DivinityOriginalSin2SurvivalJourneyGuideJP", "lang": ["ja"]},
-{"id": "divinity-original-sin-character-build-guide-jp", "title": "Divinity Original Sin Character Build Guide", "region": "JP", "archive": "divinity-original-sin-character-build-guide-scan-jp", "lang": ["ja"]},
-{"id": "dragon-quest-11-jp", "title": "Dragon Quest 11", "region": "JP", "archive": "dragon-quest-11-manual-scan-jp-play-station-4-ps-4", "lang": ["ja"]},
-{"id": "guilty-gear-xrd-revelator-playstation-4-game-manuals-english-japanese", "title": "Guilty Gear Xrd Revelator PlayStation 4 Game Manuals - English, Japanese", "archive": "ggxrd-rev-ps4-manuals", "lang": ["en"]},
-{"id": "lego-marvel-super-heroes-eu", "title": "LEGO Marvel Super Heroes", "region": "EU", "archive": "lego-marvel-super-heroes-play-station-4-instruction-manual-uk", "lang": ["en"]},
-{"id": "persona-5-royal-web", "title": "Persona 5 Royal Web", "archive": "persona-5-royal-web-manual-partial", "lang": ["en"]},
-{"id": "playstation-4-nier-automata-jp", "title": "PlayStation 4 Nier: Automata", "region": "JP", "archive": "playstation-4-nier-automata-japan-scans", "lang": ["ja"]},
-{"id": "playstation-4-pro", "title": "PlayStation 4 Pro", "archive": "ps4-pro-manual", "lang": ["en"]},
-{"id": "skylanders-imaginators", "title": "Skylanders Imaginators", "archive": "SIPS4Manual", "lang": ["en"]},
-{"id": "skylanders-trap-team-ps4", "title": "Skylanders Trap Team PS4", "archive": "sttps4manual", "lang": ["en"]},
-{"id": "the-legend-of-heroes-trails-of-cold-steel-iii-thors-academy-edition-almost-complete", "title": "The Legend of Heroes - Trails of Cold Steel III - Thors Academy Edition - Almost Complete", "archive": "TrailsofColdSteelIII-PlayStation4-ThorsAcademyEditionAlmostCompleteScans", "lang": ["en"]},
-{"id": "the-legend-of-heroes-trails-of-cold-steel-iv-limited-edition-almost-complete", "title": "The Legend of Heroes - Trails of Cold Steel IV - Limited Edition - Almost Complete", "archive": "TrailsofColdSteelIV-PlayStation4-LimitedEditionAlmostCompleteScans", "lang": ["en"]}
+{"id": "divinity-original-sin-2-survival-journey-guide-jp", "title": "Divinity Original Sin 2 Survival Journey Guide", "region": "JP", "archive": "DivinityOriginalSin2SurvivalJourneyGuideJP", "lang": ["ja"], "pages": 32},
+{"id": "divinity-original-sin-character-build-guide-jp", "title": "Divinity Original Sin Character Build Guide", "region": "JP", "archive": "divinity-original-sin-character-build-guide-scan-jp", "lang": ["ja"], "pages": 32},
+{"id": "dragon-quest-11-jp", "title": "Dragon Quest 11", "region": "JP", "archive": "dragon-quest-11-manual-scan-jp-play-station-4-ps-4", "lang": ["ja"], "pages": 8},
+{"id": "guilty-gear-xrd-revelator-playstation-4-game-manuals-english-japanese", "title": "Guilty Gear Xrd Revelator PlayStation 4 Game Manuals - English, Japanese", "archive": "ggxrd-rev-ps4-manuals", "lang": ["en"], "file": "GGXrdRevps4Manual-JP.pdf", "pages": 58},
+{"id": "lego-marvel-super-heroes-eu", "title": "LEGO Marvel Super Heroes", "region": "EU", "archive": "lego-marvel-super-heroes-play-station-4-instruction-manual-uk", "lang": ["en"], "pages": 13},
+{"id": "persona-5-royal-web", "title": "Persona 5 Royal Web", "archive": "persona-5-royal-web-manual-partial", "lang": ["en"], "pages": 6},
+{"id": "playstation-4-nier-automata-jp", "title": "PlayStation 4 Nier: Automata", "region": "JP", "archive": "playstation-4-nier-automata-japan-scans", "lang": ["ja"], "pages": 11},
+{"id": "playstation-4-pro", "title": "PlayStation 4 Pro", "archive": "ps4-pro-manual", "lang": ["en"], "pages": 18},
+{"id": "skylanders-imaginators", "title": "Skylanders Imaginators", "archive": "SIPS4Manual", "lang": ["en"], "pages": 10},
+{"id": "skylanders-trap-team-ps4", "title": "Skylanders Trap Team PS4", "archive": "sttps4manual", "lang": ["en"], "pages": 12},
+{"id": "the-legend-of-heroes-trails-of-cold-steel-iii-thors-academy-edition-almost-complete", "title": "The Legend of Heroes - Trails of Cold Steel III - Thors Academy Edition - Almost Complete", "archive": "TrailsofColdSteelIII-PlayStation4-ThorsAcademyEditionAlmostCompleteScans", "lang": ["en"], "pages": 24},
+{"id": "the-legend-of-heroes-trails-of-cold-steel-iv-limited-edition-almost-complete", "title": "The Legend of Heroes - Trails of Cold Steel IV - Limited Edition - Almost Complete", "archive": "TrailsofColdSteelIV-PlayStation4-LimitedEditionAlmostCompleteScans", "lang": ["en"], "pages": 24}
 ]}

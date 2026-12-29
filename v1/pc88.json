@@ -1,10 +1,10 @@
-{"format":1,"kind":"manuals","system":"pc88","version":1,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"pc88","version":2,"updatedAt":"2026-12-29","records":[
 {"id":"177","title":"177","manual":{"archive":"177_manual","pages":8,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"hydlide","title":"Hydlide","manual":{"archive":"Hydlide_Manual_PC88","pages":7,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"hydlide-3-special-version","title":"Hydlide 3: Special Version","manual":{"archive":"Hydlide_3_Manual_PC88","pages":43,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"muteki-keiji-daidageki","title":"Muteki Keiji – Daidageki","manual":{"archive":"Muteki_Keiji_Daidageki_Manual_PC88","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
-{"id":"relics-ja","title":"Relics","manual":{"archive":"relics-pc88-manual","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
-{"id":"super-daisenryaku","title":"Super Daisenryaku","manual":{"archive":"Super_Daisenryaku_Guide_Book_PC88","pages":30,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
-{"id":"wizardry-proving-grounds-of-the-mad-overlord","title":"Wizardry: Proving Grounds of the Mad Overlord","manual":{"archive":"Wizardry_Manual_JAP","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"relics-ja","title":"Relics","manual":{"archive":"relics-pc88-manual","pages":14,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"super-daisenryaku","title":"Super Daisenryaku","manual":{"archive":"Super_Daisenryaku_Guide_Book_PC88","file":"Super_Daisenryaku_Manual_PC88.pdf","pages":68,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"wizardry-proving-grounds-of-the-mad-overlord","title":"Wizardry: Proving Grounds of the Mad Overlord","manual":{"archive":"Wizardry_Manual_JAP","file":"Wizardry_Manual.pdf","pages":52,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"woody-poco","title":"Woody Poco","manual":{"archive":"Woody_Poco_Manual_PC88","pages":17,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"}
 ]}

@@ -1,10 +1,10 @@
-{"format":1,"kind":"manuals","system":"dragon32","version":1,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"dragon32","version":2,"updatedAt":"2026-12-29","records":[
 {"id":"android-attack","title":"Android Attack","manual":{"archive":"Android_Attack_1982_Microdeal","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"backgammon","title":"Backgammon","manual":{"archive":"Backgammon_1983_Oasis","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"blochead","title":"Blochead","manual":{"archive":"Blochead_1983_Dragon_Data","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"calixto-island","title":"Calixto Island","manual":{"archive":"Calixto_Island_1982_Dragon_Data","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"champions","title":"Champions!","manual":{"archive":"Champions_1983_Peaksoft","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
-{"id":"chess","title":"Chess","manual":{"archive":"Chess_1983_J._Morn_Micros","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"chess","title":"Chess","manual":{"archive":"Chess_1983_J._Morn_Micros","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"chuckie-egg","title":"Chuckie Egg","manual":{"archive":"Chuckie_Egg_1983_AF_Software","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"cuthbert-in-the-jungle","title":"Cuthbert in the Jungle","manual":{"archive":"Cuthbert_in_the_Jungle_1983_Microdeal","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"dragon-chess","title":"Dragon Chess","manual":{"archive":"Dragon_Chess_1983_Oasis","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

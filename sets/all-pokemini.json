@@ -1,3 +1,13 @@
 {"system": "pokemini", "unseen": true, "manuals": [
-{"id": "pokemon-puzzle-collection", "title": "Pokemon Puzzle Collection", "archive": "PokemonPuzzleCollectionManual", "lang": ["en"]}
+{"id": "pichu-bros-mini-jp", "title": "Pichu Bros. Mini", "region": "JP", "archive": "retrokit-manuals", "pack": "pokemini/pokemini-compressed.zip", "file": "Pichu Bros. Mini (ja).pdf", "lang": ["ja"]},
+{"id": "pokemon-party-mini", "title": "Pokemon Party Mini", "archive": "retrokit-manuals", "pack": "pokemini/pokemini-compressed.zip", "file": "Pokemon Party Mini (en).pdf", "lang": ["en"]},
+{"id": "pokemon-party-mini-jp", "title": "Pokemon Party Mini", "region": "JP", "archive": "retrokit-manuals", "pack": "pokemini/pokemini-compressed.zip", "file": "Pokemon Party Mini (ja).pdf", "lang": ["ja"]},
+{"id": "pokemon-pinball-mini", "title": "Pokemon Pinball Mini", "archive": "retrokit-manuals", "pack": "pokemini/pokemini-compressed.zip", "file": "Pokemon Pinball Mini (en).pdf", "lang": ["en"]},
+{"id": "pokemon-puzzle-collection", "title": "Pokemon Puzzle Collection", "archive": "PokemonPuzzleCollectionManual", "lang": ["en"], "pages": 21},
+{"id": "pokemon-puzzle-collection-vol-2", "title": "Pokemon Puzzle Collection Vol. 2", "archive": "retrokit-manuals", "pack": "pokemini/pokemini-compressed.zip", "file": "Pokemon Puzzle Collection Vol. 2 (en).pdf", "lang": ["en"]},
+{"id": "pokemon-race-mini-jp", "title": "Pokemon Race Mini", "region": "JP", "archive": "retrokit-manuals", "pack": "pokemini/pokemini-compressed.zip", "file": "Pokemon Race Mini (ja).pdf", "lang": ["ja"]},
+{"id": "pokemon-sodateyasan-mini", "title": "Pokemon Sodateyasan Mini", "archive": "retrokit-manuals", "pack": "pokemini/pokemini-compressed.zip", "file": "Pokemon Sodateyasan Mini (en).pdf", "lang": ["en"]},
+{"id": "pokemon-zany-cards-de", "title": "Pokemon Zany Cards", "archive": "retrokit-manuals", "pack": "pokemini/pokemini-compressed.zip", "file": "Pokemon Zany Cards (de).pdf", "lang": ["de"]},
+{"id": "pokemon-zany-cards-jp", "title": "Pokemon Zany Cards", "region": "JP", "archive": "retrokit-manuals", "pack": "pokemini/pokemini-compressed.zip", "file": "Pokemon Zany Cards (ja).pdf", "lang": ["ja"]},
+{"id": "togepi-no-daibouken-jp", "title": "Togepi no Daibouken", "region": "JP", "archive": "retrokit-manuals", "pack": "pokemini/pokemini-compressed.zip", "file": "Togepi no Daibouken (ja).pdf", "lang": ["ja"]}
 ]}

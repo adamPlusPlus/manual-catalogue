@@ -1,8 +1,8 @@
 {"system": "switch", "unseen": true, "manuals": [
-{"id": "astral-chain-command-list", "title": "Astral Chain Command List", "archive": "astralchain-cmd-list", "lang": ["en"]},
-{"id": "cotton-reboot", "title": "Cotton Reboot", "archive": "cotton-reboot-manual2", "lang": ["en"]},
-{"id": "manual-to-arzette-the-jewel-of-faramore", "title": "Manual to Arzette: The Jewel of Faramore", "archive": "arzette-manual", "lang": ["en"]},
+{"id": "astral-chain-command-list", "title": "Astral Chain Command List", "archive": "astralchain-cmd-list", "lang": ["en"], "pages": 1},
+{"id": "cotton-reboot", "title": "Cotton Reboot", "archive": "cotton-reboot-manual2", "lang": ["en"], "pages": 12},
+{"id": "manual-to-arzette-the-jewel-of-faramore", "title": "Manual to Arzette: The Jewel of Faramore", "archive": "arzette-manual", "lang": ["en"], "pages": 10},
 {"id": "nintendo-switch", "title": "Nintendo Switch", "archive": "nintendo-switch-important-information", "pages": 24, "lang": ["en"]},
-{"id": "skylanders-imaginators-nintendo-switch", "title": "Skylanders Imaginators Nintendo Switch", "archive": "SISwitchManual", "lang": ["en"]},
-{"id": "sonic-frontiers-switch-ja", "title": "Sonic Frontiers Switch", "archive": "sonic-frontiers-switch-manual-jp", "lang": ["ja"]}
+{"id": "skylanders-imaginators-nintendo-switch", "title": "Skylanders Imaginators Nintendo Switch", "archive": "SISwitchManual", "lang": ["en"], "pages": 9},
+{"id": "sonic-frontiers-switch-ja", "title": "Sonic Frontiers Switch", "archive": "sonic-frontiers-switch-manual-jp", "lang": ["ja"], "pages": 3}
 ]}

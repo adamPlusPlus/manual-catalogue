@@ -1,13 +1,12 @@
 {"system": "x68000", "unseen": true, "manuals": [
-{"id": "bells-avenue-1-2-3-ja", "title": "Bell's Avenue 1/2/3", "archive": "bells-avenue-123-manuals", "lang": ["ja"]},
-{"id": "fatal-fury-2-x68000", "title": "Fatal Fury 2 X68000", "archive": "fatal-fury-2-x68000-manual", "lang": ["en"]},
-{"id": "geograph-seal-ja", "title": "Geograph Seal / ジオグラフシール", "archive": "geograph-seal-sharp-x68000-manual", "lang": ["ja"]},
-{"id": "mr-do-and-mr-do-vs-unicorns-jp", "title": "Mr. Do! & Mr. Do! Vs Unicorns", "region": "JP", "archive": "Mr.DoMr.DoVsUnicornsManual", "lang": ["ja"]},
-{"id": "nemesis-90-kai", "title": "Nemesis '90 Kai", "archive": "nemesis-90-kai-manual", "lang": ["en"]},
-{"id": "tenshitachi-no-gogo-4-yuuko", "title": "Tenshitachi no Gogo 4 Yuuko", "archive": "afternoon-angels-4-manual", "lang": ["en"]},
-{"id": "x68000-ja", "title": "X68000 コットン 取扱説明書", "archive": "X68000COTTONUM", "lang": ["ja"], "others": ["X68000STARLUSTERUM"]},
-{"id": "x68000-ra955-ja", "title": "X68000 コナミ Ra955 パロディウスだ！ 取扱説明書", "archive": "X68000KONAMIRA955PARODIUSDAUM", "lang": ["ja"]},
-{"id": "x68000-ra957-ii-ja", "title": "X68000 コナミ Ra957 グラディウスii 取扱説明書", "archive": "X68000KONAMIRA957GRADIUSIIUM", "lang": ["ja"]},
-{"id": "x68000-ra958-ja", "title": "X68000 コナミ Ra958 でたな！！ツインビー 取扱説明書", "archive": "X68000KONAMIRA958DETANATWINBEEUM", "lang": ["ja"]},
-{"id": "x68000-ra960-ja", "title": "X68000 コナミ Ra960 悪魔城ドラキュラ 取扱説明書", "archive": "X68000KONAMIRA960DRACULAUM", "lang": ["ja"]}
+{"id": "bells-avenue-1-2-3-ja", "title": "Bell's Avenue 1/2/3", "archive": "bells-avenue-123-manuals", "lang": ["ja"], "file": "Bell's Avenue 1_manual.pdf", "pages": 16},
+{"id": "fatal-fury-2-x68000", "title": "Fatal Fury 2 X68000", "archive": "fatal-fury-2-x68000-manual", "lang": ["en"], "file": "Fatal Fury 2 X68000 Manual Large.pdf", "pages": 24},
+{"id": "mr-do-and-mr-do-vs-unicorns-jp", "title": "Mr. Do! & Mr. Do! Vs Unicorns", "region": "JP", "archive": "Mr.DoMr.DoVsUnicornsManual", "lang": ["ja"], "pages": 24},
+{"id": "nemesis-90-kai", "title": "Nemesis '90 Kai", "archive": "nemesis-90-kai-manual", "lang": ["en"], "pages": 17},
+{"id": "tenshitachi-no-gogo-4-yuuko", "title": "Tenshitachi no Gogo 4 Yuuko", "archive": "afternoon-angels-4-manual", "lang": ["en"], "pages": 16},
+{"id": "x68000-ja", "title": "X68000 コットン 取扱説明書", "archive": "X68000COTTONUM", "lang": ["ja"], "others": ["X68000STARLUSTERUM"], "pages": 19},
+{"id": "x68000-ra955-ja", "title": "X68000 コナミ Ra955 パロディウスだ！ 取扱説明書", "archive": "X68000KONAMIRA955PARODIUSDAUM", "lang": ["ja"], "pages": 30},
+{"id": "x68000-ra957-ii-ja", "title": "X68000 コナミ Ra957 グラディウスii 取扱説明書", "archive": "X68000KONAMIRA957GRADIUSIIUM", "lang": ["ja"], "pages": 53},
+{"id": "x68000-ra958-ja", "title": "X68000 コナミ Ra958 でたな！！ツインビー 取扱説明書", "archive": "X68000KONAMIRA958DETANATWINBEEUM", "lang": ["ja"], "pages": 28},
+{"id": "x68000-ra960-ja", "title": "X68000 コナミ Ra960 悪魔城ドラキュラ 取扱説明書", "archive": "X68000KONAMIRA960DRACULAUM", "lang": ["ja"], "pages": 23}
 ]}

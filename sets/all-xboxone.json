@@ -1,6 +1,5 @@
 {"system": "xboxone", "unseen": true, "manuals": [
-{"id": "call-of-duty-wwii-pl", "title": "Call Of Duty: WWII", "archive": "cod-ww-ii-pl-manual", "lang": ["pl"]},
-{"id": "fallout-76", "title": "Fallout 76", "archive": "fall-seven-2", "lang": ["en"]},
-{"id": "final-fantasy-xiii-corridor-of-memory-episode-i-jp", "title": "Final Fantasy XIII Corridor Of Memory Episode I", "region": "JP", "archive": "final-fantasy-xiii-corridor-of-memory-episode-i-jp-scan", "lang": ["ja"]},
-{"id": "microsoft-xbox-one-kinect-voice-gesture-library", "title": "Microsoft Xbox One Kinect Voice Gesture Library", "archive": "xbox-one-kinect-vgl", "lang": ["en"]}
+{"id": "call-of-duty-wwii-pl", "title": "Call Of Duty: WWII", "archive": "cod-ww-ii-pl-manual", "lang": ["pl"], "pages": 2},
+{"id": "final-fantasy-xiii-corridor-of-memory-episode-i-jp", "title": "Final Fantasy XIII Corridor Of Memory Episode I", "region": "JP", "archive": "final-fantasy-xiii-corridor-of-memory-episode-i-jp-scan", "lang": ["ja"], "pages": 72},
+{"id": "microsoft-xbox-one-kinect-voice-gesture-library", "title": "Microsoft Xbox One Kinect Voice Gesture Library", "archive": "xbox-one-kinect-vgl", "lang": ["en"], "pages": 2}
 ]}

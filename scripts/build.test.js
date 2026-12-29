@@ -52,6 +52,13 @@ test("checked needs the page's picture and something else", () => {
   assert.equal(isChecked(r), false);
 });
 
+test("a PDF inside a zip needs its name and has no page count", () => {
+  const r = { id: "a-game", title: "A Game", manual: { archive: "packs", pack: "gba/gba-compressed.zip", file: "A Game (en).pdf", cover: 0, lang: ["en"], unseen: true } };
+  assert.deepEqual(faults(r, "a-game", BUTTONS), []);
+  r.manual.pages = 4;
+  assert.match(faults(r, "a-game", BUTTONS).join(), /manual.pack/);
+});
+
 test("a guide site known to be wrong can't confirm anything", () => {
   const r = good();
   r.checks.push(second("https://www.almarsguides.com/x"));

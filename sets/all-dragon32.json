@@ -4,7 +4,7 @@
 {"id": "blochead", "title": "Blochead", "archive": "Blochead_1983_Dragon_Data", "pages": 1, "lang": ["en"]},
 {"id": "calixto-island", "title": "Calixto Island", "archive": "Calixto_Island_1982_Dragon_Data", "pages": 2, "lang": ["en"]},
 {"id": "champions", "title": "Champions!", "archive": "Champions_1983_Peaksoft", "pages": 2, "lang": ["en"]},
-{"id": "chess", "title": "Chess", "archive": "Chess_1983_J._Morn_Micros", "lang": ["en"]},
+{"id": "chess", "title": "Chess", "archive": "Chess_1983_J._Morn_Micros", "lang": ["en"], "pages": 1},
 {"id": "chuckie-egg", "title": "Chuckie Egg", "archive": "Chuckie_Egg_1983_AF_Software", "pages": 1, "lang": ["en"]},
 {"id": "cuthbert-in-the-jungle", "title": "Cuthbert in the Jungle", "archive": "Cuthbert_in_the_Jungle_1983_Microdeal", "pages": 1, "lang": ["en"]},
 {"id": "dragon-chess", "title": "Dragon Chess", "archive": "Dragon_Chess_1983_Oasis", "pages": 2, "lang": ["en"]},

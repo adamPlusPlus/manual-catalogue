@@ -27,7 +27,7 @@ const ICONS = ["heart", "magic", "weapon", "ammo", "shield", "key", "map", "save
 const DIRECTIONS = ["up", "down", "left", "right", "up/down", "left/right", "diagonally down"];
 const FIELDS = {
   record: ["id", "title", "alt", "region", "serial", "manual", "controls", "sections", "palette", "related", "sources", "checks", "note"],
-  manual: ["archive", "file", "pages", "cover", "unseen", "others", "coverSide", "spreads", "lang", "region"],
+  manual: ["archive", "pack", "file", "pages", "cover", "unseen", "others", "coverSide", "spreads", "lang", "region"],
   control: ["press", "how", "does", "short", "mode"],
   section: ["chapter", "heading", "kind", "icon", "text", "list", "tip", "page"],
   entry: ["name", "text", "icon", "at"],
@@ -80,6 +80,7 @@ function faults(rec, fileId, buttons) {
     if (m.unseen && (rec.controls || rec.sections)) bad("manual.unseen: controls and sections mean that someone opened it");
     if (m.others !== undefined && !(Array.isArray(m.others) && m.others.length && m.others.every(isItem))) bad("manual.others must list archive.org items");
     if (m.file !== undefined && !(isText(m.file, 200) && /\.pdf$/i.test(m.file) && !/[/\\]/.test(m.file))) bad("manual.file must be the PDF's name in the item");
+    if (m.pack !== undefined && !(isText(m.pack, 200) && /^[a-z0-9-]+\/[a-z0-9-]+\.zip$/.test(m.pack) && m.file && m.pages === undefined)) bad("manual.pack must be a zip in the item, with manual.file in it and no page count");
     if (m.spreads !== undefined && typeof m.spreads !== "boolean") bad("manual.spreads must be true (two pages in a picture) or false");
     if (!Array.isArray(m.lang) || !m.lang.length || !m.lang.every((l) => /^[a-z]{2}$/.test(l))) bad("manual.lang must list language codes");
     if (m.region && !REGIONS.includes(m.region)) bad("manual.region is not a known region");
@@ -172,6 +173,7 @@ function fromSet(set) {
     if (region) rec.region = region;
     if (m.serial) rec.serial = m.serial;
     rec.manual = { archive: m.archive || set.archive };
+    if (m.pack) rec.manual.pack = m.pack;
     if (m.file) rec.manual.file = m.file;
     if (m.pages) rec.manual.pages = m.pages;
     Object.assign(rec.manual, { cover: m.cover || 0, lang: m.lang || set.lang });

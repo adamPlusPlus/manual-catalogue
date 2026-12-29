@@ -1,5 +1,6 @@
 {"system": "ngp", "unseen": true, "manuals": [
-{"id": "king-of-fighters-r-1-pocket-fighting-series", "title": "King of Fighters R-1 - Pocket Fighting Series", "archive": "neo-geo-pocket-manuals", "file": "kof_r1-english.pdf", "lang": ["en"]},
-{"id": "pocket-tennis-pocket-sports-series-jp", "title": "Pocket Tennis - Pocket Sports Series", "region": "JP", "archive": "neo-geo-pocket-manuals", "file": "pocket_tennis-japanese.pdf", "lang": ["ja"]},
-{"id": "samurai-shodown-pocket-fighting-series", "title": "Samurai Shodown! - Pocket Fighting Series", "archive": "neo-geo-pocket-manuals", "file": "samurai_shodown-english.pdf", "lang": ["en"]}
+{"id": "king-of-fighters-r-1-pocket-fighting-series", "title": "King of Fighters R-1 - Pocket Fighting Series", "archive": "neo-geo-pocket-manuals", "file": "kof_r1-english.pdf", "lang": ["en"], "pages": 21},
+{"id": "neo-geo-cup-98", "title": "Neo Geo Cup '98", "archive": "retrokit-manuals", "pack": "ngp/ngp-compressed.zip", "file": "Neo Geo Cup '98 (en).pdf", "lang": ["en"]},
+{"id": "pocket-tennis-pocket-sports-series-jp", "title": "Pocket Tennis - Pocket Sports Series", "region": "JP", "archive": "neo-geo-pocket-manuals", "file": "pocket_tennis-japanese.pdf", "lang": ["ja"], "pages": 10},
+{"id": "samurai-shodown-pocket-fighting-series", "title": "Samurai Shodown! - Pocket Fighting Series", "archive": "neo-geo-pocket-manuals", "file": "samurai_shodown-english.pdf", "lang": ["en"], "pages": 19}
 ]}
