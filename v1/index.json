@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": 10,
+ "version": 11,
  "updatedAt": "2026-12-29",
  "files": {
   "32x": {
@@ -208,9 +208,9 @@
   },
   "gba": {
    "path": "gba.json",
-   "version": 8,
-   "sha256": "0a1fb7ce2c5d0b5df735798bc5cd91d23ae59c9fb14993e840c2f04ce7be69e2",
-   "bytes": 203071,
+   "version": 9,
+   "sha256": "c19af882ea133228d06dd3effe997e9695215edacd25fbefb3b0b571338b21dd",
+   "bytes": 214675,
    "count": 616
   },
   "gbc": {
