@@ -19,25 +19,35 @@
    "it"
   ]
  },
+ "palette": {
+  "paper": "#e3e2f2",
+  "panel": "#f7f7fc",
+  "ink": "#171941",
+  "accent": "#352c74",
+  "accent2": "#2f7fb5"
+ },
  "controls": [
   {
    "press": [
     "+ Control Pad left/right"
    ],
-   "does": "Move; keep holding to dash"
+   "does": "Move; keep holding to dash",
+   "short": "Move, dash"
   },
   {
    "press": [
     "+ Control Pad"
    ],
    "does": "Grab a ledge (Power Grip)",
-   "mode": "In the air"
+   "mode": "In the air",
+   "short": "Grab a ledge"
   },
   {
    "press": [
     "+ Control Pad up"
    ],
-   "does": "Aim straight up, leave Morph Ball"
+   "does": "Aim straight up, leave Morph Ball",
+   "short": "Aim up"
   },
   {
    "press": [
@@ -82,7 +92,8 @@
     "B Button"
    ],
    "how": "hold",
-   "does": "Charge Shot: let go to fire"
+   "does": "Charge Shot: let go to fire",
+   "short": "Charge Shot"
   },
   {
    "press": [
@@ -125,7 +136,8 @@
    "press": [
     "SELECT"
    ],
-   "does": "Switch between Missiles and Super Missiles"
+   "does": "Switch between Missiles and Super Missiles",
+   "short": "Switch missiles"
   },
   {
    "press": [
@@ -180,16 +192,564 @@
  ],
  "sections": [
   {
-   "heading": "The mission",
+   "chapter": "The Story",
+   "heading": "Space Pirates",
    "kind": "story",
-   "text": "Space Pirates have stolen Metroids and are breeding them in a fortress inside planet Zebes. Samus Aran goes in alone to destroy its controller, the Mother Brain.",
+   "text": "In the year 2003 of the Cosmic Calendar the planets of the galaxy joined in a Federation, and trade ships flew between them. Then pirates began to raid those ships. The police and the army could not catch them, so the Federation turned to bounty hunters.",
+   "page": 2
+  },
+  {
+   "chapter": "The Story",
+   "heading": "Stolen Metroids",
+   "kind": "story",
+   "icon": "skull",
+   "text": "In 20X5 the pirates robbed a research ship of a life-form from planet SR388. Metroids float, cling to living things and drain their energy. Beta rays make them multiply, and they are thought to have emptied their whole home planet.",
+   "page": 2
+  },
+  {
+   "chapter": "The Story",
+   "heading": "One hunter",
+   "kind": "story",
+   "icon": "person",
+   "text": "The pirates' base was traced to planet Zebes, but an all-out attack failed. So Samus Aran goes in alone to destroy Mother Brain, the machine creature that runs the fortress. Zebes is also where Samus grew up.",
    "page": 3
   },
   {
-   "heading": "Starting",
-   "kind": "start",
-   "text": "Pick START GAME on the title screen, one of three files, and then a difficulty.",
+   "chapter": "Samus's Actions",
+   "heading": "Jumping",
+   "kind": "moves",
+   "text": "Jump while you run left or right to spin. Once you have the Screw Attack, a spin jump hurts the enemies you touch.",
    "page": 4
+  },
+  {
+   "chapter": "Samus's Actions",
+   "heading": "Ledges",
+   "kind": "moves",
+   "text": "With the Power Grip, face a ledge and jump toward it to hang on. Some are hard to reach, so keep trying.",
+   "page": 4
+  },
+  {
+   "chapter": "Samus's Actions",
+   "heading": "Narrow gaps",
+   "kind": "moves",
+   "text": "Press down twice to curl into a Morph Ball and roll through. If the gap is high up, hang from its edge, then press a direction and A to roll in.",
+   "tip": "You have to find the Morph Ball and the Power Grip first.",
+   "page": 4
+  },
+  {
+   "chapter": "Starting and Saving",
+   "heading": "New game",
+   "kind": "start",
+   "text": "Choose a language the first time. Pick START GAME, one of three files, START GAME again, and then a difficulty.",
+   "page": 4
+  },
+  {
+   "chapter": "Starting and Saving",
+   "heading": "Options",
+   "kind": "start",
+   "text": "OPTIONS on the Samus Data Screen has a stereo setting for headphones and the link to Metroid Fusion.",
+   "page": 5
+  },
+  {
+   "chapter": "Starting and Saving",
+   "heading": "Where to save",
+   "kind": "saving",
+   "icon": "save",
+   "text": "Stand on the Save Unit in a Save Room, or go back to Samus's ship, and choose YES. You can't save anywhere else.",
+   "tip": "If you turn the power off without saving, you go back to your last save.",
+   "page": 5
+  },
+  {
+   "chapter": "Starting and Saving",
+   "heading": "Copy or erase",
+   "kind": "saving",
+   "text": "Both are on the Samus Data Screen. To erase everything, hold L and R while you turn the power on.",
+   "page": 5
+  },
+  {
+   "chapter": "The Game Screen",
+   "heading": "What you see",
+   "kind": "screen",
+   "list": [
+    {
+     "name": "Energy",
+     "text": "At zero, with every tank empty, the game is over.",
+     "icon": "heart",
+     "at": [
+      0.034,
+      0.04
+     ]
+    },
+    {
+     "name": "Energy tanks",
+     "text": "Each dot holds 100 units.",
+     "icon": "heart",
+     "at": [
+      0.15,
+      0.04
+     ]
+    },
+    {
+     "name": "Missiles",
+     "text": "How many you can still fire.",
+     "icon": "ammo",
+     "at": [
+      0.3,
+      0.04
+     ]
+    },
+    {
+     "name": "Super Missiles",
+     "text": "The stronger kind.",
+     "icon": "ammo",
+     "at": [
+      0.4,
+      0.04
+     ]
+    },
+    {
+     "name": "Power Bombs",
+     "text": "How many you have left.",
+     "icon": "fire",
+     "at": [
+      0.5,
+      0.04
+     ]
+    },
+    {
+     "name": "Map",
+     "text": "The rooms close to you.",
+     "icon": "map",
+     "at": [
+      0.94,
+      0.09
+     ]
+    },
+    {
+     "name": "Hatch",
+     "text": "A security door. Shoot it to open it.",
+     "icon": "door",
+     "at": [
+      0.03,
+      0.56
+     ]
+    },
+    {
+     "name": "Energy capsule",
+     "text": "Some beaten enemies leave one. Pick it up for energy.",
+     "icon": "heart",
+     "at": [
+      0.68,
+      0.44
+     ]
+    }
+   ],
+   "page": 6
+  },
+  {
+   "chapter": "The Map Screen",
+   "heading": "Reading the map",
+   "kind": "screen",
+   "icon": "map",
+   "text": "START pauses the game and opens the map. Places you have been are blue. A shows the whole world, and SELECT shows the other areas.",
+   "tip": "Green rooms are missing from the normal maps, and they often hide something good.",
+   "page": 6
+  },
+  {
+   "chapter": "The Map Screen",
+   "heading": "What the marks mean",
+   "kind": "places",
+   "list": [
+    {
+     "name": "S: Save Room",
+     "text": "Saves your game.",
+     "icon": "save"
+    },
+    {
+     "name": "Head: Chozo Statue",
+     "text": "Often holds an item. Curl up in its palm to refill energy, missiles and Power Bombs.",
+     "icon": "heart"
+    },
+    {
+     "name": "Ladder: elevator",
+     "text": "Stand on it and press up or down."
+    },
+    {
+     "name": "M: Map Room",
+     "text": "Gives you the map of a whole area, but not its green rooms.",
+     "icon": "map"
+    },
+    {
+     "name": "Ring",
+     "text": "An item is here.",
+     "icon": "gem"
+    },
+    {
+     "name": "Dot",
+     "text": "An item you have already taken."
+    }
+   ],
+   "page": 7
+  },
+  {
+   "chapter": "The Map Screen",
+   "heading": "Sleep Mode",
+   "kind": "other",
+   "text": "Press L on the map to save battery during a short break. Hold SELECT, L and R to wake the game.",
+   "tip": "It isn't a save. The battery still drains, and without power you go back to your last save.",
+   "page": 7
+  },
+  {
+   "chapter": "The Map Screen",
+   "heading": "Status Screen",
+   "kind": "screen",
+   "icon": "person",
+   "text": "Press R on the map to see how Samus is doing and which abilities she has.",
+   "page": 7
+  },
+  {
+   "chapter": "Power-Up Items",
+   "heading": "Finding them",
+   "kind": "items",
+   "icon": "gem",
+   "text": "Chozo Statues hold most of the items in a ball. Shoot the ball to open it. Some items turn up in other ways.",
+   "page": 8
+  },
+  {
+   "chapter": "Power-Up Items",
+   "heading": "Beams",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Short",
+     "text": "The beam you start with.",
+     "icon": "weapon"
+    },
+    {
+     "name": "Long",
+     "text": "Your shots fly farther, Ice and Wave too.",
+     "icon": "weapon"
+    },
+    {
+     "name": "Charge",
+     "text": "Hold B, then let go for one strong shot.",
+     "icon": "light"
+    },
+    {
+     "name": "Ice",
+     "text": "Freezes enemies for a while. You can stand on them.",
+     "icon": "water"
+    },
+    {
+     "name": "Wave",
+     "text": "Goes through solid things.",
+     "icon": "magic"
+    }
+   ],
+   "page": 8
+  },
+  {
+   "chapter": "Power-Up Items",
+   "heading": "Bombs",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Bomb",
+     "text": "Hurts enemies and breaks some blocks and walls. You never run out.",
+     "icon": "fire"
+    },
+    {
+     "name": "Power Bomb",
+     "text": "The strongest one: it hits everything on the screen. You carry only a few.",
+     "icon": "fire"
+    }
+   ],
+   "page": 8
+  },
+  {
+   "chapter": "Power-Up Items",
+   "heading": "Moves",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Morph Ball",
+     "text": "Roll through narrow gaps."
+    },
+    {
+     "name": "Power Grip",
+     "text": "Hang from ledges."
+    },
+    {
+     "name": "Speed Booster",
+     "text": "Run fast enough to smash some walls and enemies.",
+     "icon": "air"
+    }
+   ],
+   "tip": "The Speed Booster needs a long run-up.",
+   "page": 8
+  },
+  {
+   "chapter": "Power-Up Items",
+   "heading": "Jumps, missiles, suit",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Hi-Jump",
+     "text": "Jump higher, and jump as a Morph Ball too.",
+     "icon": "air"
+    },
+    {
+     "name": "Screw Attack",
+     "text": "Hurt enemies by jumping into them.",
+     "icon": "star"
+    },
+    {
+     "name": "Missile",
+     "text": "The basic kind.",
+     "icon": "ammo"
+    },
+    {
+     "name": "Super Missile",
+     "text": "Hits harder. SELECT switches between the two.",
+     "icon": "ammo"
+    },
+    {
+     "name": "Varia Suit",
+     "text": "You take less damage, and heat and acid do nothing.",
+     "icon": "shield"
+    }
+   ],
+   "tip": "There are more suits and items, for those who earn them.",
+   "page": 9
+  },
+  {
+   "chapter": "Tanks",
+   "heading": "What they add",
+   "kind": "items",
+   "list": [
+    {
+     "name": "Energy Tank",
+     "text": "Fills you up and raises your maximum.",
+     "icon": "heart"
+    },
+    {
+     "name": "Missile Tank",
+     "text": "Carry more missiles.",
+     "icon": "ammo"
+    },
+    {
+     "name": "Super Missile Tank",
+     "text": "Carry more Super Missiles.",
+     "icon": "ammo"
+    },
+    {
+     "name": "Power Bomb Tank",
+     "text": "Carry more Power Bombs.",
+     "icon": "fire"
+    }
+   ],
+   "page": 9
+  },
+  {
+   "chapter": "Hatches",
+   "heading": "Which weapon opens it",
+   "kind": "places",
+   "list": [
+    {
+     "name": "Blue",
+     "text": "Any weapon.",
+     "icon": "door"
+    },
+    {
+     "name": "Red",
+     "text": "Missiles.",
+     "icon": "door"
+    },
+    {
+     "name": "Green",
+     "text": "Super Missiles.",
+     "icon": "door"
+    },
+    {
+     "name": "Yellow",
+     "text": "Power Bombs.",
+     "icon": "door"
+    },
+    {
+     "name": "Gray",
+     "text": "Opens only when you have done something else first.",
+     "icon": "key"
+    }
+   ],
+   "page": 9
+  },
+  {
+   "chapter": "Special Blocks",
+   "heading": "Find them",
+   "kind": "places",
+   "icon": "trap",
+   "text": "Parts of the floors and walls can break. A bomb set off next to a block shows you what kind it is.",
+   "tip": "Cracked blocks are easy to spot, but some fake ones look like plain wall.",
+   "page": 10
+  },
+  {
+   "chapter": "Special Blocks",
+   "heading": "What breaks them",
+   "kind": "places",
+   "list": [
+    {
+     "name": "Fake Block",
+     "text": "Bombs or beams."
+    },
+    {
+     "name": "Pit Block",
+     "text": "Crumbles when you stand on it.",
+     "icon": "trap"
+    },
+    {
+     "name": "Bomb Block",
+     "text": "Bombs.",
+     "icon": "fire"
+    },
+    {
+     "name": "Power Bomb Block",
+     "text": "Power Bombs.",
+     "icon": "fire"
+    },
+    {
+     "name": "Missile Block",
+     "text": "Missiles.",
+     "icon": "ammo"
+    },
+    {
+     "name": "Super Missile Block",
+     "text": "Super Missiles.",
+     "icon": "ammo"
+    },
+    {
+     "name": "Boost Block",
+     "text": "The Speed Booster. Start your run a room earlier if you need to.",
+     "icon": "air"
+    },
+    {
+     "name": "Screw Attack Block",
+     "text": "The Screw Attack.",
+     "icon": "star"
+    }
+   ],
+   "page": 10
+  },
+  {
+   "chapter": "Extras",
+   "heading": "The Gallery",
+   "kind": "modes",
+   "icon": "star",
+   "text": "The picture at the end depends on how much of the game you finished. Look at the ones you have earned under GALLERY in the options.",
+   "page": 10
+  },
+  {
+   "chapter": "Extras",
+   "heading": "Metroid Fusion link",
+   "kind": "modes",
+   "icon": "star",
+   "text": "Link to a Metroid Fusion cartridge and choose METROID FUSION LINK in the options. That adds Fusion's gallery to yours.",
+   "page": 11
+  },
+  {
+   "chapter": "NES Metroid",
+   "heading": "The first game",
+   "kind": "modes",
+   "icon": "star",
+   "text": "Finish Zero Mission and the original NES game appears in the options as ORIGINAL METROID. SELECT picks START or CONTINUE, and START begins.",
+   "page": 11
+  },
+  {
+   "chapter": "NES Metroid",
+   "heading": "Passwords",
+   "kind": "saving",
+   "icon": "key",
+   "text": "CONTINUE fills in the password of your last save. To type another, move the cursor with B and enter letters with the Control Pad and A.",
+   "page": 11
+  },
+  {
+   "chapter": "NES Metroid",
+   "heading": "Saving and pausing",
+   "kind": "saving",
+   "icon": "save",
+   "text": "There are no Save Rooms. When the game ends you get a password: choose YES to keep it. L and R together open a menu with CONTINUE, QUIT, RESET and SLEEP.",
+   "tip": "QUIT doesn't save.",
+   "page": 12
+  },
+  {
+   "chapter": "NES Metroid",
+   "heading": "Its controls",
+   "kind": "moves",
+   "list": [
+    {
+     "name": "+ Control Pad left/right",
+     "text": "Move."
+    },
+    {
+     "name": "+ Control Pad up",
+     "text": "Aim up, or leave Morph Ball."
+    },
+    {
+     "name": "+ Control Pad down",
+     "text": "Morph Ball."
+    },
+    {
+     "name": "A Button",
+     "text": "Jump. Hold it to jump higher."
+    },
+    {
+     "name": "B Button",
+     "text": "Shoot, or drop a bomb as a Morph Ball."
+    },
+    {
+     "name": "SELECT",
+     "text": "Switch between beam and missiles."
+    },
+    {
+     "name": "START",
+     "text": "Start or pause."
+    }
+   ],
+   "page": 12
+  },
+  {
+   "chapter": "Linking",
+   "heading": "Connect two systems",
+   "kind": "other",
+   "text": "You need two Game Boy Advances, a Game Link cable, this game and Metroid Fusion. With both off, plug the small end into the system with Zero Mission. Turn that one on. On the other, hold START and SELECT while you turn it on.",
+   "tip": "Use one cable and two systems only, and leave the cable in until it is done.",
+   "page": 13
+  }
+ ],
+ "related": [
+  {
+   "title": "Metroid",
+   "year": 1986,
+   "text": "Where it began: Samus against Mother Brain.",
+   "source": "https://strategywiki.org/wiki/Metroid"
+  },
+  {
+   "title": "Metroid II: Return of Samus",
+   "year": 1991,
+   "text": "The hunt on SR388, and the hatchling.",
+   "source": "https://strategywiki.org/wiki/Metroid_II:_Return_of_Samus"
+  },
+  {
+   "title": "Super Metroid",
+   "year": 1994,
+   "text": "Space Pirates steal the last Metroid.",
+   "source": "https://strategywiki.org/wiki/Super_Metroid"
+  },
+  {
+   "title": "Metroid Fusion",
+   "year": 2002,
+   "text": "Years later, Samus meets the X parasites.",
+   "source": "https://strategywiki.org/wiki/Metroid_Fusion",
+   "id": "metroid-fusion-eu"
   }
  ],
  "sources": [
@@ -202,6 +762,46 @@
    "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
    "page": 4,
    "printed": "8-9"
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 2
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 5
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 6
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 7
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 8
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 9
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 10
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 11
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 12
+  },
+  {
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 13
   }
  ],
  "checks": [
@@ -221,13 +821,66 @@
    "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
    "page": 4,
    "date": "2026-12-28"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 2,
+   "date": "2026-12-29"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 5,
+   "date": "2026-12-29"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 6,
+   "date": "2026-12-29"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 7,
+   "date": "2026-12-29"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 8,
+   "date": "2026-12-29"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 9,
+   "date": "2026-12-29"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 10,
+   "date": "2026-12-29"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 11,
+   "date": "2026-12-29"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 12,
+   "date": "2026-12-29"
+  },
+  {
+   "method": "page-picture",
+   "archive": "manual-game-boy-advance-metroid-zero-mission-en-de-fr-es-it",
+   "page": 13,
+   "date": "2026-12-29"
   }
- ],
- "palette": {
-  "paper": "#e3e2f2",
-  "panel": "#f7f7fc",
-  "ink": "#171941",
-  "accent": "#352c74",
-  "accent2": "#2f7fb5"
- }
+ ]
 }
