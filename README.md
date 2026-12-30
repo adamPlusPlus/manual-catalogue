@@ -11,7 +11,7 @@ Read it at `https://raw.githubusercontent.com/adamPlusPlus/manual-catalogue/main
 | `v1/<console>.json` | One record per game edition. The console ids are those of [emulator-catalogue](https://github.com/adamPlusPlus/emulator-catalogue). |
 | `v1/extras.json` | What else came in the box: maps, reference cards, posters, overlays. See [Extras](#extras). |
 | `games/<console>/<id>.json` | The files people edit. `v1` is built from them and from `sets/`. |
-| `sets/*.json` | Long lists of scans that have no contents yet, one manual on each line. A game's own file in `games/` replaces its line here. The `all-*` lists are made by `scripts/import/lists.py`. |
+| `sets/*.json` | Long lists of scans that have no contents yet, one manual on each line. A game's own file in `games/` replaces its line here. The `all-*` lists are made by `scripts/import/run.sh`. |
 | `buttons.json` | Each console's buttons, named as the console prints them. |
 
 ## A record

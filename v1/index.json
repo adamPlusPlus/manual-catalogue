@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": 20,
+ "version": 22,
  "updatedAt": "2026-12-30",
  "files": {
   "32x": {
@@ -173,9 +173,9 @@
   },
   "computer": {
    "path": "computer.json",
-   "version": 5,
-   "sha256": "e62b5a558ab7ab0620133912829e5b3e4275b3b4909c3fac8d2506ea6eb75426",
-   "bytes": 631851,
+   "version": 6,
+   "sha256": "04ad666eecb829448204d18cd52995dc680b31f0357032b03c3c24c5f3db0ae6",
+   "bytes": 632076,
    "count": 2746
   },
   "cpc": {

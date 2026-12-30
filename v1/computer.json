@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"computer","version":5,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"computer","version":6,"updatedAt":"2026-12-30","records":[
 {"id":"007-nightfire","title":"007 Nightfire","manual":{"archive":"007_Nightfire","pages":11,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"100-ibm-1-ru","title":"100 компьютерных игр для IBM-совместимых машин. Выпуск 1","manual":{"archive":"100-kompyuternyh-igr-vypusk-1-1993","pages":168,"cover":0,"lang":["ru","en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"100-ibm-2-ru","title":"100 компьютерных игр для IBM-совместимых машин. Выпуск 2","manual":{"archive":"100-kompyuternyh-igr-vypusk-2-1993","pages":172,"cover":0,"lang":["ru","en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -1689,7 +1689,8 @@
 {"id":"phantasmagoria-2-a-puzzle-of-flesh","title":"Phantasmagoria 2 A Puzzle of Flesh","manual":{"archive":"Phantasmagoria_2_A_Puzzle_of_Flesh","pages":8,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"pharaoh","title":"Pharaoh","manual":{"archive":"Pharaoh_-_Manual","pages":136,"cover":0,"lang":["en"],"unseen":true,"others":["manual_Pharaoh"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"pharaoh-cleopatra","title":"Pharaoh Cleopatra","manual":{"archive":"Pharaoh_-_Cleopatra_-_Manual","pages":5,"cover":0,"lang":["en"],"unseen":true,"others":["Pharaoh_Cleopatra"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
-{"id":"pilgrim","title":"Pilgrim","manual":{"archive":"vgmuseum_miscgame_pilgrim-manual","pages":9,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"pilgrim","title":"Pilgrim","manual":{"archive":"vgmuseum_miscgame_pilgrim-manual","pages":9,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-30","retired":true},
+{"id":"pilgrims-progress","title":"Pilgrim's Progress","manual":{"archive":"vgmuseum_miscgame_pilgrim-manual","pages":9,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"pinball-spectacular","title":"Pinball Spectacular","manual":{"archive":"Pinball_Spectacular_1982_Commodore","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"pink-panther","title":"Pink Panther","manual":{"archive":"pp01-converted","pages":4,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"piracy","title":"Piracy","manual":{"archive":"vgmuseum_miscgame_piracy-manual","pages":13,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},

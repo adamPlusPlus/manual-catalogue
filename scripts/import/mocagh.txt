@@ -476,3 +476,4 @@ addcollectorsvol1 = Advanced Dungeons & Dragons Collector's Edition Vol. 1
 addcollectorsvol2 = Advanced Dungeons & Dragons Collector's Edition Vol. 2
 addcollectorsvol3 = Advanced Dungeons & Dragons Collector's Edition Vol. 3
 addstarterkit = Advanced Dungeons & Dragons Starter Kit
+pilgrim = Pilgrim's Progress
