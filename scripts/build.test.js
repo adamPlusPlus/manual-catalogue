@@ -1,7 +1,7 @@
 "use strict";
 const test = require("node:test");
 const assert = require("node:assert");
-const { faults, isChecked, sectionsChecked, published, revise, fromSet } = require("./build.js");
+const { faults, isChecked, sectionsChecked, published, revise, fromSet, extraFaults } = require("./build.js");
 
 const BUTTONS = ["+ Control Pad", "A Button", "R Button"];
 const good = () => ({
@@ -130,4 +130,21 @@ test("an unseen scan may lack its page count, but can't have controls", () => {
   assert.equal(r.manual.unseen, true);
   r.controls = good().controls; r.region = "EU"; r.sources = good().sources;
   assert.match(faults(r, "a-game-de", BUTTONS).join(), /someone opened it/);
+});
+
+test("an extra has a known kind, a scan, and a game that is here", () => {
+  const x = { id: "a-game-map-us", kind: "map", system: "gba", title: "A Game", game: "a-game-us", name: "A Game Map", region: "US", archive: "a-game-map", pages: 2, lang: ["en"] };
+  const games = { gba: new Set(["a-game-us"]) };
+  assert.deepEqual(extraFaults(x, games), []);
+  const f = extraFaults(Object.assign({}, x, { kind: "hat", game: "b-game-us", archive: "no good" }), games).join();
+  assert.match(f, /kind must be/);
+  assert.match(f, /no game "b-game-us"/);
+  assert.match(f, /archive.org item name/);
+});
+
+test("extras with one id on two consoles stay apart", () => {
+  const x = (system) => ({ id: "a-game-map", system, title: "A Game" });
+  const first = revise("extras", [x("dos"), x("c64")], null, "2026-01-01");
+  const next = revise("extras", [x("dos")], first, "2026-01-02");
+  assert.deepEqual(next.records.map((r) => [r.system, !!r.retired]), [["c64", true], ["dos", false]]);
 });

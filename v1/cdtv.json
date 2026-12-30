@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"cdtv","version":4,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"cdtv","version":5,"updatedAt":"2026-12-30","records":[
 {"id":"3-5-external-disk-drive-model-1411","title":"3.5 External Disk Drive Model 1411","manual":{"archive":"3.5_External_Disk_Drive_Model_1411_1991-09_Commodore","pages":23,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-30","retired":true},
 {"id":"a-long-hard-day-at-the-ranch","title":"A Long Hard Day at the Ranch","manual":{"archive":"Long_Hard_Day_at_the_Ranch_A_1991_Discis","pages":15,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"cdtv-hook-up","title":"CDTV Hook Up","manual":{"archive":"CDTV_Hook_Up_Manual_1991_Commodore","pages":34,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
@@ -12,7 +12,7 @@
 {"id":"mud-puddle","title":"Mud Puddle","manual":{"archive":"Mud_Puddle_1991_Discis","pages":15,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"raffles","title":"Raffles","manual":{"archive":"Raffles_1991_Edge_Amiga-CDTV","pages":4,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"scary-poems-for-rotten-kids","title":"Scary Poems for Rotten Kids","manual":{"archive":"Scary_Poems_for_Rotten_Kids_1991_Discis","pages":15,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
-{"id":"sherlock-holmes-consulting-detective","title":"Sherlock Holmes - Consulting Detective","manual":{"archive":"Sherlock_Holmes_Consulting_Detective_1991_ICOM_Simulations","pages":20,"cover":0,"lang":["en"],"unseen":true,"others":["Sherlock_Holmes_Consulting_Detective_1991_ICOM_Simulations_newspaper"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"sherlock-holmes-consulting-detective","title":"Sherlock Holmes - Consulting Detective","manual":{"archive":"Sherlock_Holmes_Consulting_Detective_1991_ICOM_Simulations","pages":20,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-30"},
 {"id":"shiftrix-and-lettrix","title":"Shiftrix & Lettrix","manual":{"archive":"Shiftrix_Lettrix_1991_Software_2000","pages":8,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"the-case-of-the-cautious-condor","title":"The Case of the Cautious Condor","manual":{"archive":"Case_of_the_Cautious_Condor_The_1990_Tiger_Media","pages":13,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"the-curse-of-ra","title":"The Curse of RA","manual":{"archive":"Curse_of_RA_The_1992_Rainbow_Arts","pages":20,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

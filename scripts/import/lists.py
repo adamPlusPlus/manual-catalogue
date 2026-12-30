@@ -88,7 +88,7 @@ WORDS = [(a, re.compile(b, re.I)) for a, b in [
     ("coleco", r"colecovision"), ("vectrex", r"vectrex"), ("odyssey2", r"odyssey ?[²2]|videopac"), ("x68000", r"x68000|x68k"),
     ("pc98", r"pc-?98"), ("pc88", r"pc-?88"), ("fmtowns", r"fm[- ]?towns"), ("x1", r"sharp x1"), ("msx", r"\bmsx"),
     ("c64", r"\bc64\b|commodore 64"), ("amiga", r"\bamiga\b"), ("atarist", r"atari st\b"), ("atari800", r"atari 8|atari ?800|atari xl"),
-    ("apple2", r"apple ?(ii|2|\]\[)|^apple manual:"), ("zx", r"zx spectrum|sinclair"), ("cpc", r"amstrad"), ("coco", r"trs-80 color"),
+    ("apple2", r"apple ?(ii|2|\]\[)|^apple (manual|doc):"), ("zx", r"zx spectrum|sinclair"), ("cpc", r"amstrad"), ("coco", r"trs-80 color"),
     ("trs80", r"trs-?80"), ("bbcmicro", r"bbc micro"), ("mac", r"\bmac\b|macintosh"), ("dos", r"\b(ms-?)?dos\b|ibm pc"),
     ("pc", r"\bwindows\b|\bpc\b|cd-?rom")]]
 RKSYS = {"atarijaguar": "jaguar", "atarilynx": "lynx", "intellivision": "intv", "mastersystem": "sms", "megadrive": "genesis",
@@ -197,6 +197,55 @@ def console(raw):
     return None
 
 
+# what else came in the box: kind -> the words that name it, English, German and a few more
+EXTRAS = [(k, re.compile(x, re.I)) for k, x in (line.split(" = ", 1) for line in r"""
+registration-card = (product )?(registration|regis?ration|warranty|guarantee|survey|reply|feedback|owner'?s) ?-?(cards?|forms?)|(registrier\w*|garantie|feedback|antwort)[ -]?karten?|product regis\w+|registration
+advert = (software |product |game )?catalog(ue)?s?( \d{4}(-\d+)?)?|advert(isement)?s?|\bads?\b|flyer|leaflets?|brochures?|pamphlets?|werbung|werbeflyer|order (form|card)|bestell(karte|liste)|produkt.bersicht|(disk|upgrade) offer|promotional booklet
+code-wheel = code ?-?wheels?|decoder( wheel)?|dial-a-pirate|copy protection( (sheet|card|codes?))?|(copy |security |secret |protection )*(codes|code ?(cards?|sheets?|books?|tables?))|kopierschutz|security (chart|sheet)
+overlay = ((keyboard|keypad|gamepad|controller|joystick)s? )*(overlays?|templates?)( set)?
+quick-start = quick ?-?start(er)?( (guides?|cards?|sheets?|manual))?|getting started( (guide|manual|card))?|(set-?up|start-?up|installation( and loading)?|install|loading)( (guides?|cards?|instructions?|manuals?|sheets?))|(schnellstart|installations?|lade)[ -]?anleitung(en)?|ladeanweisung(en)?|read (this|me) first
+reference-card = (quick )?((technical )?reference|ref|command( summary)?|control|data|instruction|function|keyboard|key|help|pilot'?s|recognition|summary|recipe|tip)s? ?-?(cards?|sheets?|charts?|summary)|quick ref(erence)?( guide)?|(referenz|hilfs|tasten|befehls|erkennungs|icon-erkennungs-)-?karten?( nr\.? ?\d)?|command summary|cheat ?sheets?|keyboard (commands?|comands|shortcuts|layout)|tastaturbelegung|kurzer .berblick|(ship )?recognition (chart|guide)
+hint-book = (official )?((hint|clue|tip)s? ?-?(books?|booklet|guide|sheets?)|hints?( and tips)?|cluebook)
+addendum = (manual )?(addend(um|a)|addedum|errata( (card|sheet))?|supplements?|technical (supplement|note)|release notes|korrekturen|anhang|important (notice|info\w*)|technisches begleitheft|troubleshooting tip sheet)
+story = (short )?(story ?books?|novell?a|novel|comic( ?books?)?|newspapers?|(adventurer'?s? )?journals?|diary|letter|field guide|bestiary|spell ?books?|grimoire|tour guide|art ?book|passport|dossier)
+poster = (fold-?out |map )?posters?
+map = (fold-?out |cloth |world |street |subway |island |dungeon |game |all[ -])*(maps?|landkarte)( (poster|sheet|cards?|of [\w ]{3,30}))?|karte
+insert = (cd |disc |box |cassette )?(inserts?|inlays?|sleeves?)|stickers?|aufkleber|(score|trading|tarot|game|squad|info|game info|game selection|player intro|extra|bonus|collector'?s?|post)[ -]?cards?|order card
+""".strip().split("\n"))]
+EXTRA_END = re.compile(r"^(\W|\d|\b(and|scan|pdf|dpi|front|back|both|sides?|part|english|german|french|spanish|deutsch|us|uk|eu|jp|usa|pc|dos|ibm|amiga|c64|mac|atari|st|apple|ii|version|color|the|a|b|small|hq|ocr)\b|\([^)]*\)|\[[^\]]*\])*$", re.I)
+
+
+def extra(raw, loose=False):
+    """a title or file name -> (kind, the game's name) for a map, a card, a poster... or None.
+    The words must end the title or stand in its brackets, so "Freaky Flyers" stays a game; loose: they may stand anywhere."""
+    t = re.sub(r"_", " ", html.unescape(raw)).replace("\u2019", "'")
+    pre = re.match(r"([\w /&-]{2,40}?) ?\b(manuals?|doc|docs|install guide|overlays?): ", t, re.I)
+    if pre:
+        t = t[pre.end():]
+        if re.match("overlay", pre[2], re.I):
+            return "overlay", re.sub(r"\(overlay\)", "", t, flags=re.I)
+        if re.match("install", pre[2], re.I):
+            return "quick-start", t
+    if re.search(r"walkthrough|strategy guide|error codes|command summary - |\bbox art\b|\bmagazine\b|game genie|action replay|gameshark|multi-?cart", t, re.I):
+        return None
+    # "Manual, Poster, Box" is one scan of everything, and stays a manual
+    both = re.search(r"\b(manuals?|handbuch|anleitung|booklet)\b", re.sub(r"\[[^\]]*\]|(start(ed)?|start-?up|installation|install|set-?up) (guide|manual)", "", t, flags=re.I), re.I)
+    notes = [(m.start(), m[1]) for m in re.finditer(r"[(\[]([^()\[\]]*)[)\]]", t)]
+    for kind, rx in EXTRAS:
+        for at, note in notes:
+            m = re.search(r"(?<![\w-])(?:%s)(?!\w)" % rx.pattern, note, re.I)
+            if m and (m[0].strip() == note.strip() or len(note) - len(m[0]) <= 14) and not re.fullmatch(r"\W*(19|20)\d\d.*", note):
+                return kind, t[:at] + t[at + len(note) + 2:]
+        if both and kind != "addendum":
+            continue
+        for m in re.finditer(r"(?<!\w)(?:%s)(?!\w)" % rx.pattern, t, re.I):
+            if kind in ("map", "story", "insert", "advert", "registration-card") and not loose and not re.search(r"[-:(\[,]\s*$|\)\s*$|\w\s$", t[:m.start()]):
+                continue
+            if loose or EXTRA_END.match(t[m.end():]):
+                return kind, t[:m.start()] + (" " + t[m.end():] if re.match(r"\s*[(\[]", t[m.end():]) else "")
+    return None
+
+
 JUNK_ID = re.compile(r"^(manualzilla|manualzz|manualsonline|manualsbase|adoc)", re.I)
 REG = {"us": "US", "usa": "US", "u": "US", "ntsc-u": "US", "ntsc-us": "US", "north america": "US", "e": "EU", "eu": "EU", "eur": "EU", "europe": "EU", "pal": "EU", "uk": "EU",
        "eng": "", "j": "JP", "jp": "JP", "jpn": "JP", "japan": "JP", "ntsc-j": "JP", "au": "AU", "aus": "AU", "australia": "AU", "kr": "KR", "korea": "KR", "world": "World"}
@@ -258,6 +307,19 @@ def clean(raw):
     return the(t)[:120].strip(), region, sorted(set(langs), key=langs.index)
 
 
+def system_of(r, name, title, colls):
+    """the console an archive.org item is for: its collection says so, else its title, name or tags"""
+    system = next((COLL[c] for c in colls if c in COLL), None)
+    text = title + " " + r["identifier"].replace("-", " ").replace("_", " ")
+    hit = next((a for a, b in WORDS if b.search(title)), None) or next((a for a, b in WORDS if b.search(text)), None)
+    if system in ("nes", "pce", "gba", "sms", "msx") and hit in ("fds", "pcecd", "gb", "gbc", "gba", "gamegear", "sgfx"):
+        system = hit
+    system = system or hit or next((a for a, b in WORDS if b.search(" ; ".join(map(str, aslist(r.get("subject")))))), None)
+    if name == "handheld":
+        system = system if system == "gameandwatch" else "handheld"
+    return system or ("computer" if name == "computer" else None)
+
+
 def rows_from_archive():
     for name in ("console", "computer", "handheld"):
         for line in open(os.path.join(SRC, name + ".jsonl"), encoding="utf-8"):
@@ -272,18 +334,13 @@ def rows_from_archive():
                 said = [LANG[x.lower()] for x in map(str, aslist(r.get("language"))) if x.lower() in LANG]
                 yield own[0], own[1], own[2], {"archive": i, "about": "console", "lang": own[3] or (["ja"] if own[2] == "JP" else said[:6] or ["en"])}
                 continue
+            if name != "handheld" and extra(title):
+                yield None, "an extra: see extras.py", i, title
+                continue
             if JUNK_ID.match(i) or NOT_GAME.search(title) or any(c in SKIP for c in colls):
                 yield None, "not a game's manual", i, title
                 continue
-            system = next((COLL[c] for c in colls if c in COLL), None)
-            text = title + " " + i.replace("-", " ").replace("_", " ")
-            hit = next((a for a, b in WORDS if b.search(title)), None) or next((a for a, b in WORDS if b.search(text)), None)
-            if system in ("nes", "pce", "gba", "sms", "msx") and hit in ("fds", "pcecd", "gb", "gbc", "gba", "gamegear", "sgfx"):
-                system = hit
-            system = system or hit or next((a for a, b in WORDS if b.search(" ; ".join(map(str, aslist(r.get("subject")))))), None)
-            if name == "handheld":
-                system = system if system == "gameandwatch" else "handheld"
-            system = system or ("computer" if name == "computer" else None)
+            system = system_of(r, name, title, colls)
             t, region, langs = clean(title)
             if not system or len(t) < 2:
                 yield None, "no console named", i, title
@@ -621,4 +678,5 @@ def main():
             open(os.path.join(HERE, "sets", "all-%s.json" % system), "w", encoding="utf-8").write(body)
 
 
-main()
+if __name__ == "__main__":
+    main()

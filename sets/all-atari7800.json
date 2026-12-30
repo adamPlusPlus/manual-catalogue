@@ -74,7 +74,6 @@
 {"id": "klax-us", "title": "KLAX", "region": "US", "archive": "KLAX_2002_U", "pages": 8, "lang": ["en"]},
 {"id": "kung-fu-master", "title": "Kung-Fu Master", "archive": "Kung-Fu_Master_1989_Absolute_Entertainment", "pages": 8, "lang": ["en"]},
 {"id": "kung-fu-master-us", "title": "Kung-Fu Master", "region": "US", "archive": "ImpossibleMissionUSA", "file": "Kung-Fu Master (USA).pdf", "lang": ["en"], "others": ["Kung-Fu_Master_1989_U"], "pages": 8},
-{"id": "maria-2-handy-hints-us", "title": "Maria 2 Handy Hints", "region": "US", "archive": "Maria-2_Handy_Hints_1983_U", "pages": 4, "lang": ["en"]},
 {"id": "mario-bros", "title": "Mario Bros", "archive": "Mario_Bros._1988_Atari", "pages": 6, "lang": ["en"]},
 {"id": "mario-bros-us", "title": "Mario Bros.", "region": "US", "archive": "ImpossibleMissionUSA", "file": "Mario Bros. (USA).pdf", "lang": ["en"], "others": ["Mario_Bros._1988_U_color"], "pages": 6},
 {"id": "mat-mania-challenge", "title": "Mat Mania Challenge", "archive": "Mat_Mania_Challenge_1990_Atari", "pages": 6, "lang": ["en"]},

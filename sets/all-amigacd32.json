@@ -3,8 +3,6 @@
 {"id": "amiga-cd32-consumer-information", "title": "Amiga CD32 Consumer Information", "archive": "Amiga_CD32_Consumer_Information_1995_Commodore_a", "pages": 15, "lang": ["en"]},
 {"id": "amiga-cd32-einfuhrung-de", "title": "Amiga CD32 Einfuhrung", "archive": "Amiga_CD32_Einfuhrung_1995_Commodore_DE", "pages": 14, "lang": ["de"]},
 {"id": "amiga-cd32-full-motion-video-module", "title": "Amiga CD32 Full Motion Video Module", "archive": "Amiga_CD32_Full_Motion_Video_Module_1995_Commodore_EN-DE", "pages": 12, "lang": ["en"]},
-{"id": "amiga-cd32-getting-started", "title": "Amiga CD32 Getting Started", "archive": "Amiga_CD32_Getting_Started_1995_Commodore_a", "pages": 16, "lang": ["en"]},
-{"id": "amiga-cd32-getting-started-eu", "title": "Amiga CD32 Getting Started", "region": "EU", "archive": "Amiga_CD32_Getting_Started_1995_Commodore_EU", "pages": 16, "lang": ["en"]},
 {"id": "arabian-nights", "title": "Arabian Nights", "archive": "Arabian_Nights_1993_Buzz", "pages": 30, "lang": ["en"]},
 {"id": "banshee", "title": "Banshee", "archive": "Banshee_1994_Core", "pages": 19, "lang": ["en"], "others": ["Banshee_1994_Core_a"]},
 {"id": "battletoads", "title": "Battletoads", "archive": "Battletoads_1994_Mindscape", "pages": 28, "lang": ["en"]},

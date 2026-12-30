@@ -253,7 +253,6 @@
 {"id": "locoroco-2-eu", "title": "LocoRoco 2", "region": "EU", "archive": "PSP-instruction-manuals-and-document-dat", "file": "LocoRoco 2 UCES01059.pdf", "lang": ["en", "de", "es", "fr", "it"], "pages": 60},
 {"id": "locoroco-eu", "title": "LocoRoco", "region": "EU", "archive": "PSP-instruction-manuals-and-document-dat", "file": "LocoRoco UCES00304.pdf", "lang": ["en", "de", "es", "fr", "it", "nl", "pt", "ru"], "pages": 104},
 {"id": "locoroco-us", "title": "LocoRoco", "region": "US", "archive": "SonyPSPManuals", "file": "LocoRoco (USA).pdf", "lang": ["en"], "pages": 14},
-{"id": "logic3-psp-slim-and-lite-accessories-product-brochure", "title": "Logic3 PSP Slim & Lite Accessories Product Brochure", "archive": "logic3-psp-slim-lite-accessories-psp558-psp559-product-brochure", "lang": ["en"], "pages": 1},
 {"id": "love-cupid", "title": "Love Cupid", "archive": "PSP-instruction-manuals-and-document-dat", "file": "Love Cupid NPEX00003.pdf", "lang": ["en"], "pages": 4},
 {"id": "lumines-ii", "title": "Lumines II", "archive": "SonyPSPManualsv1.2", "file": "Lumines II ULUS10183.pdf", "lang": ["en"], "pages": 9},
 {"id": "lumines-puzzle-fusion-us", "title": "Lumines - Puzzle Fusion", "region": "US", "archive": "SonyPSPManuals", "file": "Lumines (USA).pdf", "lang": ["en"], "pages": 8},

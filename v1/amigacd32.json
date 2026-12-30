@@ -1,10 +1,10 @@
-{"format":1,"kind":"manuals","system":"amigacd32","version":3,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"amigacd32","version":4,"updatedAt":"2026-12-30","records":[
 {"id":"alfred-chicken","title":"Alfred Chicken","manual":{"archive":"Alfred_Chicken_1993_Mindscape","pages":33,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"amiga-cd32-consumer-information","title":"Amiga CD32 Consumer Information","manual":{"archive":"Amiga_CD32_Consumer_Information_1995_Commodore_a","pages":15,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"amiga-cd32-einfuhrung-de","title":"Amiga CD32 Einfuhrung","manual":{"archive":"Amiga_CD32_Einfuhrung_1995_Commodore_DE","pages":14,"cover":0,"lang":["de"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"amiga-cd32-full-motion-video-module","title":"Amiga CD32 Full Motion Video Module","manual":{"archive":"Amiga_CD32_Full_Motion_Video_Module_1995_Commodore_EN-DE","pages":12,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
-{"id":"amiga-cd32-getting-started","title":"Amiga CD32 Getting Started","manual":{"archive":"Amiga_CD32_Getting_Started_1995_Commodore_a","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
-{"id":"amiga-cd32-getting-started-eu","title":"Amiga CD32 Getting Started","region":"EU","manual":{"archive":"Amiga_CD32_Getting_Started_1995_Commodore_EU","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"amiga-cd32-getting-started","title":"Amiga CD32 Getting Started","manual":{"archive":"Amiga_CD32_Getting_Started_1995_Commodore_a","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-30","retired":true},
+{"id":"amiga-cd32-getting-started-eu","title":"Amiga CD32 Getting Started","region":"EU","manual":{"archive":"Amiga_CD32_Getting_Started_1995_Commodore_EU","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-30","retired":true},
 {"id":"arabian-nights","title":"Arabian Nights","manual":{"archive":"Arabian_Nights_1993_Buzz","pages":30,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"banshee","title":"Banshee","manual":{"archive":"Banshee_1994_Core","pages":19,"cover":0,"lang":["en"],"unseen":true,"others":["Banshee_1994_Core_a"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"battletoads","title":"Battletoads","manual":{"archive":"Battletoads_1994_Mindscape","pages":28,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

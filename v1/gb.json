@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"gb","version":4,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"gb","version":5,"updatedAt":"2026-12-30","records":[
 {"id":"2-ja","title":"スーパーゲームボーイ２ マニュアル","manual":{"archive":"2_20240721_20240721_1401","pages":19,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"4-in-1-fun-pak-jp","title":"4-in-1 Fun Pak","region":"JP","manual":{"archive":"4-in-1-fun-pak-dmg-f-4-j-gb-jp-manual-600-dpi","pages":24,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"4-in-1-fun-pak-us","title":"4-in-1 Fun Pak","region":"US","manual":{"archive":"NintendoGameBoyManuals","file":"4-in-1 Fun Pak (USA, Europe).pdf","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -454,7 +454,7 @@
 {"id":"mystic-quest","title":"Mystic Quest","manual":{"archive":"retrokit-manuals","pack":"gb/gb-compressed.zip","file":"Mystic Quest (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"mystic-quest-de","title":"Mystic Quest","manual":{"archive":"mystic-quest-dmg-ff-noe-gameboy-dmg-german-manual","pages":33,"cover":0,"lang":["de"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"mystic-quest-german-de","title":"Mystic Quest German","manual":{"archive":"mystic-quest-dmg-ff-noe-gameboy-dmg-german","file":"Mystic Quest [DMG-FF-NOE] (Gameboy DMG) German Manual.pdf","pages":33,"cover":0,"lang":["de"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
-{"id":"mystic-quest-quick-reference-de","title":"Mystic Quest Quick Reference","manual":{"archive":"mystic-quest-dmg-ff-noe-gameboy-dmg-quick-reference","pages":1,"cover":0,"lang":["de"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"mystic-quest-quick-reference-de","title":"Mystic Quest Quick Reference","manual":{"archive":"mystic-quest-dmg-ff-noe-gameboy-dmg-quick-reference","pages":1,"cover":0,"lang":["de"],"unseen":true},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
 {"id":"mystical-ninja-starring-goemon","title":"Mystical Ninja Starring Goemon","manual":{"archive":"retrokit-manuals","pack":"gb/gb-compressed.zip","file":"Mystical Ninja Starring Goemon (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"nail-n-scale","title":"Nail 'n Scale","manual":{"archive":"retrokit-manuals","pack":"gb/gb-compressed.zip","file":"Nail 'n Scale (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"namco-classic-jp","title":"Namco Classic","region":"JP","manual":{"archive":"namco-classic-dmg-nhj-gb-jp-manual-600-dpi","pages":16,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},

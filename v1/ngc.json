@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"ngc","version":3,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"ngc","version":4,"updatedAt":"2026-12-30","records":[
 {"id":"007-agent-under-fire","title":"007 Agent Under Fire","manual":{"archive":"007-agent-under-fire-usa","pages":20,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"007-nightfire","title":"007 Nightfire","manual":{"archive":"007-nightfire-usa","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"alien-hominid-gamecube","title":"Alien Hominid GameCube","manual":{"archive":"alien-hominid_202311","pages":14,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -41,7 +41,7 @@
 {"id":"lost-kingdoms-deutsche-de","title":"Lost Kingdoms - Deutsche","manual":{"archive":"LostKingdomsGCDGERPALManual","pages":25,"cover":0,"lang":["de"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"luigis-mansion","title":"Luigi's Mansion","manual":{"archive":"IM-DOL-GLMP-AUS","pages":36,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"luigis-mansion-gcn","title":"Luigi's Mansion GCN","manual":{"archive":"luigi-mansion-gcn-manual-canada","pages":29,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
-{"id":"mario-golf-bullseye-tour-insert","title":"Mario Golf Bullseye Tour Insert","manual":{"archive":"mario-golf-bullseye-tour-insert","pages":3,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"mario-golf-bullseye-tour-insert","title":"Mario Golf Bullseye Tour Insert","manual":{"archive":"mario-golf-bullseye-tour-insert","pages":3,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
 {"id":"mario-kart-double-dash-gcn","title":"Mario Kart: Double Dash GCN","manual":{"archive":"mario-kart-double-dash-gcn-manual-canada","pages":29,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"mario-kart-double-dash-nintendo-game-cube-de","title":"Mario Kart Double Dash - Nintendo Game Cube","manual":{"archive":"mario-kart-double-dash-nintendo-game-cube-spielanleitung","pages":18,"cover":0,"lang":["de"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"mario-kart-double-dash-nintendo-gamecube-mode-demploi-france-im-dol-gm4p-fra-fr","title":"Mario Kart Double Dash!! - Nintendo GameCube - Mode d'emploi - France - IM-DOL-GM4P-FRA","manual":{"archive":"mario-kart-double-dash-mode-demploi","pages":36,"cover":0,"lang":["fr"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},

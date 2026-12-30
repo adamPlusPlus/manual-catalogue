@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"atari2600","version":5,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"atari2600","version":6,"updatedAt":"2026-12-30","records":[
 {"id":"3-d-genesis","title":"3-D Genesis","manual":{"archive":"retrokit-manuals","pack":"atari2600/atari2600-compressed.zip","file":"3-D Genesis (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"3-d-ghost-attack","title":"3-D Ghost Attack","manual":{"archive":"retrokit-manuals","pack":"atari2600/atari2600-compressed.zip","file":"3-D Ghost Attack (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"3-d-havoc","title":"3-D Havoc","manual":{"archive":"retrokit-manuals","pack":"atari2600/atari2600-compressed.zip","file":"3-D Havoc (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
@@ -36,7 +36,7 @@
 {"id":"artillery-duel-eu","title":"Artillery Duel","region":"EU","manual":{"archive":"artillery-duel-double-ender-atari-2600-eur-m-6","pages":32,"cover":0,"lang":["en","de","es","fr","it","nl"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"assault","title":"Assault","manual":{"archive":"Assault_1983_Bondwell_Digital","pages":3,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"asterix","title":"Asterix","manual":{"archive":"a26_Asterix_Atari_international","pages":12,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
-{"id":"asteroids","title":"Asteroids","manual":{"archive":"Asteroids_1979_Atari","pages":6,"cover":0,"lang":["en"],"unseen":true,"others":["Asteroids_1979_Atari_a","Asteroids_1979_Atari_insert","Asteroids_1979_Sears","a26_Asteroids_Atari_international"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"asteroids","title":"Asteroids","manual":{"archive":"Asteroids_1979_Atari","pages":6,"cover":0,"lang":["en"],"unseen":true,"others":["Asteroids_1979_Atari_a","Asteroids_1979_Sears","a26_Asteroids_Atari_international"]},"checked":false,"rev":2,"updatedAt":"2026-12-30"},
 {"id":"asteroids-eu","title":"Asteroids","region":"EU","manual":{"archive":"asteroids-atari-2600-eur-m-5","pages":40,"cover":0,"lang":["en","de","es","fr","it"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"astroblast","title":"Astroblast","manual":{"archive":"Astroblast_1982_Mattel","pages":3,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"astroblast-us","title":"Astroblast","region":"US","manual":{"archive":"Atari2600Manuals_201812","file":"Astroblast (USA).pdf","pages":3,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},

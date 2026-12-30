@@ -449,7 +449,6 @@
 {"id": "mystic-quest", "title": "Mystic Quest", "archive": "retrokit-manuals", "pack": "gb/gb-compressed.zip", "file": "Mystic Quest (en).pdf", "lang": ["en"]},
 {"id": "mystic-quest-de", "title": "Mystic Quest", "archive": "mystic-quest-dmg-ff-noe-gameboy-dmg-german-manual", "lang": ["de"], "pages": 33},
 {"id": "mystic-quest-german-de", "title": "Mystic Quest German", "archive": "mystic-quest-dmg-ff-noe-gameboy-dmg-german", "lang": ["de"], "file": "Mystic Quest [DMG-FF-NOE] (Gameboy DMG) German Manual.pdf", "pages": 33},
-{"id": "mystic-quest-quick-reference-de", "title": "Mystic Quest Quick Reference", "archive": "mystic-quest-dmg-ff-noe-gameboy-dmg-quick-reference", "lang": ["de"], "pages": 1},
 {"id": "mystical-ninja-starring-goemon", "title": "Mystical Ninja Starring Goemon", "archive": "retrokit-manuals", "pack": "gb/gb-compressed.zip", "file": "Mystical Ninja Starring Goemon (en).pdf", "lang": ["en"]},
 {"id": "nail-n-scale", "title": "Nail 'n Scale", "archive": "retrokit-manuals", "pack": "gb/gb-compressed.zip", "file": "Nail 'n Scale (en).pdf", "lang": ["en"]},
 {"id": "namco-classic-jp", "title": "Namco Classic", "region": "JP", "archive": "namco-classic-dmg-nhj-gb-jp-manual-600-dpi", "lang": ["ja"], "pages": 16},

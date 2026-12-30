@@ -9,6 +9,7 @@ Read it at `https://raw.githubusercontent.com/adamPlusPlus/manual-catalogue/main
 |---|---|
 | `v1/index.json` | Each console's file, with its version, sha256, size and record count. Read this first. |
 | `v1/<console>.json` | One record per game edition. The console ids are those of [emulator-catalogue](https://github.com/adamPlusPlus/emulator-catalogue). |
+| `v1/extras.json` | What else came in the box: maps, reference cards, posters, overlays. See [Extras](#extras). |
 | `games/<console>/<id>.json` | The files people edit. `v1` is built from them and from `sets/`. |
 | `sets/*.json` | Long lists of scans that have no contents yet, one manual on each line. A game's own file in `games/` replaces its line here. The `all-*` lists are made by `scripts/import/lists.py`. |
 | `buttons.json` | Each console's buttons, named as the console prints them. |
@@ -55,6 +56,29 @@ electronic handheld games. `pc` is Windows, or a PC game whose source doesn't sa
 
 The US PlayStation 2 and Super Nintendo scans are Kirkland's Manual Labor sets. The PlayStation list in
 `sets/psx-us.json` holds only scans whose first picture was looked at and is the manual's front cover.
+
+## Extras
+
+One record per scan in `v1/extras.json`. `index.json` names the file under `extras`, not under `files`. The list
+`extras/all.json` is made by `scripts/import/extras.py`; nobody has opened most of these scans yet, so the kind comes from
+what the source calls them.
+
+| Field | Meaning |
+|---|---|
+| `kind` | What it is, so an app can show each its own way. See below. |
+| `system`, `game` | The console, and the id of the game's record in `v1/<system>.json`. `game` is missing when that game isn't here. |
+| `title`, `name` | The game's title, and what the source calls the scan. |
+| `archive`, `pack`, `file`, `pages`, `lang`, `region` | As in a record's `manual`. |
+
+| Kind | What it is | A fitting way to show it |
+|---|---|---|
+| `map`, `poster` | One large sheet, sometimes scanned in parts | Unfold it, then pan and zoom |
+| `reference-card`, `registration-card`, `insert` | A card or small sheet, often two-sided | Flip it over |
+| `overlay` | A sheet laid over a controller's or keyboard's keys | On the controller |
+| `code-wheel` | Discs or a sheet for copy protection | Flat; turning it needs the discs cut apart |
+| `quick-start`, `addendum`, `advert` | A leaflet or a loose sheet | Fold it open |
+| `story`, `hint-book` | A booklet: a journal, comic, newspaper or hints | Page through it like a manual |
+| `other` | Anything else, or a kind its name doesn't tell | By its page count |
 
 ## What "checked" means
 

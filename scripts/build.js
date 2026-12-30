@@ -4,6 +4,7 @@
  * scans that have no controls yet), and writes the files apps read:
  *
  *   v1/index.json      { format, version, updatedAt, files: { gba: { path, version, sha256, bytes, count } } }
+ *   v1/extras.json     { format, kind: "extras", ... , records }: maps, cards, posters..., from extras/all.json
  *   v1/<system>.json   { format, kind: "manuals", system, version, updatedAt, records }
  *
  * "checked" and "sectionsChecked" are never written by hand. "checked" is true only when a record's controls were read from a picture of the manual's
@@ -24,9 +25,12 @@ const METHODS = ["page-picture", "page-picture-other-language", "ocr-text", "sec
 const UNRELIABLE = ["almarsguides.com"];
 const KINDS = ["story", "start", "screen", "modes", "moves", "characters", "items", "enemies", "places", "saving", "tips", "other"];
 const ICONS = ["heart", "magic", "weapon", "ammo", "shield", "key", "map", "save", "potion", "herb", "door", "box", "trap", "star", "skull", "person", "gem", "book", "coin", "fire", "water", "air", "earth", "light", "dark"];
+// what an extra is, so that an app can show each kind its own way
+const EXTRAS = ["map", "poster", "reference-card", "code-wheel", "overlay", "quick-start", "addendum", "hint-book", "story", "insert", "registration-card", "advert", "other"];
 const DIRECTIONS = ["up", "down", "left", "right", "up/down", "left/right", "diagonally down"];
 const FIELDS = {
   record: ["id", "title", "alt", "region", "serial", "about", "manual", "controls", "sections", "palette", "related", "sources", "checks", "note"],
+  extra: ["id", "kind", "system", "title", "game", "name", "region", "archive", "pack", "file", "pages", "lang"],
   manual: ["archive", "pack", "file", "pages", "cover", "unseen", "others", "coverSide", "spreads", "lang", "region"],
   control: ["press", "how", "does", "short", "mode"],
   section: ["chapter", "heading", "kind", "icon", "text", "list", "tip", "page"],
@@ -160,6 +164,21 @@ function faults(rec, fileId, buttons) {
   return out;
 }
 
+/** every fault in one extra: a map, a card, a poster... */
+function extraFaults(x, games) {
+  const out = [];
+  Object.keys(x).forEach((k) => { if (!FIELDS.extra.includes(k)) out.push(`unknown field "${k}"`); });
+  if (!EXTRAS.includes(x.kind)) out.push("kind must be one of " + EXTRAS.join(", "));
+  if (!isText(x.title, 120) || !isText(x.name, 150)) out.push("needs a title, and the source's name for it");
+  if (!x.system || (x.game !== undefined && !(games[x.system] && games[x.system].has(x.game)))) out.push(`no game "${x.game}" on "${x.system}"`);
+  // the scan follows the same rules as a manual's
+  const manual = { cover: 0, unseen: true };
+  ["archive", "pack", "file", "pages", "lang"].forEach((k) => { if (x[k] !== undefined) manual[k] = x[k]; });
+  const rec = { id: x.id, title: "x", manual };
+  if (x.region !== undefined) rec.region = x.region;
+  return out.concat(faults(rec, x.id, []));
+}
+
 /** a title as the last part of a record's id */
 function slug(title) {
   return title.normalize("NFKD").replace(/[\u0300-\u036f']/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -216,24 +235,26 @@ function canon(rec) {
   return JSON.stringify(r);
 }
 
+const keyOf = (r) => (r.system ? r.system + "/" : "") + r.id;
+
 /** carry rev and dates over from the last build, and retire what is gone */
 function revise(system, records, prev, today) {
-  const old = new Map(((prev && prev.records) || []).map((r) => [r.id, r]));
+  const old = new Map(((prev && prev.records) || []).map((r) => [keyOf(r), r]));
   let changed = !prev;
   const out = records.map((r) => {
-    const o = old.get(r.id);
+    const o = old.get(keyOf(r));
     if (o && canon(o) === canon(r)) return Object.assign({}, r, { rev: o.rev, updatedAt: o.updatedAt });
     changed = true;
     return Object.assign({}, r, { rev: o ? o.rev + 1 : 1, updatedAt: today });
   });
-  const ids = new Set(records.map((r) => r.id));
+  const ids = new Set(records.map(keyOf));
   for (const o of old.values()) {
-    if (ids.has(o.id)) continue;
+    if (ids.has(keyOf(o))) continue;
     if (o.retired) { out.push(o); continue; }
     changed = true;
     out.push(Object.assign({}, o, { retired: true, rev: o.rev + 1, updatedAt: today }));
   }
-  out.sort((a, b) => (a.id < b.id ? -1 : 1));
+  out.sort((a, b) => (keyOf(a) < keyOf(b) ? -1 : 1));
   return { format: FORMAT, kind: "manuals", system, version: prev ? prev.version + (changed ? 1 : 0) : 1, updatedAt: changed ? today : prev.updatedAt, records: out };
 }
 
@@ -291,7 +312,28 @@ function build(root, today) {
       bytes: Buffer.byteLength(body), count: doc.records.filter((r) => !r.retired).length,
     };
   }
-  const same = prevIndex && JSON.stringify(prevIndex.files) === JSON.stringify(index.files);
+  const list = read(path.join(dir, "extras", "all.json"));
+  if (list) {
+    const games = {};
+    for (const [name, body] of Object.entries(files)) games[name.slice(0, -5)] = new Set(JSON.parse(body).records.filter((r) => !r.retired).map((r) => r.id));
+    const seen = new Set();
+    list.extras.forEach((x) => {
+      const found = extraFaults(x, games);
+      if (seen.has(keyOf(x))) found.push("two lines give this id");
+      seen.add(keyOf(x));
+      found.forEach((m) => errors.push(`extras/all.json: ${x.system}/${x.id}: ${m}`));
+    });
+    const { system, ...doc } = revise("extras", list.extras, read(path.join(v1, "extras.json")), today);
+    doc.kind = "extras";
+    const body = textOfDoc(doc);
+    files["extras.json"] = body;
+    // beside "files", not in it: apps read every entry there as a console
+    index.extras = {
+      path: "extras.json", version: doc.version, sha256: crypto.createHash("sha256").update(body).digest("hex"),
+      bytes: Buffer.byteLength(body), count: doc.records.filter((r) => !r.retired).length,
+    };
+  }
+  const same = prevIndex && JSON.stringify(prevIndex.extras) === JSON.stringify(index.extras) && JSON.stringify(prevIndex.files) === JSON.stringify(index.files);
   index.version = prevIndex ? prevIndex.version + (same ? 0 : 1) : 1;
   index.updatedAt = same ? prevIndex.updatedAt : today;
   files["index.json"] = text(index);
@@ -318,4 +360,4 @@ function main(argv) {
 }
 
 if (require.main === module) process.exit(main(process.argv.slice(2)));
-module.exports = { faults, isChecked, sectionsChecked, published, revise, knownButton, fromSet };
+module.exports = { faults, isChecked, sectionsChecked, published, revise, knownButton, fromSet, extraFaults };

@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"atari7800","version":4,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"atari7800","version":5,"updatedAt":"2026-12-30","records":[
 {"id":"2600-and-7800-development-kit-us","title":"2600 & 7800 Development Kit","region":"US","manual":{"archive":"2600_7800_Development_Kit_1988_U","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
 {"id":"32-in-1","title":"32 in 1","manual":{"archive":"retrokit-manuals","pack":"atari7800/atari7800-compressed.zip","file":"32 in 1 (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"32-in-1-au","title":"32 In 1","region":"AU","manual":{"archive":"32_In_1_1988_Au","pages":8,"cover":0,"lang":["en"],"unseen":true,"others":["32_in_1_1987_HES_AU"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -77,7 +77,7 @@
 {"id":"klax-us","title":"KLAX","region":"US","manual":{"archive":"KLAX_2002_U","pages":8,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"kung-fu-master","title":"Kung-Fu Master","manual":{"archive":"Kung-Fu_Master_1989_Absolute_Entertainment","pages":8,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"kung-fu-master-us","title":"Kung-Fu Master","region":"US","manual":{"archive":"ImpossibleMissionUSA","file":"Kung-Fu Master (USA).pdf","pages":8,"cover":0,"lang":["en"],"unseen":true,"others":["Kung-Fu_Master_1989_U"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
-{"id":"maria-2-handy-hints-us","title":"Maria 2 Handy Hints","region":"US","manual":{"archive":"Maria-2_Handy_Hints_1983_U","pages":4,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"maria-2-handy-hints-us","title":"Maria 2 Handy Hints","region":"US","manual":{"archive":"Maria-2_Handy_Hints_1983_U","pages":4,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
 {"id":"mario-bros","title":"Mario Bros","manual":{"archive":"Mario_Bros._1988_Atari","pages":6,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"mario-bros-us","title":"Mario Bros.","region":"US","manual":{"archive":"ImpossibleMissionUSA","file":"Mario Bros. (USA).pdf","pages":6,"cover":0,"lang":["en"],"unseen":true,"others":["Mario_Bros._1988_U_color"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"mat-mania-challenge","title":"Mat Mania Challenge","manual":{"archive":"Mat_Mania_Challenge_1990_Atari","pages":6,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

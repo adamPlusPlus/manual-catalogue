@@ -36,7 +36,7 @@
 {"id": "artillery-duel-eu", "title": "Artillery Duel", "region": "EU", "archive": "artillery-duel-double-ender-atari-2600-eur-m-6", "lang": ["en", "de", "es", "fr", "it", "nl"], "pages": 32},
 {"id": "assault", "title": "Assault", "archive": "Assault_1983_Bondwell_Digital", "pages": 3, "lang": ["en"]},
 {"id": "asterix", "title": "Asterix", "archive": "a26_Asterix_Atari_international", "lang": ["en"], "pages": 12},
-{"id": "asteroids", "title": "Asteroids", "archive": "Asteroids_1979_Atari", "pages": 6, "lang": ["en"], "others": ["Asteroids_1979_Atari_a", "Asteroids_1979_Atari_insert", "Asteroids_1979_Sears", "a26_Asteroids_Atari_international"]},
+{"id": "asteroids", "title": "Asteroids", "archive": "Asteroids_1979_Atari", "pages": 6, "lang": ["en"], "others": ["Asteroids_1979_Atari_a", "Asteroids_1979_Sears", "a26_Asteroids_Atari_international"]},
 {"id": "asteroids-eu", "title": "Asteroids", "region": "EU", "archive": "asteroids-atari-2600-eur-m-5", "lang": ["en", "de", "es", "fr", "it"], "pages": 40},
 {"id": "astroblast", "title": "Astroblast", "archive": "Astroblast_1982_Mattel", "pages": 3, "lang": ["en"]},
 {"id": "astroblast-us", "title": "Astroblast", "region": "US", "archive": "Atari2600Manuals_201812", "file": "Astroblast (USA).pdf", "lang": ["en"], "pages": 3},
