@@ -20,7 +20,8 @@ ENDS = [("kixx", ("", "EU", "")), ("mastertronic", ("", "", "")), ("folio", ("",
         ("jap", ("", "JP", "ja")), ("c64", ("c64", "", "")), ("snes", ("snes", "", "")), ("sfc", ("snes", "JP", "ja")), ("nes", ("nes", "", "")), ("fc", ("nes", "JP", "ja")),
         ("saturn", ("saturn", "JP", "ja")), ("segacd", ("segacd", "", "")), ("pce", ("pcecd", "JP", "ja")), ("ps1", ("psx", "JP", "ja")), ("gba", ("gba", "", "")), ("gb", ("gb", "", "")),
         ("ws", ("ws", "JP", "ja")), ("sms", ("sms", "", "")), ("msx", ("msx", "", "")), ("mac", ("mac", "", "")), ("amiga", ("amiga", "", "")), ("lynx", ("lynx", "", "")), ("ti", ("ti99", "", ""))]
-REST = {"c64": "c64", "ibmpc": "dos", "atarist": "atarist", "amiga": "amiga", "mac": "mac", "st": "atarist", "trs80": "trs80", "nes": "nes", "snes": "snes"}
+REST = {"c64": "c64", "ibmpc": "dos", "atarist": "atarist", "amiga": "amiga", "mac": "mac", "st": "atarist", "trs80": "trs80", "nes": "nes", "snes": "snes",
+        "ap2": "apple2", "apple": "apple2", "ibm": "dos", "dos": "dos", "atari": "atari800", "msx": "msx", "fmtowns": "fmtowns", "coco": "coco", "vic": "vic20", "c16": "plus4"}
 TONGUE = {"german": "de", "french": "fr", "spanish": "es", "italian": "it", "japanese": "ja"}
 KINDS = [(k, re.compile(x)) for k, x in [
     ("registration-card", r"regcard|warranty|survey"), ("advert", r"catalog|\bad\d*$|ad$|orderform|offer|flyer|brochure|contest|poster ?ad"), ("code-wheel", r"code(book|wheel|s|card)?\d*$|wheel|copyprotection"),
@@ -53,6 +54,8 @@ def rows(L):
             continue  # a newsletter, not something from a box
         maker, (name, *rest) = part[1], part[2].lower().split("-")
         system, region, lang = HOME.get(maker, "computer"), "", "en"
+        if maker == "ai" and name.startswith("ti") and name in names:
+            system = "ti99"  # the TI-99/4A editions of Scott Adams's adventures
         t = look(maker, name)
         if not t:
             for end, (s, rg, lg) in ENDS:

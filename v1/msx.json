@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"msx","version":4,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"msx","version":5,"updatedAt":"2026-12-30","records":[
 {"id":"1942-jp","title":"1942","region":"JP","manual":{"archive":"19421986CapcomJP","pages":4,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"30-msx-hits","title":"30 MSX Hits","manual":{"archive":"30-msx-hits-manual-tape-version","pages":6,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"737-flight-simulator-es","title":"737 Flight Simulator","manual":{"archive":"737FlightSimulator","pages":29,"cover":0,"lang":["es"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -286,6 +286,8 @@
 {"id":"pennant-race-2-jp","title":"Pennant Race 2","region":"JP","manual":{"archive":"PennantRace2","pages":56,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"pennant-race-jp","title":"Pennant Race","region":"JP","manual":{"archive":"PennantRace","pages":31,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"pension-story-hana-no-kiyosato-ja","title":"Pension Story Hana no Kiyosato","manual":{"archive":"pension-story-flower-kiyosato-manual-msx-pc-88-pc-98","file":"pension story flower kiyosato 1 manual msx pc-88 pc 98.pdf","pages":20,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"phantasie","title":"Phantasie","manual":{"archive":"vgmuseum_ssi_phantasie-msx-manual","pages":25,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"phantasie-ii","title":"Phantasie II","manual":{"archive":"vgmuseum_ssi_phant2-msx-manual","pages":19,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"phantasie-ii-jp","title":"Phantasie II","region":"JP","manual":{"archive":"PhantasieII","file":"Phantasie II.pdf","pages":36,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"phantasie-jp","title":"Phantasie","region":"JP","manual":{"archive":"Phantasie","pages":48,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"pippols-how-to-play-jp","title":"Pippols - How to play","region":"JP","manual":{"archive":"pippols","pages":8,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},

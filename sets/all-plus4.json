@@ -1,3 +1,12 @@
 {"system": "plus4", "unseen": true, "manuals": [
-{"id": "commodore-16-games-pack-i", "title": "Commodore 16 Games Pack I", "archive": "tosec-pix-full-2022-07-10", "pack": "Commodore/C16, C116 & Plus-4/Manuals/Games/Commodore C16, C116 & Plus-4 - Manuals - Games.7z", "file": "Commodore 16 Games Pack I (1984)(Melbourne House)/Commodore 16 Games Pack I (1984)(Melbourne House).pdf", "lang": ["en"]}
+{"id": "commodore-16-games-pack-i", "title": "Commodore 16 Games Pack I", "archive": "tosec-pix-full-2022-07-10", "pack": "Commodore/C16, C116 & Plus-4/Manuals/Games/Commodore C16, C116 & Plus-4 - Manuals - Games.7z", "file": "Commodore 16 Games Pack I (1984)(Melbourne House)/Commodore 16 Games Pack I (1984)(Melbourne House).pdf", "lang": ["en"]},
+{"id": "mission-impossible", "title": "Mission Impossible", "archive": "vgmuseum_ai_scottadams3-c16-manual", "lang": ["en"], "pages": 7},
+{"id": "mission-impossible-au", "title": "Mission Impossible", "region": "AU", "archive": "vgmuseum_ai_scottadams3aus-c16-manual", "lang": ["en"], "pages": 7},
+{"id": "mission-impossible-eu", "title": "Mission Impossible", "region": "EU", "archive": "vgmuseum_ai_scottadams3uk-c16-manual", "lang": ["en"], "pages": 8},
+{"id": "pirate-adventure", "title": "Pirate Adventure", "archive": "vgmuseum_ai_scottadams2-c16-manual", "lang": ["en"], "pages": 7},
+{"id": "pirate-adventure-au", "title": "Pirate Adventure", "region": "AU", "archive": "vgmuseum_ai_scottadams2aus-c16-manual", "lang": ["en"], "pages": 7},
+{"id": "pirate-adventure-eu", "title": "Pirate Adventure", "region": "EU", "archive": "vgmuseum_ai_scottadams2uk-c16-manual", "lang": ["en"], "pages": 8},
+{"id": "strange-odyssey", "title": "Strange Odyssey", "archive": "vgmuseum_ai_scottadams6-c16-manual", "lang": ["en"], "pages": 7},
+{"id": "strange-odyssey-au", "title": "Strange Odyssey", "region": "AU", "archive": "vgmuseum_ai_scottadams6aus-c16-manual", "lang": ["en"], "pages": 7},
+{"id": "strange-odyssey-eu", "title": "Strange Odyssey", "region": "EU", "archive": "vgmuseum_ai_scottadams6uk-c16-manual", "lang": ["en"], "pages": 8}
 ]}

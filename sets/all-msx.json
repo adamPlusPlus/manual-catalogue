@@ -282,6 +282,8 @@
 {"id": "pennant-race-2-jp", "title": "Pennant Race 2", "region": "JP", "archive": "PennantRace2", "lang": ["ja"], "pages": 56},
 {"id": "pennant-race-jp", "title": "Pennant Race", "region": "JP", "archive": "PennantRace", "lang": ["ja"], "pages": 31},
 {"id": "pension-story-hana-no-kiyosato-ja", "title": "Pension Story Hana no Kiyosato", "archive": "pension-story-flower-kiyosato-manual-msx-pc-88-pc-98", "lang": ["ja"], "file": "pension story flower kiyosato 1 manual msx pc-88 pc 98.pdf", "pages": 20},
+{"id": "phantasie", "title": "Phantasie", "archive": "vgmuseum_ssi_phantasie-msx-manual", "lang": ["en"], "pages": 25},
+{"id": "phantasie-ii", "title": "Phantasie II", "archive": "vgmuseum_ssi_phant2-msx-manual", "lang": ["en"], "pages": 19},
 {"id": "phantasie-ii-jp", "title": "Phantasie II", "region": "JP", "archive": "PhantasieII", "lang": ["ja"], "file": "Phantasie II.pdf", "pages": 36},
 {"id": "phantasie-jp", "title": "Phantasie", "region": "JP", "archive": "Phantasie", "pages": 48, "lang": ["ja"]},
 {"id": "pippols-how-to-play-jp", "title": "Pippols - How to play", "region": "JP", "archive": "pippols", "lang": ["ja"], "pages": 8},

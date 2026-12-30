@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": 22,
+ "version": 26,
  "updatedAt": "2026-12-30",
  "files": {
   "32x": {
@@ -173,10 +173,10 @@
   },
   "computer": {
    "path": "computer.json",
-   "version": 6,
-   "sha256": "04ad666eecb829448204d18cd52995dc680b31f0357032b03c3c24c5f3db0ae6",
-   "bytes": 632076,
-   "count": 2746
+   "version": 8,
+   "sha256": "51b47d3ab5d5d348c6a4e796fb1fa51955414bc40ad0c8e279333fcc4d7adf1e",
+   "bytes": 631873,
+   "count": 2726
   },
   "cpc": {
    "path": "cpc.json",
@@ -215,10 +215,10 @@
   },
   "fmtowns": {
    "path": "fmtowns.json",
-   "version": 2,
-   "sha256": "02846537a0186dda1a9e675eea9baaf0dc7b8823000a698177d9cfa92683cdbc",
-   "bytes": 627,
-   "count": 2
+   "version": 3,
+   "sha256": "426b24ad348a99e889a7e1e48a2fe4ce727f28cf62d2ca69e0fd1d7cdb19d40f",
+   "bytes": 828,
+   "count": 3
   },
   "gameandwatch": {
    "path": "gameandwatch.json",
@@ -341,10 +341,10 @@
   },
   "msx": {
    "path": "msx.json",
-   "version": 4,
-   "sha256": "8e0133b18fb651afdab952c84570edb205cc3a5bf6bcf81cf33343d40cdfa72d",
-   "bytes": 88943,
-   "count": 386
+   "version": 5,
+   "sha256": "f9fd465ce975ee61915a2cd2d2d3601c4058bea26a33fa245cbd3c5b24558017",
+   "bytes": 89336,
+   "count": 388
   },
   "n64": {
    "path": "n64.json",
@@ -474,10 +474,10 @@
   },
   "plus4": {
    "path": "plus4.json",
-   "version": 1,
-   "sha256": "baa15f29010e0c3a2a2c1de0d3ae53efeaacbf44d3924374a5747f7bb017cf66",
-   "bytes": 520,
-   "count": 1
+   "version": 2,
+   "sha256": "69d90aecffbe99589e921a52150453e3baef37e779891f2ae882631e80a1422d",
+   "bytes": 2524,
+   "count": 10
   },
   "pokemini": {
    "path": "pokemini.json",
@@ -586,10 +586,10 @@
   },
   "ti99": {
    "path": "ti99.json",
-   "version": 2,
-   "sha256": "0a9f06b94ac77821bcce0b6a8aa44e366d9a31844eafe31aafa8b2075ee1cdcc",
-   "bytes": 6834,
-   "count": 20
+   "version": 3,
+   "sha256": "698160ad3ed22a1c92eb4b9e018f485a90f8f4b4f12fda4c9ec6a70da9cdcf3d",
+   "bytes": 9259,
+   "count": 31
   },
   "trs80": {
    "path": "trs80.json",
@@ -621,10 +621,10 @@
   },
   "vic20": {
    "path": "vic20.json",
-   "version": 1,
-   "sha256": "30a9ba8ff0ef43442dadb81d4b9575665ecc5ae894bdbb7c4954feab22530708",
-   "bytes": 18818,
-   "count": 56
+   "version": 2,
+   "sha256": "ea51a0ff812fb6ff27477541f58dd4e778c50b7c75d47b761dda77a6a79772d9",
+   "bytes": 20666,
+   "count": 65
   },
   "wii": {
    "path": "wii.json",
@@ -692,9 +692,9 @@
  },
  "extras": {
   "path": "extras.json",
-  "version": 2,
-  "sha256": "f972e2f4aadd38614f147ebed7de9d81c77493fc8ae73a7c81f92659719bf7c0",
-  "bytes": 795119,
+  "version": 3,
+  "sha256": "e03ce3c7a4bfc7cb90f7bfe6acab461b8e01cd872cb60d42f99399085ddce0b5",
+  "bytes": 797215,
   "count": 2621
  }
 }
