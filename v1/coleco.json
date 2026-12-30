@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"coleco","version":3,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"coleco","version":4,"updatedAt":"2026-12-30","records":[
 {"id":"2010-the-graphic-action-game","title":"2010 - The Graphic Action Game","manual":{"archive":"2010_The_Graphic_Action_Game_1984_Coleco","pages":1,"cover":0,"lang":["en"],"unseen":true,"others":["2010_The_Graphic_Action_Game_1984_Coleco_a"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"2010-the-ultimate-text-adventure","title":"2010 - The Ultimate Text Adventure","manual":{"archive":"2010_The_Ultimate_Text_Adventure_1985_MGM_United_Artists_Entertainment","pages":11,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"adam-64k-memory-expander","title":"Adam 64K Memory Expander","manual":{"archive":"adam-64-k-memory-expander-manual-coleco-1983","pages":8,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -52,6 +52,7 @@
 {"id":"colecovision-expansion-module-1","title":"Colecovision Expansion Module #1","manual":{"archive":"Colecovision_Expansion_Module_","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29","retired":true},
 {"id":"colecovision-expansion-module-2","title":"ColecoVision Expansion Module # 2","manual":{"archive":"coleco-vision-expansion-module-2-manual-1982","pages":8,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"congo-bongo","title":"Congo Bongo","manual":{"archive":"congo-bongo-game-manual-coleco-vision-adam-1984","pages":12,"cover":0,"lang":["en"],"unseen":true,"others":["Congo_Bongo_1984_Coleco"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"console-colecovision","title":"ColecoVision","about":"console","manual":{"archive":"Colecovision_Owners_Manual_1982_Coleco","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"cosmic-avenger","title":"Cosmic Avenger","manual":{"archive":"cosmic-avenger-colecovision-hiresscans","file":"Cosmic Avenger [78088A] - Manual.pdf","pages":8,"cover":0,"lang":["en"],"unseen":true,"others":["Cosmic_Avenger_1982_Coleco","Cosmic_Avenger_1982_Coleco_a"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"cosmic-avenger-fr","title":"Cosmic Avenger","manual":{"archive":"Cosmic_Avenger_1982_Coleco_FR","pages":4,"cover":0,"lang":["fr"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"cosmic-crisis","title":"Cosmic Crisis","manual":{"archive":"Cosmic_Crisis_1983_Telegames","pages":4,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

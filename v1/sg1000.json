@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"sg1000","version":3,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"sg1000","version":4,"updatedAt":"2026-12-30","records":[
 {"id":"007-james-bond-jp","title":"007 James Bond","region":"JP","manual":{"archive":"007_James_Bond_1984_J_color","pages":6,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"accounts-receivable","title":"Accounts Receivable","manual":{"archive":"Accounts_Receivable_1984_NZ","pages":3,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"addition-tutor","title":"Addition Tutor","manual":{"archive":"Addition_Tutor_1984_NZ","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -54,6 +54,8 @@
 {"id":"city-lander","title":"City Lander","manual":{"archive":"City-Lander_198x_NZ","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"congo-bongo","title":"Congo Bongo","manual":{"archive":"retrokit-manuals","pack":"sg-1000/sg-1000-compressed.zip","file":"Congo Bongo (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"congo-bongo-jp","title":"Congo Bongo","region":"JP","manual":{"archive":"Congo_Bongo_1983_J_color","pages":6,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"console-sega-sc-3000h","title":"Sega SC-3000H","about":"console","manual":{"archive":"sega-sc3000h","pages":12,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"console-sega-sg-1000-ii-ja","title":"Sega SG-1000 II","about":"console","manual":{"archive":"sega-sg-1000-ii","pages":8,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"crocky-fr","title":"Crocky","manual":{"archive":"Crocky_1984_Fr_color","pages":2,"cover":0,"lang":["fr"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"cube-it","title":"Cube It","manual":{"archive":"Cube-It_198x_NZ","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"decimator","title":"Decimator","manual":{"archive":"Decimator_1987_NZ_color","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -160,7 +162,7 @@
 {"id":"sega-galaga-jp","title":"Sega-Galaga","region":"JP","manual":{"archive":"retrokit-manuals","pack":"sg-1000/sg-1000-compressed.zip","file":"Sega-Galaga (ja).pdf","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"sega-graphic-board-jp","title":"Sega Graphic Board","region":"JP","manual":{"archive":"Sega_Graphic_Board_1985_J","pages":8,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"sega-graphic-board-warranty-card-jp","title":"Sega Graphic Board Warranty Card","region":"JP","manual":{"archive":"Sega_Graphic_Board_Warranty_Card_1985_J","pages":2,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
-{"id":"sega-sg-1000-ii-ja","title":"Sega SG-1000 II","manual":{"archive":"sega-sg-1000-ii","pages":8,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"sega-sg-1000-ii-ja","title":"Sega SG-1000 II","manual":{"archive":"sega-sg-1000-ii","pages":8,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-30","retired":true},
 {"id":"sekaishi-nenpyou-jp","title":"Sekaishi Nenpyou","region":"JP","manual":{"archive":"Sekaishi_Nenpyou_Monbushou_Shidouyouryou_Junkyo_1983_J","pages":12,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"serizawa-hachidan-no-tsumeshougi-jp","title":"Serizawa Hachidan no Tsumeshougi","region":"JP","manual":{"archive":"retrokit-manuals","pack":"sg-1000/sg-1000-compressed.zip","file":"Serizawa Hachidan no Tsumeshougi (ja).pdf","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"sf-7000-ferite-rings-note","title":"SF 7000 Ferite Rings Note","manual":{"archive":"SF-7000_Ferite_Rings_Note","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},

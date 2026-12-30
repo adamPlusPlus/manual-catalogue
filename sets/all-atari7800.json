@@ -31,6 +31,8 @@
 {"id": "combat-1990-us", "title": "Combat 1990", "region": "US", "archive": "Combat_1990_2005_U", "pages": 2, "lang": ["en"]},
 {"id": "commando", "title": "Commando", "archive": "Commando_1989_Atari", "pages": 4, "lang": ["en"]},
 {"id": "commando-us", "title": "Commando", "region": "US", "archive": "ImpossibleMissionUSA", "file": "Commando (USA).pdf", "lang": ["en"], "others": ["Commando_1989_U_color"], "pages": 4},
+{"id": "console-atari-7800-pro-system-us", "title": "Atari 7800 Pro System", "region": "US", "about": "console", "archive": "Atari_7800_Pro_System_Owners_Manual_1987_Atari_US_Rev_A", "lang": ["en"], "pages": 12},
+{"id": "console-atari-7800-us", "title": "Atari 7800", "region": "US", "about": "console", "archive": "Atari_7800_Owners_Manual_1984_U", "lang": ["en"], "others": ["Atari_7800_Owners_Manual_1987_U"], "pages": 20},
 {"id": "cracked-us", "title": "Crack'ed", "region": "US", "archive": "ImpossibleMissionUSA", "file": "Crack'ed (USA).pdf", "lang": ["en"], "others": ["Cracked_1988_U_color"], "pages": 6},
 {"id": "crazy-brix-us", "title": "Crazy Brix", "region": "US", "archive": "Crazy_Brix_2011_U_color", "pages": 4, "lang": ["en"]},
 {"id": "crossbow-us", "title": "Crossbow", "region": "US", "archive": "ImpossibleMissionUSA", "file": "Crossbow (USA).pdf", "lang": ["en"], "others": ["Crossbow_1988_U"], "pages": 11},

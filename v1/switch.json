@@ -1,5 +1,6 @@
-{"format":1,"kind":"manuals","system":"switch","version":3,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"switch","version":4,"updatedAt":"2026-12-30","records":[
 {"id":"astral-chain-command-list","title":"Astral Chain Command List","manual":{"archive":"astralchain-cmd-list","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"console-nintendo-switch","title":"Nintendo Switch","about":"console","manual":{"archive":"NintendoSwitchOperationsManual","pages":124,"cover":0,"lang":["en"],"unseen":true,"others":["nintendo-switch-important-information"]},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"cotton-reboot","title":"Cotton Reboot","manual":{"archive":"cotton-reboot-manual2","pages":12,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"manual-to-arzette-the-jewel-of-faramore","title":"Manual to Arzette: The Jewel of Faramore","manual":{"archive":"arzette-manual","pages":10,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"nintendo-switch","title":"Nintendo Switch","manual":{"archive":"nintendo-switch-important-information","pages":24,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-30","retired":true},

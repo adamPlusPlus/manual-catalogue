@@ -30,6 +30,8 @@
 {"id": "cannon-fodder", "title": "Cannon Fodder", "archive": "Cannon_Fodder_1995_Atari", "pages": 16, "lang": ["en"], "others": ["Cannon_Fodder_1993"]},
 {"id": "checkered-flag", "title": "Checkered Flag", "archive": "Checkered_Flag_1994_Atari", "pages": 20, "lang": ["en"], "others": ["Checkered_Flag_1994"]},
 {"id": "club-drive", "title": "Club Drive", "archive": "Club_Drive_1994_Atari", "pages": 14, "lang": ["en"], "others": ["Club_Drive_1994"]},
+{"id": "console-atari-jaguar-eu", "title": "Atari Jaguar", "region": "EU", "about": "console", "archive": "Atari_Jaguar_Users_Guide_1993_E_4L", "lang": ["en"], "pages": 16},
+{"id": "console-atari-jaguar-us", "title": "Atari Jaguar", "region": "US", "about": "console", "archive": "Atari_Jaguar_Users_Guide_1993_U", "lang": ["en"], "pages": 16},
 {"id": "cybermorph", "title": "Cybermorph", "archive": "Cybermorph_1993_Atari", "pages": 12, "lang": ["en"], "others": ["Cybermorph_1993"]},
 {"id": "defender-2000", "title": "Defender 2000", "archive": "Defender_2000_1996_Atari", "pages": 20, "lang": ["en"], "others": ["Defender_2000_1995"]},
 {"id": "dino-dudes", "title": "Dino Dudes", "archive": "tosec-pix-full-2022-07-10", "pack": "Atari/Jaguar/Manuals/Games/Atari Jaguar - Manuals - Games.7z", "file": "Dino Dudes (1993)(Atari)/Dino Dudes (1993)(Atari).pdf", "lang": ["en"]},

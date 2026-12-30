@@ -18,6 +18,8 @@
 {"id": "clue-flying-ace", "title": "Clue + Flying Ace", "archive": "Clue_Flying_Ace_1982_Wavemakers", "lang": ["en"], "pages": 1},
 {"id": "collision-course", "title": "Collision Course", "archive": "Collision_Course_1982_Wavemakers", "pages": 1, "lang": ["en"]},
 {"id": "computer-warm-up-instruction", "title": "Computer Warm-Up Instruction", "archive": "Computer_Warm-Up_Instruction_1977_Bally", "pages": 1, "lang": ["en"]},
+{"id": "console-bally-home-library-computer", "title": "Bally Home Library Computer", "about": "console", "archive": "Bally_Home_Library_Computer_Owners_Manual_1977_Bally", "lang": ["en"], "pages": 16},
+{"id": "console-bally-professional-arcade", "title": "Bally Professional Arcade", "about": "console", "archive": "Bally_Professional_Arcade_Owners_Manual_1977_Bally", "lang": ["en"], "others": ["Bally_Professional_Arcade_Owners_Manual_1981_Astrovision"], "pages": 16},
 {"id": "conways-game-of-life", "title": "Conway's Game Of Life", "archive": "Conways_Game_Of_Life_198x_Degler_Richard", "pages": 4, "lang": ["en"]},
 {"id": "cosmic-raider", "title": "Cosmic Raider", "archive": "Cosmic_Raider_1982_Astrovision_2019", "pages": 5, "lang": ["en"]},
 {"id": "dog-patch", "title": "Dog Patch", "archive": "Dog_Patch_1980_Astrovision_2010", "pages": 5, "lang": ["en"], "others": ["Dog_Patch_1980_Bally_2010"]},

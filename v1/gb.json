@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"gb","version":3,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"gb","version":4,"updatedAt":"2026-12-30","records":[
 {"id":"2-ja","title":"スーパーゲームボーイ２ マニュアル","manual":{"archive":"2_20240721_20240721_1401","pages":19,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"4-in-1-fun-pak-jp","title":"4-in-1 Fun Pak","region":"JP","manual":{"archive":"4-in-1-fun-pak-dmg-f-4-j-gb-jp-manual-600-dpi","pages":24,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"4-in-1-fun-pak-us","title":"4-in-1 Fun Pak","region":"US","manual":{"archive":"NintendoGameBoyManuals","file":"4-in-1 Fun Pak (USA, Europe).pdf","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -139,6 +139,9 @@
 {"id":"colossal-adventure","title":"Colossal Adventure","manual":{"archive":"ColossalAdventure","file":"Colossal Adventure Clues.pdf","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"colosseum-de","title":"Colosseum","manual":{"archive":"ColosseumKixx","pages":2,"cover":0,"lang":["de","fr","it"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"computer-scrabble","title":"Computer Scrabble","manual":{"archive":"ComputerScrabble","pages":8,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"console-game-boy","title":"Game Boy","about":"console","manual":{"archive":"manuallib-id-2491443","pages":7,"cover":0,"lang":["en"],"unseen":true,"others":["manuallib-id-2667747"]},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"console-game-boy-dmg-01-jp","title":"Game Boy (DMG-01)","region":"JP","about":"console","manual":{"archive":"gameboy-dmg-01-gb-jp-manual-600-dpi","pages":16,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"console-nintendo-game-boy","title":"Nintendo Game Boy","about":"console","manual":{"archive":"nintendo-game-boy-usa","pages":11,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"cool-spot","title":"Cool Spot","manual":{"archive":"retrokit-manuals","pack":"gb/gb-compressed.zip","file":"Cool Spot (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"cool-world","title":"Cool World","manual":{"archive":"retrokit-manuals","pack":"gb/gb-compressed.zip","file":"Cool World (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"cosmo-tank","title":"Cosmo Tank","manual":{"archive":"retrokit-manuals","pack":"gb/gb-compressed.zip","file":"Cosmo Tank (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
@@ -234,7 +237,7 @@
 {"id":"game-and-watch-gallery-us","title":"Game & Watch Gallery","region":"US","manual":{"archive":"NintendoGameBoyManuals","file":"Game & Watch Gallery (USA) (Rev A).pdf","pages":15,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"game-boy-cpu","title":"Game Boy CPU","manual":{"archive":"gbcpuman_v1.01","pages":139,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"game-boy-gallery-5-games-in-1-eu","title":"Game Boy Gallery - 5 Games in 1","region":"EU","manual":{"archive":"NintendoGameBoyManuals","file":"Game Boy Gallery (Europe).pdf","pages":11,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
-{"id":"game-boy-health-and-safety","title":"Game Boy Health and Safety","manual":{"archive":"manuallib-id-2491443","pages":7,"cover":0,"lang":["en"],"unseen":true,"others":["manuallib-id-2667747"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"game-boy-health-and-safety","title":"Game Boy Health and Safety","manual":{"archive":"manuallib-id-2491443","pages":7,"cover":0,"lang":["en"],"unseen":true,"others":["manuallib-id-2667747"]},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
 {"id":"game-boy-jp","title":"Game Boy","region":"JP","manual":{"archive":"gameboy-dmg-01-gb-jp-manual-600-dpi","pages":16,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
 {"id":"game-boy-micro-us","title":"Game Boy Micro","region":"US","manual":{"archive":"Game_Boy_Micro_Instruction_Booklet_2005_Nintendo_US","pages":6,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-30","retired":true},
 {"id":"game-boy-printer-es","title":"Game Boy Printer","manual":{"archive":"game-boy-printer-manual-de-instrucciones","pages":42,"cover":0,"lang":["es"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},

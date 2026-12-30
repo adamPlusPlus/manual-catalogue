@@ -26,7 +26,7 @@ const KINDS = ["story", "start", "screen", "modes", "moves", "characters", "item
 const ICONS = ["heart", "magic", "weapon", "ammo", "shield", "key", "map", "save", "potion", "herb", "door", "box", "trap", "star", "skull", "person", "gem", "book", "coin", "fire", "water", "air", "earth", "light", "dark"];
 const DIRECTIONS = ["up", "down", "left", "right", "up/down", "left/right", "diagonally down"];
 const FIELDS = {
-  record: ["id", "title", "alt", "region", "serial", "manual", "controls", "sections", "palette", "related", "sources", "checks", "note"],
+  record: ["id", "title", "alt", "region", "serial", "about", "manual", "controls", "sections", "palette", "related", "sources", "checks", "note"],
   manual: ["archive", "pack", "file", "pages", "cover", "unseen", "others", "coverSide", "spreads", "lang", "region"],
   control: ["press", "how", "does", "short", "mode"],
   section: ["chapter", "heading", "kind", "icon", "text", "list", "tip", "page"],
@@ -63,6 +63,7 @@ function faults(rec, fileId, buttons) {
   if (!rec || typeof rec !== "object" || Array.isArray(rec)) return ["is not an object"];
   const extra = (o, kind, at) => Object.keys(o || {}).forEach((k) => { if (!FIELDS[kind].includes(k)) bad(`${at}: unknown field "${k}"`); });
   extra(rec, "record", "record");
+  if (rec.about !== undefined && rec.about !== "console") bad("about can only be \"console\"");
   if (rec.id !== fileId || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(rec.id || "")) bad(`id must be lower-case words with hyphens and match the file name (${fileId})`);
   if (!isText(rec.title, 120)) bad("title is missing");
   if (rec.alt && !(Array.isArray(rec.alt) && rec.alt.every((a) => isText(a, 120)))) bad("alt must be a list of titles");
@@ -172,6 +173,7 @@ function fromSet(set) {
     if (m.alt) rec.alt = m.alt;
     if (region) rec.region = region;
     if (m.serial) rec.serial = m.serial;
+    if (m.about) rec.about = m.about;
     rec.manual = { archive: m.archive || set.archive };
     if (m.pack) rec.manual.pack = m.pack;
     if (m.file) rec.manual.file = m.file;

@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"ngc","version":2,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"ngc","version":3,"updatedAt":"2026-12-30","records":[
 {"id":"007-agent-under-fire","title":"007 Agent Under Fire","manual":{"archive":"007-agent-under-fire-usa","pages":20,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"007-nightfire","title":"007 Nightfire","manual":{"archive":"007-nightfire-usa","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"alien-hominid-gamecube","title":"Alien Hominid GameCube","manual":{"archive":"alien-hominid_202311","pages":14,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -12,6 +12,8 @@
 {"id":"bloody-roar-primal-fury-nintendo-gamecube-de","title":"Bloody Roar: Primal Fury - Nintendo Gamecube","manual":{"archive":"bloody-roar-primal-fury-gamecube-spielanleitung","pages":18,"cover":0,"lang":["de"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"capcom-vs-snk-2-eo","title":"Capcom Vs. SNK 2 EO","manual":{"archive":"capcom-vs.-snk-2-eo-usa","pages":14,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"cel-damage","title":"Cel Damage","manual":{"archive":"cel-damage-usa","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"console-gamecube","title":"GameCube","about":"console","manual":{"archive":"game-cube-manual","pages":16,"cover":0,"lang":["en"],"unseen":true,"others":["gamecube-manuals"]},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"console-nintendo-gamecube","title":"Nintendo GameCube","about":"console","manual":{"archive":"gcn101_manual_english","pages":16,"cover":0,"lang":["en"],"unseen":true,"others":["manual-gamecube","manuallib-id-2491438","manuallib-id-2491458","manualsbase-id-160630","manualzilla-id-7002564"]},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"crash-bandicoot-bakusou-nitro-kart-ja","title":"Crash Bandicoot Bakusou Nitro Kart","manual":{"archive":"crash-nitro-kart---28551","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29","retired":true},
 {"id":"crash-bandicoot-the-wrath-of-cortex","title":"Crash Bandicoot The Wrath Of Cortex","manual":{"archive":"crash-bandicoot-the-wrath-of-cortex_202404","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"crash-nitro-kart","title":"Crash Nitro Kart","manual":{"archive":"crash-nitro-kart_202404","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -23,7 +25,7 @@
 {"id":"f-zero-gx-nintendo-gamecube-deutsche-de","title":"F Zero GX - Nintendo GameCube - Deutsche","manual":{"archive":"f-zero-gx-nintendo-game-cube-deutsche-spielanleitung","pages":24,"cover":0,"lang":["de"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"final-fantasy-crystal-chronicles","title":"Final Fantasy Crystal Chronicles","manual":{"archive":"final-fantasy-crystal-chronicles-usa","pages":24,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"final-fantasy-crystal-chronicles-nintendo-gamecube-mode-demploi-france-im-dol-gccp-fra-fr","title":"Final Fantasy Crystal Chronicles - Nintendo GameCube - Mode d'emploi - France - IM-DOL-GCCP-FRA","manual":{"archive":"final-fantasy-crystal-chronicles-gamecube-mode-demploi","pages":48,"cover":0,"lang":["fr"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
-{"id":"game-cube","title":"Game Cube","manual":{"archive":"game-cube-manual","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"game-cube","title":"Game Cube","manual":{"archive":"game-cube-manual","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
 {"id":"gamecube-safety-en","title":"Gamecube Safety","manual":{"archive":"game-safe-1","cover":0,"lang":["en","fr","es"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29","retired":true},
 {"id":"gauntlet-dark-legacy","title":"Gauntlet Dark Legacy","manual":{"archive":"gauntlet-dark-legacy-usa","pages":18,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"geist","title":"Geist","manual":{"archive":"geist-usa","pages":10,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},

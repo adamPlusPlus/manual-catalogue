@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"xbox","version":3,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"xbox","version":4,"updatedAt":"2026-12-30","records":[
 {"id":"007-agent-under-fire","title":"007 - Agent Under Fire","manual":{"archive":"007_Agent_Under_Fire","pages":19,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"007-agent-under-fire-us","title":"007 - Agent Under Fire","region":"US","manual":{"archive":"007_Agent_Under_Fire_2002_Electronic_Arts_US","pages":19,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"007-everything-or-nothing","title":"007 - Everything or Nothing","manual":{"archive":"007_Everything_or_Nothing","pages":17,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
@@ -118,6 +118,10 @@
 {"id":"conflict-global-terror","title":"Conflict - Global Terror","manual":{"archive":"xboxmanual_Conflict_Global_Terror","pages":11,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"conker-live-and-reloaded","title":"Conker Live And Reloaded","manual":{"archive":"xboxmanual_Conker_Live_And_Reloaded","pages":18,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"conkers-live-and-reloaded-ii-us","title":"Conkers Live & Reloaded II","region":"US","manual":{"archive":"tosec-pix-full-2022-07-10","pack":"Microsoft/Xbox/Manuals/Games/Microsoft Xbox - Manuals - Games.7z","file":"Conkers Live & Reloaded II (2005)(Microsoft)(US)/Conkers Live & Reloaded II (2005)(Microsoft)(US).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"console-microsoft-xbox","title":"Microsoft Xbox","about":"console","manual":{"archive":"manualsbase-id-543677","pages":64,"cover":0,"lang":["en"],"unseen":true,"others":["manualsonline-id-e1c9e636-4a16-493c-a0ad-10b4183efe05"]},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"console-microsoft-xbox-eu","title":"Microsoft Xbox","region":"EU","about":"console","manual":{"archive":"microsoft-xbox-pal-manual","pages":20,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"console-xbox","title":"Xbox","about":"console","manual":{"archive":"XBOX_Console_Instruction_Manual_2001_Microsoft","pages":64,"cover":0,"lang":["en"],"unseen":true,"others":["XBOX_Hardware_Manual"]},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"console-xbox-video-game-system","title":"Xbox Video Game System","about":"console","manual":{"archive":"manualzilla-id-6954689","pages":9,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"counter-strike","title":"Counter Strike","manual":{"archive":"xboxmanual_Counter_Strike","pages":19,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"counterstrike-kr","title":"Counterstrike","region":"KR","manual":{"archive":"Counterstrike_2003_Microsoft_KR","pages":18,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"counterstrike-us","title":"Counterstrike","region":"US","manual":{"archive":"Counterstrike_2003_Microsoft_US","pages":19,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -307,7 +311,7 @@
 {"id":"metal-gear-solid-2-substance-us","title":"Metal Gear Solid 2 - Substance","region":"US","manual":{"archive":"Metal_Gear_Solid_2_Substance_2002_Konami_US","pages":22,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"metal-slug-3","title":"Metal Slug 3","manual":{"archive":"metal-slug-3-manual","pages":32,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"metal-slug-4","title":"Metal Slug 4","manual":{"archive":"metal-slug-4-manual","pages":20,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
-{"id":"microsoft-eu","title":"Microsoft","region":"EU","manual":{"archive":"microsoft-xbox-pal-manual","pages":20,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"microsoft-eu","title":"Microsoft","region":"EU","manual":{"archive":"microsoft-xbox-pal-manual","pages":20,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
 {"id":"midnight-club-2","title":"Midnight Club 2","manual":{"archive":"xboxmanual_Midnight_Club_2","pages":22,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"midnight-club-3-dub-edition","title":"Midnight Club 3 Dub Edition","manual":{"archive":"xboxmanual_Midnight_Club_3_Dub_Edition","pages":25,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"midtown-madness-3","title":"Midtown Madness 3","manual":{"archive":"xboxmanual_Midtown_Madness_3","pages":18,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},

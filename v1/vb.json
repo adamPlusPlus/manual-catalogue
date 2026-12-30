@@ -1,6 +1,7 @@
-{"format":1,"kind":"manuals","system":"vb","version":3,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"vb","version":4,"updatedAt":"2026-12-30","records":[
 {"id":"3-d-tetris-us","title":"3-D Tetris","region":"US","manual":{"archive":"3-D_Tetris_1996_Nintendo_TE_Soft_US","pages":28,"cover":0,"lang":["en"],"unseen":true,"others":["3-d-tetris-u"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"all-nintendo-virtual-boy","title":"All Nintendo Virtual Boy","manual":{"archive":"all-virtual-boy-instruction-manuals","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29","retired":true},
+{"id":"console-nintendo-virtual-boy","title":"Nintendo Virtual Boy","about":"console","manual":{"archive":"virtual-boy-manual","pages":25,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"galactic-pinball-jp","title":"Galactic Pinball","region":"JP","manual":{"archive":"Galactic_Pinball_1995_Nintendo_JP","pages":28,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"galactic-pinball-us","title":"Galactic Pinball","region":"US","manual":{"archive":"Galactic_Pinball_1995_Nintendo_US","pages":32,"cover":0,"lang":["en"],"unseen":true,"others":["galactic-pinball-u"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"golf-jp","title":"Golf","region":"JP","manual":{"archive":"Golf_1995_TE_Soft_JP","pages":32,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

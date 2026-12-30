@@ -1,5 +1,7 @@
 {"system": "wiiu", "unseen": true, "manuals": [
 {"id": "batman-arkham-city-armored-edition-us", "title": "Batman Arkham City Armored Edition", "region": "US", "archive": "tosec-pix-full-2022-07-10", "pack": "Nintendo/Wii U/Manuals/Games/Nintendo Wii U - Manuals - Games.7z", "file": "Batman Arkham City Armored Edition (2012)(Warner Brothers)(US)/Batman Arkham City Armored Edition (2012)(Warner Brothers)(US).pdf", "lang": ["en"]},
+{"id": "console-nintendo-wii-u", "title": "Nintendo Wii U", "about": "console", "archive": "manualzilla-id-7002518", "lang": ["en"], "others": ["manualzilla-id-7002519"], "pages": 10},
+{"id": "console-wii-u", "title": "Wii U", "about": "console", "archive": "manualzilla-id-5704649", "lang": ["en"], "others": ["wii-u-operations-manual", "wii-u-quick-start-guide"], "pages": 34},
 {"id": "disney-infinity", "title": "Disney Infinity", "archive": "disney-infinity-wii-u", "lang": ["en"], "pages": 36},
 {"id": "fifa-13", "title": "FIFA 13", "archive": "tosec-pix-full-2022-07-10", "pack": "Nintendo/Wii U/Manuals/Games/Nintendo Wii U - Manuals - Games.7z", "file": "FIFA 13 (2012)(Electronic Arts)/FIFA 13 (2012)(Electronic Arts).pdf", "lang": ["en"]},
 {"id": "fifa-soccer-13", "title": "FIFA Soccer 13", "archive": "fifa-soccer-13", "lang": ["en"], "pages": 12},

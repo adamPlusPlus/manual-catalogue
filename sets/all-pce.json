@@ -86,6 +86,7 @@
 {"id": "chou-jikuu-yousai-macross-2036-jp", "title": "Chou Jikuu Yousai Macross 2036", "region": "JP", "archive": "chou-jikuu-yousai-macross-2036-nscd-2007-pce-jp-manual-600-dpi", "lang": ["ja"], "pages": 16},
 {"id": "chou-jikuu-yousai-macross-eien-no-love-song-jp", "title": "Chou Jikuu Yousai Macross - Eien no Love Song", "region": "JP", "archive": "chou-jikuu-yousai-macross-eien-no-love-song-nscd-2014-pce-jp-manual-300-dpi", "lang": ["ja"], "pages": 24},
 {"id": "circus-lido-jp", "title": "Circus Lido", "region": "JP", "archive": "retrokit-manuals", "pack": "pcengine/pcengine-compressed.zip", "file": "Circus Lido (ja).pdf", "lang": ["ja"]},
+{"id": "console-nec-turbografx-16", "title": "NEC TurboGrafx-16", "about": "console", "archive": "turbografx-16-manual", "lang": ["en"], "pages": 16},
 {"id": "coryoon-child-of-dragon-jp", "title": "Coryoon - Child of Dragon", "region": "JP", "archive": "retrokit-manuals", "pack": "pcengine/pcengine-compressed.zip", "file": "Coryoon - Child of Dragon (ja).pdf", "lang": ["ja"]},
 {"id": "coryoon-jp", "title": "Coryoon", "region": "JP", "archive": "coryoon-nx-91004-pce-jp-manual-600-dpi", "lang": ["ja"], "pages": 8},
 {"id": "cosmic-fantasy-2-jp", "title": "Cosmic Fantasy 2", "region": "JP", "archive": "cosmic_fantasy_2_jp_manual", "lang": ["ja"], "pages": 16},

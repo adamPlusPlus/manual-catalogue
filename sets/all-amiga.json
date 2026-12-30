@@ -98,7 +98,6 @@
 {"id": "amberstar-de", "title": "Amberstar", "archive": "amberstar-manual", "lang": ["de"], "pages": 172},
 {"id": "amegas", "title": "Amegas", "archive": "retrokit-manuals", "pack": "amiga/amiga-compressed.zip", "file": "Amegas (en).pdf", "lang": ["en"]},
 {"id": "american-poker-ru", "title": "American Poker", "archive": "retrokit-manuals", "pack": "amiga/amiga-compressed.zip", "file": "American Poker (ru).pdf", "lang": ["ru"]},
-{"id": "amiga-cd32", "title": "Amiga CD32", "archive": "amiga-cd32-manual", "lang": ["en"], "pages": 44},
 {"id": "amiga-karate-de", "title": "Amiga Karate", "archive": "retrokit-manuals", "pack": "amiga/amiga-compressed.zip", "file": "Amiga Karate (de).pdf", "lang": ["de"]},
 {"id": "amnios-eu", "title": "Amnios", "region": "EU", "archive": "retrokit-manuals", "pack": "amiga/amiga-compressed.zip", "file": "Amnios (en-gb,de,fr,it).pdf", "lang": ["en", "de", "fr", "it"]},
 {"id": "anarchy-eu", "title": "Anarchy", "region": "EU", "archive": "retrokit-manuals", "pack": "amiga/amiga-compressed.zip", "file": "Anarchy (en-gb,de,fr,it).pdf", "lang": ["en", "de", "fr", "it"]},

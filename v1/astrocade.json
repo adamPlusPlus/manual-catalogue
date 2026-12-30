@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"astrocade","version":4,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"astrocade","version":5,"updatedAt":"2026-12-30","records":[
 {"id":"280-zzzap-dodgem","title":"280 Zzzap + Dodgem","manual":{"archive":"280_Zzzap_Dodgem_1981_Astrovision_2001","pages":6,"cover":0,"lang":["en"],"unseen":true,"others":["280_Zzzap_Dodgem_1981_Bally_2001"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"amazing-maze-tic-tac-toe","title":"Amazing Maze + Tic-Tac-Toe","manual":{"archive":"Amazing_Maze_Tic-Tac-Toe_1981_Astrovision_5001","pages":2,"cover":0,"lang":["en"],"unseen":true,"others":["Amazing_Maze_Tic-Tac-Toe_1981_Bally_5001"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"artillery-duel","title":"Artillery Duel","manual":{"archive":"Artillery_Duel_1982_Astrovision_5005","pages":5,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
@@ -19,6 +19,8 @@
 {"id":"clue-flying-ace","title":"Clue + Flying Ace","manual":{"archive":"Clue_Flying_Ace_1982_Wavemakers","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"collision-course","title":"Collision Course","manual":{"archive":"Collision_Course_1982_Wavemakers","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"computer-warm-up-instruction","title":"Computer Warm-Up Instruction","manual":{"archive":"Computer_Warm-Up_Instruction_1977_Bally","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"console-bally-home-library-computer","title":"Bally Home Library Computer","about":"console","manual":{"archive":"Bally_Home_Library_Computer_Owners_Manual_1977_Bally","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"console-bally-professional-arcade","title":"Bally Professional Arcade","about":"console","manual":{"archive":"Bally_Professional_Arcade_Owners_Manual_1977_Bally","pages":16,"cover":0,"lang":["en"],"unseen":true,"others":["Bally_Professional_Arcade_Owners_Manual_1981_Astrovision"]},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"conways-game-of-life","title":"Conway's Game Of Life","manual":{"archive":"Conways_Game_Of_Life_198x_Degler_Richard","pages":4,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"cosmic-raider","title":"Cosmic Raider","manual":{"archive":"Cosmic_Raider_1982_Astrovision_2019","pages":5,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"dog-patch","title":"Dog Patch","manual":{"archive":"Dog_Patch_1980_Astrovision_2010","pages":5,"cover":0,"lang":["en"],"unseen":true,"others":["Dog_Patch_1980_Bally_2010"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

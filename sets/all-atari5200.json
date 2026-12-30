@@ -43,6 +43,7 @@
 {"id": "combat-ii-advanced-us", "title": "Combat II Advanced", "region": "US", "archive": "Combat_II_Advanced_2002_U", "pages": 4, "lang": ["en"]},
 {"id": "congo-bongo", "title": "Congo Bongo", "archive": "Congo_Bongo_1983_Sega", "pages": 8, "lang": ["en"]},
 {"id": "congo-bongo-us", "title": "Congo Bongo", "region": "US", "archive": "Congo_Bongo_1983_U", "pages": 8, "lang": ["en"]},
+{"id": "console-atari-5200-us", "title": "Atari 5200", "region": "US", "about": "console", "archive": "Atari_5200_Owners_Manual_1982_Atari_US", "lang": ["en"], "others": ["Atari_5200_Owners_Manual_1982_U", "Atari_5200_Owners_Manual_1983_Atari_US_a_rev_a", "Atari_5200_Owners_Manual_1983_Atari_US_rev_1", "Atari_5200_Owners_Manual_1983_Atari_US_rev_a", "Atari_5200_Owners_Manual_1984_Atari_US"], "pages": 25},
 {"id": "countermeasure", "title": "Countermeasure", "archive": "Countermeasure_1982_Atari", "pages": 12, "lang": ["en"]},
 {"id": "countermeasure-us", "title": "Countermeasure", "region": "US", "archive": "Countermeasure_1982_U", "pages": 12, "lang": ["en"]},
 {"id": "david-cranes-pitfall-ii-lost-caverns", "title": "David Crane's Pitfall II - Lost Caverns", "archive": "Pitfall_II_The_Lost_Caverns_1984_U", "pages": 4, "lang": ["en"]},

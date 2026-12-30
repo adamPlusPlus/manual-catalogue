@@ -92,6 +92,7 @@
 {"id": "checkered-flag", "title": "Checkered Flag", "archive": "Checkered_Flag_1991", "pages": 2, "lang": ["en"], "others": ["Checkered_Flag_1991_color"]},
 {"id": "chips-challenge", "title": "Chip's Challenge", "archive": "Chips_Challenge_1989", "pages": 22, "lang": ["en"]},
 {"id": "chips-challenge-us", "title": "Chip's Challenge", "region": "US", "archive": "AtariLynxManuals_201812", "file": "Chip's Challenge (USA, Europe).pdf", "lang": ["en"], "pages": 22},
+{"id": "console-atari-lynx-us", "title": "Atari Lynx", "region": "US", "about": "console", "archive": "Atari_Lynx_Owners_Manual_1991_U", "lang": ["en"], "pages": 20},
 {"id": "crystal-mines-ii", "title": "Crystal Mines II", "archive": "Crystal_Mines_II_1992", "pages": 9, "lang": ["en"]},
 {"id": "crystal-mines-ii-us", "title": "Crystal Mines II", "region": "US", "archive": "AtariLynxManuals_201812", "file": "Crystal Mines II (USA, Europe).pdf", "lang": ["en"], "pages": 9},
 {"id": "cyber-virus", "title": "Cyber Virus", "archive": "Cyber_Virus_2001_color", "pages": 4, "lang": ["en"]},

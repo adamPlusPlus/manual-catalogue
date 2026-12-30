@@ -17,6 +17,7 @@
 {"id": "chambers-of-shaolin", "title": "Chambers of Shaolin", "archive": "Chambers_of_Shaolin_1993_Unique", "pages": 28, "lang": ["en"]},
 {"id": "chuck-rock", "title": "Chuck Rock", "archive": "Chuck_Rock_1994_Core", "pages": 7, "lang": ["en"]},
 {"id": "chuck-rock-ii-son-of-chuck", "title": "Chuck Rock II - Son of Chuck", "archive": "Chuck_Rock_II_Son_of_Chuck_1994_Core", "pages": 15, "lang": ["en"]},
+{"id": "console-amiga-cd32", "title": "Amiga CD32", "about": "console", "archive": "amiga-cd32-manual", "lang": ["en"], "pages": 44},
 {"id": "d-generation", "title": "D-Generation", "archive": "D-Generation_1993_Mindscape", "pages": 22, "lang": ["en"], "others": ["D-Generation_1993_Mindscape_a"]},
 {"id": "dangerous-streets", "title": "Dangerous Streets", "archive": "Dangerous_Streets_1993_Flair_Software", "pages": 14, "lang": ["en"]},
 {"id": "darkseed", "title": "Darkseed", "archive": "Darkseed_1994_Cyberdreams", "pages": 11, "lang": ["en"]},

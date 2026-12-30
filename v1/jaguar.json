@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"jaguar","version":4,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"jaguar","version":5,"updatedAt":"2026-12-30","records":[
 {"id":"air-cars","title":"Air Cars","manual":{"archive":"Air_Cars_1997","pages":18,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"aircars-world","title":"Aircars","region":"World","manual":{"archive":"AtariJaguarManuals_201812","file":"Air Cars (World).pdf","pages":20,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"alien-vs-predator","title":"Alien vs Predator","manual":{"archive":"Alien_VS_Predator_1994_3L","pages":100,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
@@ -30,6 +30,8 @@
 {"id":"cannon-fodder","title":"Cannon Fodder","manual":{"archive":"Cannon_Fodder_1995_Atari","pages":16,"cover":0,"lang":["en"],"unseen":true,"others":["Cannon_Fodder_1993"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"checkered-flag","title":"Checkered Flag","manual":{"archive":"Checkered_Flag_1994_Atari","pages":20,"cover":0,"lang":["en"],"unseen":true,"others":["Checkered_Flag_1994"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"club-drive","title":"Club Drive","manual":{"archive":"Club_Drive_1994_Atari","pages":14,"cover":0,"lang":["en"],"unseen":true,"others":["Club_Drive_1994"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"console-atari-jaguar-eu","title":"Atari Jaguar","region":"EU","about":"console","manual":{"archive":"Atari_Jaguar_Users_Guide_1993_E_4L","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"console-atari-jaguar-us","title":"Atari Jaguar","region":"US","about":"console","manual":{"archive":"Atari_Jaguar_Users_Guide_1993_U","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"cybermorph","title":"Cybermorph","manual":{"archive":"Cybermorph_1993_Atari","pages":12,"cover":0,"lang":["en"],"unseen":true,"others":["Cybermorph_1993"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"defender-2000","title":"Defender 2000","manual":{"archive":"Defender_2000_1996_Atari","pages":20,"cover":0,"lang":["en"],"unseen":true,"others":["Defender_2000_1995"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"dino-dudes","title":"Dino Dudes","manual":{"archive":"tosec-pix-full-2022-07-10","pack":"Atari/Jaguar/Manuals/Games/Atari Jaguar - Manuals - Games.7z","file":"Dino Dudes (1993)(Atari)/Dino Dudes (1993)(Atari).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

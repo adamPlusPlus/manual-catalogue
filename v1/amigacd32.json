@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"amigacd32","version":2,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"amigacd32","version":3,"updatedAt":"2026-12-30","records":[
 {"id":"alfred-chicken","title":"Alfred Chicken","manual":{"archive":"Alfred_Chicken_1993_Mindscape","pages":33,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"amiga-cd32-consumer-information","title":"Amiga CD32 Consumer Information","manual":{"archive":"Amiga_CD32_Consumer_Information_1995_Commodore_a","pages":15,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"amiga-cd32-einfuhrung-de","title":"Amiga CD32 Einfuhrung","manual":{"archive":"Amiga_CD32_Einfuhrung_1995_Commodore_DE","pages":14,"cover":0,"lang":["de"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
@@ -17,6 +17,7 @@
 {"id":"chambers-of-shaolin","title":"Chambers of Shaolin","manual":{"archive":"Chambers_of_Shaolin_1993_Unique","pages":28,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"chuck-rock","title":"Chuck Rock","manual":{"archive":"Chuck_Rock_1994_Core","pages":7,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"chuck-rock-ii-son-of-chuck","title":"Chuck Rock II - Son of Chuck","manual":{"archive":"Chuck_Rock_II_Son_of_Chuck_1994_Core","pages":15,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"console-amiga-cd32","title":"Amiga CD32","about":"console","manual":{"archive":"amiga-cd32-manual","pages":44,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"d-generation","title":"D-Generation","manual":{"archive":"D-Generation_1993_Mindscape","pages":22,"cover":0,"lang":["en"],"unseen":true,"others":["D-Generation_1993_Mindscape_a"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"dangerous-streets","title":"Dangerous Streets","manual":{"archive":"Dangerous_Streets_1993_Flair_Software","pages":14,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"darkseed","title":"Darkseed","manual":{"archive":"Darkseed_1994_Cyberdreams","pages":11,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

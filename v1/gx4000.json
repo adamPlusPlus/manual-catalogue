@@ -1,13 +1,15 @@
-{"format":1,"kind":"manuals","system":"gx4000","version":1,"updatedAt":"2026-12-29","records":[
-{"id":"amstrad-gx4000","title":"Amstrad GX4000","manual":{"archive":"Amstrad-GX4000-Manual","pages":11,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"format":1,"kind":"manuals","system":"gx4000","version":2,"updatedAt":"2026-12-30","records":[
+{"id":"amstrad-gx4000","title":"Amstrad GX4000","manual":{"archive":"Amstrad-GX4000-Manual","pages":11,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-30","retired":true},
 {"id":"barbarian-ii","title":"Barbarian II","manual":{"archive":"Barbarian_II_1990_Ocean","pages":22,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"batman-the-movie","title":"Batman the Movie","manual":{"archive":"Batman_the_Movie_1990_Ocean","pages":43,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"burnin-rubber","title":"Burnin' Rubber","manual":{"archive":"Burnin_Rubber_1990_Ocean","pages":11,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"console-amstrad-gx4000","title":"Amstrad GX4000","about":"console","manual":{"archive":"Amstrad-GX4000-Manual","pages":11,"cover":0,"lang":["en"],"unseen":true,"others":["manual-amstrad-gx4000"]},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"console-gx4000","title":"GX4000","about":"console","manual":{"archive":"GX4000_User_Instructions_1990_Amstrad","pages":22,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"copter-271","title":"Copter 271","manual":{"archive":"Copter_271_1991_Loriciel","pages":24,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"crazy-cars-ii","title":"Crazy Cars II","manual":{"archive":"Crazy_Cars_II_1990_Titus","pages":24,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"dick-tracy","title":"Dick Tracy","manual":{"archive":"Dick_Tracy_1990_Titus","pages":30,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"fire-and-forget-ii","title":"Fire and Forget II","manual":{"archive":"Fire_and_Forget_II_1990_Titus","pages":42,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
-{"id":"gx4000","title":"GX4000","manual":{"archive":"GX4000_User_Instructions_1990_Amstrad","pages":22,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"gx4000","title":"GX4000","manual":{"archive":"GX4000_User_Instructions_1990_Amstrad","pages":22,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-30","retired":true},
 {"id":"klax","title":"Klax","manual":{"archive":"Klax_1990_Domark","pages":6,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"mystical","title":"Mystical","manual":{"archive":"Mystical_1990_Infogrames","pages":34,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"navy-seals","title":"Navy Seals","manual":{"archive":"Navy_Seals_1990_Ocean","pages":22,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

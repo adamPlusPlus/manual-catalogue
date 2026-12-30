@@ -18,6 +18,7 @@ Read it at `https://raw.githubusercontent.com/adamPlusPlus/manual-catalogue/main
 | Field | Meaning |
 |---|---|
 | `id`, `title`, `alt`, `region`, `serial` | The game's edition. `alt` lists other names it goes by. `region` is missing when the scan's region hasn't been looked at. |
+| `about` | `console` marks the console's own manual, such as the PlayStation's. It is missing for games. |
 | `manual` | A scan on archive.org: `archive` (the item), `file` (when the item holds many manuals), `pack` (when `file` is inside a zip or 7z of the item: the PDF is at `https://archive.org/download/<archive>/<pack>/<file>`, with every part URL-encoded and a slash in `file` as `%2F`), `cover` and `pages` (scan pictures, counted from 0), `coverSide` (when that picture shows the back cover too, the half with the front), `spreads` (true: two pages in one picture; missing: not looked at), `lang`, `others` (more scans of the same manual). `unseen: true` means nobody has opened this scan yet, so its title is what the source calls it. No `pages` means archive.org has no page pictures of it: only the file itself can be downloaded. |
 | `controls` | `button` is the line to print. `press` lists the same buttons one by one, `how` says hold, twice or together, `mode` says when it applies, `does` says what happens, and `short` says it in 24 characters. |
 | `sections` | The manual's contents, in its own order. See below. |

@@ -1,5 +1,6 @@
 {"system": "vb", "unseen": true, "manuals": [
 {"id": "3-d-tetris-us", "title": "3-D Tetris", "region": "US", "archive": "3-D_Tetris_1996_Nintendo_TE_Soft_US", "pages": 28, "lang": ["en"], "others": ["3-d-tetris-u"]},
+{"id": "console-nintendo-virtual-boy", "title": "Nintendo Virtual Boy", "about": "console", "archive": "virtual-boy-manual", "lang": ["en"], "pages": 25},
 {"id": "galactic-pinball-jp", "title": "Galactic Pinball", "region": "JP", "archive": "Galactic_Pinball_1995_Nintendo_JP", "pages": 28, "lang": ["ja"]},
 {"id": "galactic-pinball-us", "title": "Galactic Pinball", "region": "US", "archive": "Galactic_Pinball_1995_Nintendo_US", "pages": 32, "lang": ["en"], "others": ["galactic-pinball-u"]},
 {"id": "golf-jp", "title": "Golf", "region": "JP", "archive": "Golf_1995_TE_Soft_JP", "pages": 32, "lang": ["ja"]},

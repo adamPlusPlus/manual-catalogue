@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"odyssey2","version":2,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"odyssey2","version":3,"updatedAt":"2026-12-30","records":[
 {"id":"4-in-1-row","title":"4 in 1 Row","manual":{"archive":"Four_in_1_row_1982_Philips_EU","pages":4,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"56-plus-norseman","title":"56 PLUS - Norseman","manual":{"archive":"56_PLUS_Norseman_1983_Philips_en-de","pages":11,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"58-plus-air-battle-eu","title":"58 PLUS - Air Battle","region":"EU","manual":{"archive":"58_PLUS_Air_Battle_1983_Philips_EU","pages":4,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
@@ -33,6 +33,7 @@
 {"id":"computer-programmer-eu","title":"Computer Programmer","region":"EU","manual":{"archive":"Magnavoxodyssey2Manuals","file":"Computer Programmer (Europe).pdf","pages":84,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"conquest-of-the-world-de","title":"Conquest of the World","manual":{"archive":"Eroberung_der_Welt_1982_Philips_DE","pages":26,"cover":0,"lang":["de"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"conquest-of-the-world-us","title":"Conquest of the World","region":"US","manual":{"archive":"Magnavoxodyssey2Manuals","file":"Conquest of the World (USA, Europe).pdf","pages":15,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"console-magnavox-odyssey-2","title":"Magnavox Odyssey 2","about":"console","manual":{"archive":"odyssey2ownersmanual1980","pages":12,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"cosmic-conflict-eu","title":"Cosmic Conflict","region":"EU","manual":{"archive":"Cosmic_Conflict_1978_Philips_en-de","pages":6,"cover":0,"lang":["en","de"],"unseen":true,"others":["cosmic-conflict-eur-philips-videopac-1980"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"cosmic-conflict-us","title":"Cosmic Conflict","region":"US","manual":{"archive":"cosmic-conflict-us-odyssey-2-1978","pages":5,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"crazy-chase","title":"Crazy Chase","manual":{"archive":"KCs_Crazy_Chase_1982_Philips_en-de","pages":8,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

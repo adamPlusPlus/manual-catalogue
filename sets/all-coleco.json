@@ -51,6 +51,7 @@
 {"id": "colecovision-box-cover-donkey-kong-junior", "title": "Colecovision Box Cover: Donkey Kong Junior", "archive": "Donkey_Kong_Junior_1983_Coleco", "pages": 1, "lang": ["en"]},
 {"id": "colecovision-expansion-module-2", "title": "ColecoVision Expansion Module # 2", "archive": "coleco-vision-expansion-module-2-manual-1982", "lang": ["en"], "pages": 8},
 {"id": "congo-bongo", "title": "Congo Bongo", "archive": "congo-bongo-game-manual-coleco-vision-adam-1984", "lang": ["en"], "others": ["Congo_Bongo_1984_Coleco"], "pages": 12},
+{"id": "console-colecovision", "title": "ColecoVision", "about": "console", "archive": "Colecovision_Owners_Manual_1982_Coleco", "lang": ["en"], "pages": 16},
 {"id": "cosmic-avenger", "title": "Cosmic Avenger", "archive": "cosmic-avenger-colecovision-hiresscans", "file": "Cosmic Avenger [78088A] - Manual.pdf", "lang": ["en"], "others": ["Cosmic_Avenger_1982_Coleco", "Cosmic_Avenger_1982_Coleco_a"], "pages": 8},
 {"id": "cosmic-avenger-fr", "title": "Cosmic Avenger", "archive": "Cosmic_Avenger_1982_Coleco_FR", "pages": 4, "lang": ["fr"]},
 {"id": "cosmic-crisis", "title": "Cosmic Crisis", "archive": "Cosmic_Crisis_1983_Telegames", "pages": 4, "lang": ["en"]},

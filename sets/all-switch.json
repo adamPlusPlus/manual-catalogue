@@ -1,5 +1,6 @@
 {"system": "switch", "unseen": true, "manuals": [
 {"id": "astral-chain-command-list", "title": "Astral Chain Command List", "archive": "astralchain-cmd-list", "lang": ["en"], "pages": 1},
+{"id": "console-nintendo-switch", "title": "Nintendo Switch", "about": "console", "archive": "NintendoSwitchOperationsManual", "lang": ["en"], "others": ["nintendo-switch-important-information"], "pages": 124},
 {"id": "cotton-reboot", "title": "Cotton Reboot", "archive": "cotton-reboot-manual2", "lang": ["en"], "pages": 12},
 {"id": "manual-to-arzette-the-jewel-of-faramore", "title": "Manual to Arzette: The Jewel of Faramore", "archive": "arzette-manual", "lang": ["en"], "pages": 10},
 {"id": "skylanders-imaginators-nintendo-switch", "title": "Skylanders Imaginators Nintendo Switch", "archive": "SISwitchManual", "lang": ["en"], "pages": 9},

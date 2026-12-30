@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"atari7800","version":3,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"atari7800","version":4,"updatedAt":"2026-12-30","records":[
 {"id":"2600-and-7800-development-kit-us","title":"2600 & 7800 Development Kit","region":"US","manual":{"archive":"2600_7800_Development_Kit_1988_U","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
 {"id":"32-in-1","title":"32 in 1","manual":{"archive":"retrokit-manuals","pack":"atari7800/atari7800-compressed.zip","file":"32 in 1 (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"32-in-1-au","title":"32 In 1","region":"AU","manual":{"archive":"32_In_1_1988_Au","pages":8,"cover":0,"lang":["en"],"unseen":true,"others":["32_in_1_1987_HES_AU"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -33,6 +33,8 @@
 {"id":"combat-1990-us","title":"Combat 1990","region":"US","manual":{"archive":"Combat_1990_2005_U","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"commando","title":"Commando","manual":{"archive":"Commando_1989_Atari","pages":4,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"commando-us","title":"Commando","region":"US","manual":{"archive":"ImpossibleMissionUSA","file":"Commando (USA).pdf","pages":4,"cover":0,"lang":["en"],"unseen":true,"others":["Commando_1989_U_color"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"console-atari-7800-pro-system-us","title":"Atari 7800 Pro System","region":"US","about":"console","manual":{"archive":"Atari_7800_Pro_System_Owners_Manual_1987_Atari_US_Rev_A","pages":12,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"console-atari-7800-us","title":"Atari 7800","region":"US","about":"console","manual":{"archive":"Atari_7800_Owners_Manual_1984_U","pages":20,"cover":0,"lang":["en"],"unseen":true,"others":["Atari_7800_Owners_Manual_1987_U"]},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"cracked-us","title":"Crack'ed","region":"US","manual":{"archive":"ImpossibleMissionUSA","file":"Crack'ed (USA).pdf","pages":6,"cover":0,"lang":["en"],"unseen":true,"others":["Cracked_1988_U_color"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"crazy-brix-us","title":"Crazy Brix","region":"US","manual":{"archive":"Crazy_Brix_2011_U_color","pages":4,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"crossbow-us","title":"Crossbow","region":"US","manual":{"archive":"ImpossibleMissionUSA","file":"Crossbow (USA).pdf","pages":11,"cover":0,"lang":["en"],"unseen":true,"others":["Crossbow_1988_U"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},

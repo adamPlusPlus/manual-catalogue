@@ -105,6 +105,98 @@ NOT_FOR_PLAYERS = re.compile(
     r"(3do( (system|goldstar|panasonic|sanyo)( fz-?\d+)?)?|mega ?32x|mega ?drive( (2|ii|32x))?|genesis( [23])?|(mega|sega)[ -]cd( [2x])?|(sega )?saturn|dreamcast|playstation( [2-5]| portable| vita)?|psone|ps ?[1-5]|psp([ -]\d+)?|"
     r"xbox( 360| one)?|wii( u| mini)?|gamecube|(super )?nes|super (nintendo|famicom)|famicom|n(intendo )?64|game ?boy( (color|colour|advance|advance sp|pocket|micro))?|nintendo (ds|3ds|switch)|"
     r"neo-?geo( (cd|aes|pocket))?|master system( ii)?|game gear|jaguar( cd)?|lynx( ii)?|turbografx-16|pc engine|colecovision|intellivision( ii)?|odyssey ?2|vectrex|virtual boy)\s*$", re.I)
+# a console's own manual: what is left of the title has to be the console's name and nothing else
+CONSOLES = [(re.compile(r"(?:%s)" % x, re.I), y) for x, y in (line.rsplit(" = ", 1) for line in r"""
+(panasonic |goldstar |sanyo )?3do( (system|goldstar|panasonic|sanyo|interactive multiplayer))?( fz-?\d+| r-?e?a?l)? = 3do
+(sega )?(mega 32x|(mega ?drive |genesis )?32x|super 32x) = 32x
+(sega )?(mega|sega)[ -]?cd( (2|ii|model [12]))? = segacd
+(sega )?(mega ?drive|genesis)( ([123]|ii|nomad|model [12]))? = genesis
+(sega )?saturn = saturn
+(sega )?dreamcast = dreamcast
+(sega )?master system( (ii|2|i|1))? = sms
+(sega )?game ?gear = gamegear
+(sega )?(sg-?1000( ii)?|sc-?3000h?) = sg1000
+(sony )?(net yaroze|psone|ps ?one|ps ?1|playstation( 1)?)( scph-?\d+\w*)? = psx
+(sony )?(ps ?2|playstation ?2)( game console)?( slim)?( scph-?\d+\w*)? = ps2
+(sony )?(ps ?3|playstation ?3)( (slim|super slim))?( cech-?\w+)? = ps3
+(sony )?(ps ?4|playstation ?4)( (slim|pro))?( cuh-?\w+)? = ps4
+(sony )?(psp|playstation portable)( go)?( ?-?[1-3]00\d| slim( & lite)?| street)? = psp
+(sony )?(ps|playstation) ?vita( pch-?\d+)? = psvita
+(microsoft )?(original )?xbox( video game system)? = xbox
+(microsoft )?xbox ?360( (s|e|slim|elite|arcade|pro|4 ?gb|250 ?gb))? = xbox360
+(microsoft )?xbox one( (s|x))? = xboxone
+(nintendo )?(entertainment system|nes)( (action set|control deck|deluxe set))? = nes
+(nintendo )?(family computer|famicom)( av)? = nes
+(nintendo )?(super nes|snes|super nintendo( entertainment system)?|super famicom)( (jr|control deck))? = snes
+(nintendo )?(64|n64) = n64
+nintendo 64 = n64
+(nintendo )?game ?cube = ngc
+(nintendo )?wii( (mini|console))?( rvl-?\d+)? = wii
+(nintendo )?wii ?u( console)?( (basic|deluxe|premium)( set)?)? = wiiu
+(nintendo )?switch( (lite|oled( model)?))? = switch
+(nintendo )?game ?boy( (pocket|light))? = gb
+(nintendo )?game ?boy colou?r = gbc
+(nintendo )?(game ?boy advance( sp)?|game ?boy micro|gba( sp)?) = gba
+(nintendo )?virtual boy = vb
+(nintendo )?dsi?( (lite|xl))? = nds
+(new )?(nintendo )?(new )?([23]ds)( (xl|ll))? = 3ds
+(atari )?(2600( jr)?|video computer system|vcs)|(coleco )?gemini( game)?|sears (cartridge )?tele-?games( system)?( video arcade)? = atari2600
+(atari )?5200( supersystem)? = atari5200
+(atari )?7800( pro ?system)? = atari7800
+(atari )?jaguar = jaguar
+(atari )?jaguar cd = jaguarcd
+(atari )?lynx( ii)? = lynx
+(coleco )?coleco ?vision = coleco
+(mattel )?(intellivision( ii| system)?( master component)?|master component|tandyvision one) = intv
+(snk )?neo-?geo( aes)? = neogeo
+(snk )?neo-?geo cdz? = neogeocd
+(snk )?neo-?geo pocket( colou?r)? = ngp
+(nec )?(turbo ?grafx-?16|pc[- ]engine( (duo(-rx?)?|core ?grafx( ii)?|shuttle|gt|lt))?) = pce
+(magnavox )?odyssey ?(2|\^2) = odyssey2
+(gce |milton bradley )?vectrex = vectrex
+(bally )?(professional arcade|astrocade|home library computer) = astrocade
+(fairchild )?(channel f( ii)?|video entertainment system) = channelf
+(amstrad )?gx4000 = gx4000
+(commodore )?(amiga )?cd32 = amigacd32
+(commodore )?(amiga )?cdtv = cdtv
+(philips )?cd-?i( ?\d+)? = cdi
+(bandai )?wonder ?swan = ws
+(bandai )?wonder ?swan colou?r = wsc
+""".strip().split("\n"))]
+
+
+def console(raw):
+    """a title -> (system, the console's name, region, languages), or None when it isn't a console's own manual"""
+    _, region, langs = clean(raw)
+    t = html.unescape(raw).replace("\u2019", "'")
+    pre = re.match(r"([^:(]{2,40}?) ?\bmanuals?: ", t, re.I)
+    if pre:
+        if not any(rx.fullmatch(re.sub(r"^console$", "nes", pre[1], flags=re.I)) for rx, _ in CONSOLES):
+            return None
+        t = t[pre.end():]
+    if re.search(r"registration|multi-?cart|repro\b", t, re.I):
+        return None
+    models = re.findall(r"\b((?:SCPH|CECH|CUH|PCH|DTL|DMG|NTR|TWL|RVL|HVC|NUS|MK|HAA)-\w+)", t)
+    t = re.sub(r"[(\[][^()\[\]]*[)\]]", " ", t)
+    t = re.sub(r"[_\u00ae\u2122]", " ", t)
+    if re.search(r"service|repair|schematic|warranty|technical|parts list|(32x|game gear) hardware", t, re.I):
+        return None
+    t = re.sub(r"\b(english|german|french|spanish|italian|dutch|japanese|australia\w*|europe\w*|us|usa|uk|pal|ntsc|version|scan|\d+ ?dpi|pdf|rev(ision)? ?\w\b|v\d)\b", " ", t, flags=re.I)
+    t = re.sub(r"\b((full|complete|original|official) )?((instructions?|operations?|operating|user'?s?|owner'?s?|set-?up|quick ?(start|setup)|getting started|system setup|safety|health and safety|console|hardware|reference) ?)*"
+               r"(manuals?|guides?|booklets?|instructions?|handbook|handbuch|bedienungsanleitung|manuel|mode d'emploi|manuale)\b( system setup)?", " ", t, flags=re.I)
+    t = re.sub(r"\b(console|video game console|handheld game system|gaming system|the|for)\b", " ", t, flags=re.I)
+    t = re.sub(r"\s+", " ", t).strip(" -:,.;/|")
+    for rx, system in CONSOLES:
+        if rx.fullmatch(t):
+            for a, b in (("nintendo", "Nintendo"), ("sega", "Sega"), ("sony", "Sony"), ("microsoft", "Microsoft"), ("atari", "Atari"), ("xbox", "Xbox"), ("play ?station", "PlayStation"),
+                         ("game ?boy", "Game Boy"), ("game ?cube", "GameCube"), ("dream ?cast", "Dreamcast"), ("wii", "Wii"), ("saturn", "Saturn"), ("game gear", "Game Gear"),
+                         ("master system", "Master System"), ("mega ?drive", "Mega Drive"), ("coleco ?vision", "ColecoVision")):
+                t = re.sub(r"\b%s\b" % a, b, t, flags=re.I)
+            models = [m for m in dict.fromkeys(models) if m.lower() not in t.lower()]
+            return system, t + (" (%s)" % ", ".join(models[:4]) if models else ""), region, langs
+    return None
+
+
 JUNK_ID = re.compile(r"^(manualzilla|manualzz|manualsonline|manualsbase|adoc)", re.I)
 REG = {"us": "US", "usa": "US", "u": "US", "ntsc-u": "US", "ntsc-us": "US", "north america": "US", "e": "EU", "eu": "EU", "eur": "EU", "europe": "EU", "pal": "EU", "uk": "EU",
        "eng": "", "j": "JP", "jp": "JP", "jpn": "JP", "japan": "JP", "ntsc-j": "JP", "au": "AU", "aus": "AU", "australia": "AU", "kr": "KR", "korea": "KR", "world": "World"}
@@ -175,6 +267,11 @@ def rows_from_archive():
                 yield None, "not a page scan", i, title
                 continue
             colls = [c for c in aslist(r.get("collection")) if not c.startswith("fav-")]
+            own = console(title)
+            if own:
+                said = [LANG[x.lower()] for x in map(str, aslist(r.get("language"))) if x.lower() in LANG]
+                yield own[0], own[1], own[2], {"archive": i, "about": "console", "lang": own[3] or (["ja"] if own[2] == "JP" else said[:6] or ["en"])}
+                continue
             if JUNK_ID.match(i) or NOT_GAME.search(title) or any(c in SKIP for c in colls):
                 yield None, "not a game's manual", i, title
                 continue
@@ -440,11 +537,13 @@ def main():
             return
         used.add(key)
         i = (slug(t) or slug(m["archive"])) + ("-" + region.lower() if region else "-" + m["lang"][0] if m["lang"] != ["en"] else "")
+        if m.get("about"):
+            i = "console-" + i
         i = i[:90].strip("-")
         if (system, i) in have or (not region and m["lang"] == ["en"] and (system, slug(t)) in base):
             n["already here"] += 1
             return
-        if system != "mame" and NOT_FOR_PLAYERS.search(t) and not re.search(r"mechwarrior|skyfox|sega gt|wizardry", t, re.I):
+        if system != "mame" and not m.get("about") and NOT_FOR_PLAYERS.search(t) and not re.search(r"mechwarrior|skyfox|sega gt|wizardry", t, re.I):
             left["for developers, or the console's own"].append([t, m["archive"]])
             n["not a game's"] += 1
             return
@@ -457,7 +556,7 @@ def main():
         row = {"id": i, "title": t}
         if region:
             row["region"] = region
-        row.update({k: m[k] for k in ("inside", "serial", "others", "archive", "pack", "file", "pages", "lang") if k in m})
+        row.update({k: m[k] for k in ("about", "inside", "serial", "others", "archive", "pack", "file", "pages", "lang") if k in m})
         if not re.fullmatch(r"[A-Za-z0-9][\w.-]{1,99}", m["archive"], re.A):
             left["no working address"].append([t, m["archive"]])
             return
