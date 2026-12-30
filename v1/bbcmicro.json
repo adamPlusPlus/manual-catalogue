@@ -1,11 +1,22 @@
-{"format":1,"kind":"manuals","system":"bbcmicro","version":3,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"bbcmicro","version":4,"updatedAt":"2026-12-30","records":[
+{"id":"acheton","title":"Acheton","manual":{"archive":"vgmuseum_acornsoft_acheton-manual","pages":3,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"avon","title":"Avon","manual":{"archive":"vgmuseum_acornsoft_avon-manual","pages":3,"cover":0,"lang":["en"],"unseen":true,"others":["vgmuseum_acornsoft_avon-murdac-manual"]},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"castle-of-riddles","title":"Castle of Riddles","manual":{"archive":"vgmuseum_acornsoft_castleriddles-alt-manual","pages":3,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"dictator","title":"Dictator","manual":{"archive":"tosec-pix-full-2022-07-10","pack":"Acorn/BBC/Manuals/Games/Acorn BBC - Manuals - Games.7z","file":"Dictator (1993)(dk'tronics)/Dictator (1993)(dk'tronics).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"elite-bbc-micro-acornsoft","title":"Elite BBC Micro AcornSoft","manual":{"archive":"elite_acornsoft_manual","pages":65,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"fire-track","title":"Fire Track","manual":{"archive":"Fire_Track_1987_Electric_Dreams","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"giant-killer","title":"Giant Killer","manual":{"archive":"vgmuseum_acornsoft_giantkiller-support-manual","pages":3,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"kingdom-of-hamil","title":"Kingdom of Hamil","manual":{"archive":"vgmuseum_acornsoft_hamil-alt-manual","pages":3,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"last-days-of-doom","title":"Last Days of Doom","manual":{"archive":"vgmuseum_acornsoft_lastdaysdoom-manual","pages":3,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"locomotion","title":"Locomotion","manual":{"archive":"locomotion-bbc-electron","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"philosophers-quest","title":"Philosopher's Quest","manual":{"archive":"vgmuseum_acornsoft_philosophersquest-alt-manual","pages":3,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"proteanse","title":"Proteanse","manual":{"archive":"tosec-pix-full-2022-07-10","pack":"Acorn/BBC/Manuals/Games/Acorn BBC - Manuals - Games.7z","file":"Proteanse (1993)(dk'tronics)/Proteanse (1993)(dk'tronics).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"quondam","title":"Quondam","manual":{"archive":"vgmuseum_acornsoft_quondam-manual","pages":3,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"repton-3-bbc-micro","title":"Repton 3 BBC Micro","manual":{"archive":"repton3_bbcmicro","pages":8,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"space-warp","title":"Space Warp","manual":{"archive":"sewage_system","pages":8,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"sphinx-adventure","title":"Sphinx Adventure","manual":{"archive":"vgmuseum_acornsoft_sphinxadv-alt-manual","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
+{"id":"spooky-manor","title":"Spooky Manor","manual":{"archive":"vgmuseum_acornsoft_spookymanor-manual","pages":11,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"the-antagonists","title":"The Antagonists","manual":{"archive":"Antagonists","pages":54,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"the-seventh-star","title":"The Seventh Star","manual":{"archive":"vgmuseum_acornsoft_seventhstar-manual","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"the-slicker-puzzle","title":"The Slicker Puzzle","manual":{"archive":"tosec-pix-full-2022-07-10","pack":"Acorn/BBC/Manuals/Games/Acorn BBC - Manuals - Games.7z","file":"Slicker Puzzle, The (1993)(dk'tronics)/Slicker Puzzle, The (1993)(dk'tronics).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"}
 ]}

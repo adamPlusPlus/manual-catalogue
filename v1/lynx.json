@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"lynx","version":5,"updatedAt":"2026-12-30","records":[
+{"format":1,"kind":"manuals","system":"lynx","version":6,"updatedAt":"2026-12-30","records":[
 {"id":"a-p-b","title":"A.P.B.","manual":{"archive":"A.P.B._1991","pages":2,"cover":0,"lang":["en"],"unseen":true,"others":["A.P.B._1991_color"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"all-points-bulletin","title":"All Points Bulletin","manual":{"archive":"tosec-pix-full-2022-07-10","pack":"Atari/Lynx/Manuals/Games/Atari Lynx - Manuals - Games.7z","file":"All Points Bulletin (1990)(Tengen)/All Points Bulletin (1990)(Tengen).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"atari-lynx-manuals-all-points-bulletin","title":"Atari Lynx Manuals: All Points Bulletin","manual":{"archive":"All_Points_Bulletin_1990_Tengen","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
@@ -216,6 +216,7 @@
 {"id":"toki-us","title":"Toki","region":"US","manual":{"archive":"AtariLynxManuals_201812","file":"Toki (USA, Europe).pdf","pages":10,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"tournament-cyberball","title":"Tournament Cyberball","manual":{"archive":"Tournament_Cyberball_1991","pages":2,"cover":0,"lang":["en"],"unseen":true,"others":["Tournament_Cyberball_1991_color"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"tournament-cyberball-2072","title":"Tournament Cyberball 2072","manual":{"archive":"tosec-pix-full-2022-07-10","pack":"Atari/Lynx/Manuals/Games/Atari Lynx - Manuals - Games.7z","file":"Tournament Cyberball 2072 (1991)(Tengen)/Tournament Cyberball 2072 (1991)(Tengen).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"treasure-island","title":"Treasure Island","manual":{"archive":"vgmuseum_miscgame_treasureislandlynx-manual","pages":3,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"turbo-sub","title":"Turbo Sub","manual":{"archive":"Turbo_Sub_1991","pages":2,"cover":0,"lang":["en"],"unseen":true,"others":["Turbo_Sub_1991_color"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"viking-child","title":"Viking Child","manual":{"archive":"Viking_Child_1991","pages":2,"cover":0,"lang":["en"],"unseen":true,"others":["Viking_Child_1991_color"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"warbirds","title":"Warbirds","manual":{"archive":"Warbirds_1991_color","pages":20,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},

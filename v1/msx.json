@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"msx","version":3,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"msx","version":4,"updatedAt":"2026-12-30","records":[
 {"id":"1942-jp","title":"1942","region":"JP","manual":{"archive":"19421986CapcomJP","pages":4,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"30-msx-hits","title":"30 MSX Hits","manual":{"archive":"30-msx-hits-manual-tape-version","pages":6,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"737-flight-simulator-es","title":"737 Flight Simulator","manual":{"archive":"737FlightSimulator","pages":29,"cover":0,"lang":["es"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -87,6 +87,7 @@
 {"id":"emilio-sanchez-vicario-grand-slam-es","title":"Emilio Sánchez Vicario Grand Slam","manual":{"archive":"EmilioSanchezVicarioGrandSlam","pages":2,"cover":0,"lang":["es"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"emmy-ii-manual-ii-ja","title":"Emmy II Manual - エミーII","manual":{"archive":"EmmyIImanual","pages":4,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"eshs-aurunmilla-jp","title":"Eshs Aurunmilla","region":"JP","manual":{"archive":"tosec-pix-full-2022-07-10","pack":"MSX/Palcom/Manuals/Games/MSX Palcom - Manuals - Games.7z","file":"Eshs Aurunmilla (1985)(Funai)(JP)/Eshs Aurunmilla (1985)(Funai)(JP).pdf","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"exodus-ultima-iii","title":"Exodus: Ultima III","manual":{"archive":"vgmuseum_origin_u3msx-manual","pages":9,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"f-1-spirit-3d-special-jp","title":"F-1 Spirit 3D Special","region":"JP","manual":{"archive":"F1Spirit3DSpecial1988KonamiJP","pages":24,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"f-1-spirit-ja","title":"F-1 Spirit","manual":{"archive":"F1SpiritManual","pages":12,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"famicle-parodic-jp","title":"Famicle Parodic","region":"JP","manual":{"archive":"FamicleParodicBit21988","pages":16,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},

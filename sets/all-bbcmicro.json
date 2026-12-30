@@ -1,11 +1,22 @@
 {"system": "bbcmicro", "unseen": true, "manuals": [
+{"id": "acheton", "title": "Acheton", "archive": "vgmuseum_acornsoft_acheton-manual", "lang": ["en"], "pages": 3},
+{"id": "avon", "title": "Avon", "archive": "vgmuseum_acornsoft_avon-manual", "lang": ["en"], "others": ["vgmuseum_acornsoft_avon-murdac-manual"], "pages": 3},
+{"id": "castle-of-riddles", "title": "Castle of Riddles", "archive": "vgmuseum_acornsoft_castleriddles-alt-manual", "lang": ["en"], "pages": 3},
 {"id": "dictator", "title": "Dictator", "archive": "tosec-pix-full-2022-07-10", "pack": "Acorn/BBC/Manuals/Games/Acorn BBC - Manuals - Games.7z", "file": "Dictator (1993)(dk'tronics)/Dictator (1993)(dk'tronics).pdf", "lang": ["en"]},
 {"id": "elite-bbc-micro-acornsoft", "title": "Elite BBC Micro AcornSoft", "archive": "elite_acornsoft_manual", "pages": 65, "lang": ["en"]},
 {"id": "fire-track", "title": "Fire Track", "archive": "Fire_Track_1987_Electric_Dreams", "pages": 1, "lang": ["en"]},
+{"id": "giant-killer", "title": "Giant Killer", "archive": "vgmuseum_acornsoft_giantkiller-support-manual", "lang": ["en"], "pages": 3},
+{"id": "kingdom-of-hamil", "title": "Kingdom of Hamil", "archive": "vgmuseum_acornsoft_hamil-alt-manual", "lang": ["en"], "pages": 3},
+{"id": "last-days-of-doom", "title": "Last Days of Doom", "archive": "vgmuseum_acornsoft_lastdaysdoom-manual", "lang": ["en"], "pages": 3},
 {"id": "locomotion", "title": "Locomotion", "archive": "locomotion-bbc-electron", "lang": ["en"], "pages": 2},
+{"id": "philosophers-quest", "title": "Philosopher's Quest", "archive": "vgmuseum_acornsoft_philosophersquest-alt-manual", "lang": ["en"], "pages": 3},
 {"id": "proteanse", "title": "Proteanse", "archive": "tosec-pix-full-2022-07-10", "pack": "Acorn/BBC/Manuals/Games/Acorn BBC - Manuals - Games.7z", "file": "Proteanse (1993)(dk'tronics)/Proteanse (1993)(dk'tronics).pdf", "lang": ["en"]},
+{"id": "quondam", "title": "Quondam", "archive": "vgmuseum_acornsoft_quondam-manual", "lang": ["en"], "pages": 3},
 {"id": "repton-3-bbc-micro", "title": "Repton 3 BBC Micro", "archive": "repton3_bbcmicro", "pages": 8, "lang": ["en"]},
 {"id": "space-warp", "title": "Space Warp", "archive": "sewage_system", "pages": 8, "lang": ["en"]},
+{"id": "sphinx-adventure", "title": "Sphinx Adventure", "archive": "vgmuseum_acornsoft_sphinxadv-alt-manual", "lang": ["en"], "pages": 2},
+{"id": "spooky-manor", "title": "Spooky Manor", "archive": "vgmuseum_acornsoft_spookymanor-manual", "lang": ["en"], "pages": 11},
 {"id": "the-antagonists", "title": "The Antagonists", "archive": "Antagonists", "pages": 54, "lang": ["en"]},
+{"id": "the-seventh-star", "title": "The Seventh Star", "archive": "vgmuseum_acornsoft_seventhstar-manual", "lang": ["en"], "pages": 2},
 {"id": "the-slicker-puzzle", "title": "The Slicker Puzzle", "archive": "tosec-pix-full-2022-07-10", "pack": "Acorn/BBC/Manuals/Games/Acorn BBC - Manuals - Games.7z", "file": "Slicker Puzzle, The (1993)(dk'tronics)/Slicker Puzzle, The (1993)(dk'tronics).pdf", "lang": ["en"]}
 ]}

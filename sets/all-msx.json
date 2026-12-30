@@ -87,6 +87,7 @@
 {"id": "emilio-sanchez-vicario-grand-slam-es", "title": "Emilio Sánchez Vicario Grand Slam", "archive": "EmilioSanchezVicarioGrandSlam", "lang": ["es"], "pages": 2},
 {"id": "emmy-ii-manual-ii-ja", "title": "Emmy II Manual - エミーII", "archive": "EmmyIImanual", "lang": ["ja"], "pages": 4},
 {"id": "eshs-aurunmilla-jp", "title": "Eshs Aurunmilla", "region": "JP", "archive": "tosec-pix-full-2022-07-10", "pack": "MSX/Palcom/Manuals/Games/MSX Palcom - Manuals - Games.7z", "file": "Eshs Aurunmilla (1985)(Funai)(JP)/Eshs Aurunmilla (1985)(Funai)(JP).pdf", "lang": ["ja"]},
+{"id": "exodus-ultima-iii", "title": "Exodus: Ultima III", "archive": "vgmuseum_origin_u3msx-manual", "lang": ["en"], "pages": 9},
 {"id": "f-1-spirit-3d-special-jp", "title": "F-1 Spirit 3D Special", "region": "JP", "archive": "F1Spirit3DSpecial1988KonamiJP", "lang": ["ja"], "pages": 24},
 {"id": "f-1-spirit-ja", "title": "F-1 Spirit", "archive": "F1SpiritManual", "lang": ["ja"], "pages": 12},
 {"id": "famicle-parodic-jp", "title": "Famicle Parodic", "region": "JP", "archive": "FamicleParodicBit21988", "lang": ["ja"], "pages": 16},

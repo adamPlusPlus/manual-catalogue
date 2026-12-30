@@ -712,6 +712,7 @@
 {"id": "trivial-pursuit-genus-edition-eu", "title": "Trivial Pursuit - Genus Edition", "region": "EU", "archive": "SEGAMasterSystemManuals", "file": "Trivial Pursuit - Genus Edition (Europe).pdf", "lang": ["en", "de", "es", "fr"], "others": ["Trivial_Pursuit_Genus_Edition_1992_E_4L"], "pages": 16},
 {"id": "turma-da-monica-em-o-resgate-pt", "title": "Turma Da Monica Em O Resgate", "archive": "Turma_Da_Monica_Em_O_Resgate_1993_Br", "pages": 40, "lang": ["pt"]},
 {"id": "ultima-iv-pt", "title": "Ultima IV", "archive": "Ultima_IV_199x_Br", "pages": 24, "lang": ["pt"]},
+{"id": "ultima-iv-quest-of-the-avatar", "title": "Ultima IV: Quest of the Avatar", "archive": "vgmuseum_origin_u4sms-manual", "lang": ["en"], "pages": 17},
 {"id": "ultima-iv-quest-of-the-avatar-eu", "title": "Ultima IV - Quest of the Avatar", "region": "EU", "archive": "SEGAMasterSystemManuals", "file": "Ultima IV - Quest of the Avatar (Europe).pdf", "lang": ["en"], "others": ["Ultima_IV_Quest_Of_The_Avatar_1990_UK"], "pages": 15},
 {"id": "ultima-iv-quest-of-the-avatar-pt", "title": "Ultima IV - Quest of the Avatar", "archive": "retrokit-manuals", "pack": "mastersystem/mastersystem-compressed.zip", "file": "Ultima IV - Quest of the Avatar (pt).pdf", "lang": ["pt"]},
 {"id": "ultima-iv-the-history-of-britannia-eu", "title": "Ultima IV The History Of Britannia", "region": "EU", "archive": "Ultima_IV_The_History_Of_Britannia_1990_UK", "pages": 40, "lang": ["en"]},

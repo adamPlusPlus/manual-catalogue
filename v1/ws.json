@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"ws","version":2,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"ws","version":3,"updatedAt":"2026-12-30","records":[
 {"id":"anchorz-field-jp","title":"Anchorz Field","region":"JP","manual":{"archive":"anchorzfieldwshiresscans","file":"Anchorz Field - Manual.pdf","pages":24,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"armored-unit-jp","title":"Armored Unit","region":"JP","manual":{"archive":"armoredunitwshiresscans","file":"Armored Unit - Manual.pdf","pages":28,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"buffers-evolution-jp","title":"Buffers Evolution","region":"JP","manual":{"archive":"buffersevolutionwshiresscans","file":"Buffer's Evolution - Manual.pdf","pages":32,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -44,6 +44,7 @@
 {"id":"turntablist-dj-battle-jp","title":"Turntablist - DJ Battle","region":"JP","manual":{"archive":"turntablistdjbattlewshiresscans","file":"Turntablist - DJ Battle - Manual.pdf","pages":32,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"uzumaki-noroi-simulation-jp","title":"Uzumaki - Noroi Simulation","region":"JP","manual":{"archive":"uzumakinoroisimulationwshiresscans","file":"Uzumaki - Noroi Simulation - Manual.pdf","pages":16,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"vaitz-blade-jp","title":"Vaitz Blade","region":"JP","manual":{"archive":"vaitzbladewshiresscans","file":"Vaitz Blade - Manual.pdf","pages":56,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"wizardry-proving-grounds-of-the-mad-overlord-jp","title":"Wizardry: Proving Grounds of the Mad Overlord","region":"JP","manual":{"archive":"vgmuseum_sir-tech_wiz1ws-manual","pages":25,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-30"},
 {"id":"wonderswan-cardcaptor-sakura-ja","title":"Wonderswan Cardcaptor Sakura","manual":{"archive":"wonderswan-ccs-manual","pages":20,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"wonderwitch-jp","title":"WonderWitch","region":"JP","manual":{"archive":"wonderwitch-manual","file":"wwman2nd-20010218.pdf","pages":94,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"}
 ]}

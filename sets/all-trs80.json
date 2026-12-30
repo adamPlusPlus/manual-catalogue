@@ -1,5 +1,7 @@
 {"system": "trs80", "unseen": true, "manuals": [
 {"id": "avalon-hills-tank-arkade", "title": "Avalon Hill's Tank Arkade", "archive": "tankarkadeavalonhill", "lang": ["en"], "pages": 4},
+{"id": "dungeons-of-daggorath", "title": "Dungeons of Daggorath", "archive": "vgmuseum_radioshack_daggorath-manual", "lang": ["en"], "pages": 21},
 {"id": "strategic-simulations-incs-battle-for-normandy-box-and", "title": "Strategic Simulations Inc's Battle For Normandy box and", "archive": "battle-for-normandy-ssi", "lang": ["en"], "pages": 16},
-{"id": "supreme-ruler-plus", "title": "Supreme Ruler Plus", "archive": "supreme-ruler-plus-manual", "lang": ["en"], "file": "SupremeRulerPlus-Manual.pdf", "pages": 28}
+{"id": "supreme-ruler-plus", "title": "Supreme Ruler Plus", "archive": "supreme-ruler-plus-manual", "lang": ["en"], "file": "SupremeRulerPlus-Manual.pdf", "pages": 28},
+{"id": "varloc", "title": "Varloc", "archive": "vgmuseum_radioshack_varloc-manual", "lang": ["en"], "pages": 11}
 ]}

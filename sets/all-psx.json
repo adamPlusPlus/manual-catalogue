@@ -1488,6 +1488,7 @@
 {"id": "wizardry-llylgamyn-saga-jp", "title": "Wizardry - Llylgamyn Saga", "region": "JP", "archive": "wizardry-lllygamyn-saga-manual-ps-1", "lang": ["ja"], "pages": 37},
 {"id": "wizardry-llylgamyn-saga-playstation-the-best-version-ja", "title": "Wizardry Llylgamyn Saga PlayStation The Best Version", "archive": "wizardry-llylgamyn-saga-the-best-manual-ps-1", "lang": ["ja"], "pages": 37},
 {"id": "wizardry-new-age-of-llygamyn-superlite-gold-version-ja", "title": "Wizardry New Age of Llygamyn SuperLite Gold Version", "archive": "wizardry-new-age-of-llygamyn-super-lite-gold-manual-ps-1", "lang": ["ja"], "pages": 41},
+{"id": "wizardry-vii-crusaders-of-the-dark-savant-jp", "title": "Wizardry VII: Crusaders of the Dark Savant", "region": "JP", "archive": "vgmuseum_sir-tech_wiz7ps1-manual", "lang": ["ja"], "pages": 37},
 {"id": "wizards-harmony-2-jp", "title": "Wizard's Harmony 2", "region": "JP", "archive": "retrokit-manuals", "pack": "psx/psx-compressed.zip", "file": "Wizard's Harmony 2 (ja).pdf", "lang": ["ja"]},
 {"id": "wizards-harmony-r-jp", "title": "Wizard's Harmony R", "region": "JP", "archive": "retrokit-manuals", "pack": "psx/psx-compressed.zip", "file": "Wizard's Harmony R (ja).pdf", "lang": ["ja"]},
 {"id": "wonder-trek-jp", "title": "Wonder Trek", "region": "JP", "archive": "wonder-trek-psx-manual", "pages": 28, "lang": ["ja"]},

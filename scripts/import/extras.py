@@ -1,5 +1,5 @@
 """Lists what else came in the box (maps, reference cards, posters, overlays...) in extras/all.json. Run it after lists.py and
-node scripts/build.js, because it looks up each extra's game in v1/. When games were renamed or left, delete extras/all.json before that build.
+node scripts/build.js, because it looks up each extra's game in v1/. run.sh does it all in order.
 
   python3 -I scripts/import/extras.py <folder with the listings> <retrokit checkout> [--write]
 
@@ -104,6 +104,18 @@ def main():
                 n["nothing to open"] += 1
                 continue
             add("coleco" if "colecovisionoverlays" in colls else L.system_of(r, name, title, colls) or "computer", x[0], title, t, region, m)
+
+    for kind, system, t, region, i, lang, name, _ in L.mocagh.rows(L):
+        if kind == "manual":
+            continue
+        if i not in info:
+            ask.append(i)
+            continue
+        zips = pages(info[i])
+        if len(zips) != 1:
+            n["nothing to open"] += 1
+            continue
+        add(system, kind, name, t, region, {"archive": i, "lang": [lang], "pages": next(iter(zips.values()))})
 
     # an item with a game's manual often holds its map or card as a file of its own
     for i, recs in item.items():

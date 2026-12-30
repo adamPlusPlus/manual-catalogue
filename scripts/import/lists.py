@@ -17,6 +17,9 @@ import sys
 import unicodedata
 from urllib.parse import unquote
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import mocagh  # noqa: E402
+
 HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SRC, RK = sys.argv[1], sys.argv[2]
 
@@ -633,6 +636,9 @@ def main():
         if m["archive"] in WHOLE:
             continue
         add(system, t, region, m, "from archive.org")
+    for kind, system, t, region, i, lang, _, _ in mocagh.rows(sys.modules[__name__]):
+        if kind == "manual":
+            add(system, t, region, {"archive": i, "lang": [lang]}, "from the adventure game museum")
     # last, so that a scan with page pictures wins: PDFs that are only in retrokit's own zips
     for system, key, m in later:
         if not m.get("pdf"):

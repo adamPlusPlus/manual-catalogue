@@ -170,6 +170,7 @@
 {"id": "espn-final-round-golf", "title": "ESPN Final Round Golf", "archive": "espn-final-round-golf-2002", "lang": ["en"], "pages": 28},
 {"id": "extreme-ghostbusters-code-ecto-1", "title": "Extreme Ghostbusters - Code Ecto-1", "archive": "retrokit-manuals", "pack": "gba/gba-compressed.zip", "file": "Extreme Ghostbusters - Code Ecto-1 (en).pdf", "lang": ["en"]},
 {"id": "extreme-skate-adventure", "title": "Extreme Skate Adventure", "archive": "disneys-extreme-skate-adventure-manual", "lang": ["en"], "pages": 44},
+{"id": "eye-of-the-beholder", "title": "Eye of the Beholder", "archive": "vgmuseum_ssi_eobgba-manual", "lang": ["en"], "pages": 25},
 {"id": "eyeshield-21-devilbats-devildays-jp", "title": "Eyeshield 21 - DevilBats DevilDays", "region": "JP", "archive": "eyeshield-21-devilbats-devildays-jpn-manual", "lang": ["ja"], "pages": 24},
 {"id": "f-zero-gp-legend-eu", "title": "F-Zero - GP Legend", "region": "EU", "archive": "Game-Manuals-GBA_032023", "file": "F-Zero GP Legend (EN_DE_FR_ES_IT).pdf", "lang": ["en", "de", "es", "fr", "it"], "pages": 53},
 {"id": "f-zero-maximum-velocity", "title": "F-Zero - Maximum Velocity", "archive": "retrokit-manuals", "pack": "gba/gba-compressed.zip", "file": "F-Zero - Maximum Velocity (en).pdf", "lang": ["en"]},

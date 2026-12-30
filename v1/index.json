@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": 18,
+ "version": 20,
  "updatedAt": "2026-12-30",
  "files": {
   "32x": {
@@ -26,10 +26,10 @@
   },
   "adam": {
    "path": "adam.json",
-   "version": 1,
-   "sha256": "9e978e12652f36dd8c8b15a73034c94cbc38e9a91d4e4a68c4b3f85d757508b8",
-   "bytes": 2178,
-   "count": 5
+   "version": 2,
+   "sha256": "e2670f1f742ae2288f9f6916b1bd0b597b5b094c90c8b5cf394be6a2a5b72b04",
+   "bytes": 2417,
+   "count": 6
   },
   "advision": {
    "path": "advision.json",
@@ -40,10 +40,10 @@
   },
   "amiga": {
    "path": "amiga.json",
-   "version": 5,
-   "sha256": "812343a5244770c6221899d769e65f595f85c375beee620c08b9fb7fcca5ca63",
-   "bytes": 675014,
-   "count": 2641
+   "version": 6,
+   "sha256": "a9112290cfebb24c567c977e6bc034466ccf0533bff78fc9a5dd17479f8f820f",
+   "bytes": 675190,
+   "count": 2642
   },
   "amigacd32": {
    "path": "amigacd32.json",
@@ -110,24 +110,24 @@
   },
   "atarist": {
    "path": "atarist.json",
-   "version": 3,
-   "sha256": "a5fa994977aa9e21e12ac4ddbb40616c419ef5e73ef74d1eb84209be5c65793c",
-   "bytes": 114371,
-   "count": 498
+   "version": 4,
+   "sha256": "aba3e971c9d9459e50e4d0306dbf71b64587d8994623cdfd3c3aa0e25c3ba7d0",
+   "bytes": 114593,
+   "count": 499
   },
   "bbcmicro": {
    "path": "bbcmicro.json",
-   "version": 3,
-   "sha256": "2e066dd61b2fcfea704479fcd4fa11fd4b75153e1c173a2a32d5f9071796b772",
-   "bytes": 2219,
-   "count": 9
+   "version": 4,
+   "sha256": "3e793c4d5cef8530d2b89fbb4fd0e118ebb6d5d4f4d04e59982b51facd76ef16",
+   "bytes": 4546,
+   "count": 20
   },
   "c64": {
    "path": "c64.json",
-   "version": 4,
-   "sha256": "6b893ee8fba4f1f1e7415787973bd7fd26658ed9feefc68c0a0bfe7a4e985f3e",
-   "bytes": 682933,
-   "count": 2695
+   "version": 5,
+   "sha256": "c2bd27b6a0f7b2559092dabe5593e0ecfa96d25ce43ddedee62737f5e4ab2232",
+   "bytes": 683469,
+   "count": 2699
   },
   "cdi": {
    "path": "cdi.json",
@@ -159,10 +159,10 @@
   },
   "coco": {
    "path": "coco.json",
-   "version": 1,
-   "sha256": "d5e1df3159373f101f116c09dee40a7d55f94347337dc852ea5bf32f18e955e8",
-   "bytes": 45205,
-   "count": 113
+   "version": 2,
+   "sha256": "ff80a97c5ca415f725fc32cc7ff565fbc2078c53eb5ed295f361cdd21f94f19e",
+   "bytes": 45250,
+   "count": 110
   },
   "coleco": {
    "path": "coleco.json",
@@ -173,10 +173,10 @@
   },
   "computer": {
    "path": "computer.json",
-   "version": 4,
-   "sha256": "f60d02cc44e8b2772b706f0b8f4d366130b151438947e417b59451ee7c37aef7",
-   "bytes": 449575,
-   "count": 2005
+   "version": 5,
+   "sha256": "e62b5a558ab7ab0620133912829e5b3e4275b3b4909c3fac8d2506ea6eb75426",
+   "bytes": 631851,
+   "count": 2746
   },
   "cpc": {
    "path": "cpc.json",
@@ -236,17 +236,17 @@
   },
   "gb": {
    "path": "gb.json",
-   "version": 5,
-   "sha256": "2a43b5650b3e1a4a6c01a03bc8994733cbf68a35f7870dac90c272ca2a588d18",
-   "bytes": 202483,
-   "count": 811
+   "version": 6,
+   "sha256": "e66027baa75ccfed567117350eec97d86418aa54e2fd8b535a9c2c125f4d2b8b",
+   "bytes": 203231,
+   "count": 814
   },
   "gba": {
    "path": "gba.json",
-   "version": 13,
-   "sha256": "30024e66b6df6fbd91b28a609be331178e335d2bce0bfb820483f6a65d29b29c",
-   "bytes": 250185,
-   "count": 706
+   "version": 14,
+   "sha256": "d8b43f8a9fcca52506077c63a5f8a37f926fd1c6f2b7f59ffda0d53223b3d42f",
+   "bytes": 250393,
+   "count": 707
   },
   "gbc": {
    "path": "gbc.json",
@@ -320,17 +320,17 @@
   },
   "lynx": {
    "path": "lynx.json",
-   "version": 5,
-   "sha256": "946c8bcfb2c75dfa0b8bb9bb2e520376bfea42ffb9064f14524035c5381f1018",
-   "bytes": 53155,
-   "count": 224
+   "version": 6,
+   "sha256": "f263e62b8eb8d5bbdfd4822994dd94d633774b84ec01eab453435228fc6e3b8d",
+   "bytes": 53371,
+   "count": 225
   },
   "mac": {
    "path": "mac.json",
-   "version": 2,
-   "sha256": "443349f1cb7f2509e2a19b4e3a8eaddf552a0f15579f1d1d80ac3711ba5fb4e7",
-   "bytes": 22406,
-   "count": 84
+   "version": 3,
+   "sha256": "0ab4ef76beaccce0cb1dec257defc29b1ea4b0dbbc5fbc77adb1d9d70a821020",
+   "bytes": 22908,
+   "count": 86
   },
   "mame": {
    "path": "mame.json",
@@ -341,10 +341,10 @@
   },
   "msx": {
    "path": "msx.json",
-   "version": 3,
-   "sha256": "006f25866ae34828c0a9ff94b898f86dea047c6abdf6bc723900db429deb9158",
-   "bytes": 88737,
-   "count": 385
+   "version": 4,
+   "sha256": "8e0133b18fb651afdab952c84570edb205cc3a5bf6bcf81cf33343d40cdfa72d",
+   "bytes": 88943,
+   "count": 386
   },
   "n64": {
    "path": "n64.json",
@@ -376,10 +376,10 @@
   },
   "nes": {
    "path": "nes.json",
-   "version": 5,
-   "sha256": "0b9f92de6b4c6fcf56aa672d833028e9dc85d909ec1ecc397a8a040594c183f4",
-   "bytes": 445725,
-   "count": 1724
+   "version": 6,
+   "sha256": "008794fc826f71806b1ff73dfe677b8110b1d7f821d8948e635230f9488f83bb",
+   "bytes": 447990,
+   "count": 1734
   },
   "ngc": {
    "path": "ngc.json",
@@ -411,10 +411,10 @@
   },
   "pc": {
    "path": "pc.json",
-   "version": 4,
-   "sha256": "ee96e2e50ca745c1f5ddf649562acf369c2273b95c7d19dc3d5b227e4171277a",
-   "bytes": 229920,
-   "count": 927
+   "version": 5,
+   "sha256": "64acdf77ede4ea402e307d3c7781357a62c060c66f88f51f95c85af7e4d7ef4d",
+   "bytes": 229950,
+   "count": 925
   },
   "pc88": {
    "path": "pc88.json",
@@ -439,10 +439,10 @@
   },
   "pcecd": {
    "path": "pcecd.json",
-   "version": 3,
-   "sha256": "7cf0132c2291cdd73ebbf7ab7aebea626e03c80e78aa9390ed0304362df6e0ef",
-   "bytes": 35159,
-   "count": 119
+   "version": 4,
+   "sha256": "24a3ad622adb576f0d9ed82b46d80b75a077b0233a759fb5b4dafd9993d42dc3",
+   "bytes": 36089,
+   "count": 123
   },
   "pcfx": {
    "path": "pcfx.json",
@@ -523,23 +523,23 @@
   },
   "psx": {
    "path": "psx.json",
-   "version": 11,
-   "sha256": "e6048f9206eb6d7e8f2f8410b4aab9a7a39bbe5b9af05abff9549b3421ee1ab8",
-   "bytes": 529323,
-   "count": 1638
+   "version": 12,
+   "sha256": "1816b1769e12ab5727014ad336158d853ca147631cdddb99e00a4c0c854e8689",
+   "bytes": 529599,
+   "count": 1639
   },
   "saturn": {
    "path": "saturn.json",
-   "version": 6,
-   "sha256": "1738fb3b96cd57ee5c948a3e806fe62a2b703462e9bf58a235258880c37b6a43",
-   "bytes": 252978,
-   "count": 906
+   "version": 7,
+   "sha256": "c40aaf3e338788e13f4705823991c86a4364fb77745df3304b97dafa62c130a9",
+   "bytes": 253789,
+   "count": 909
   },
   "segacd": {
    "path": "segacd.json",
-   "version": 5,
-   "sha256": "e429389d2fe9cce22215260296b7f1279ab4963e63bf5f32e717c501c0426dc1",
-   "bytes": 119228,
+   "version": 6,
+   "sha256": "43f670388e4c894a5e1e9c3c1d5ca80ba45efa054c7d1418ec5eaf0beea7c726",
+   "bytes": 119102,
    "count": 437
   },
   "sg1000": {
@@ -558,17 +558,17 @@
   },
   "sms": {
    "path": "sms.json",
-   "version": 5,
-   "sha256": "ffc0eb37ad2f3d023027f598380c6636272d77d7f3c256da7a0b9e8dc70145a1",
-   "bytes": 211972,
-   "count": 780
+   "version": 6,
+   "sha256": "1a03194dec453febc963c256102b9689172b07d17bf143d558a07be864806a9a",
+   "bytes": 212203,
+   "count": 781
   },
   "snes": {
    "path": "snes.json",
-   "version": 7,
-   "sha256": "fda1691da63f6c8291dde5bcba8ca479144f88296efe66e2d71d3f894e24f4bc",
-   "bytes": 506726,
-   "count": 1897
+   "version": 8,
+   "sha256": "d23050dc0aec4129df73e893c9c6f51aa3fe4238c8476a8b16f552b5158f15f5",
+   "bytes": 508692,
+   "count": 1905
   },
   "switch": {
    "path": "switch.json",
@@ -586,17 +586,17 @@
   },
   "ti99": {
    "path": "ti99.json",
-   "version": 1,
-   "sha256": "2e9e2eab6366a5ce271cdcbb9e5fba4a0ebecf69e4790a6b871b49bf584af7e5",
-   "bytes": 6792,
-   "count": 19
+   "version": 2,
+   "sha256": "0a9f06b94ac77821bcce0b6a8aa44e366d9a31844eafe31aafa8b2075ee1cdcc",
+   "bytes": 6834,
+   "count": 20
   },
   "trs80": {
    "path": "trs80.json",
-   "version": 2,
-   "sha256": "69c6e7d3df2f7485f1b7ce578ab7cb69824e21dea3507ecce8a8662da6dbbb19",
-   "bytes": 827,
-   "count": 3
+   "version": 3,
+   "sha256": "61e9e8bb932289d8a153111cd83be6467754ddd4b5fdc78a358a7095eb41c2e2",
+   "bytes": 1238,
+   "count": 5
   },
   "vb": {
    "path": "vb.json",
@@ -642,10 +642,10 @@
   },
   "ws": {
    "path": "ws.json",
-   "version": 2,
-   "sha256": "a033d265e48db77dda74f9e231178d28ab58ecd4dc5f890ce44e003a28bf6269",
-   "bytes": 13804,
-   "count": 47
+   "version": 3,
+   "sha256": "a8ab7ea8cf4ee8ae2b10b7dbf6ada3f541159b31c79f56f86c9c2751c885c216",
+   "bytes": 14085,
+   "count": 48
   },
   "wsc": {
    "path": "wsc.json",
@@ -692,9 +692,9 @@
  },
  "extras": {
   "path": "extras.json",
-  "version": 1,
-  "sha256": "a420390666ff6148b49287e05ef1dfd201b99d18af86e1c090b5dc4df9de3b31",
-  "bytes": 421969,
-  "count": 1333
+  "version": 2,
+  "sha256": "f972e2f4aadd38614f147ebed7de9d81c77493fc8ae73a7c81f92659719bf7c0",
+  "bytes": 795119,
+  "count": 2621
  }
 }

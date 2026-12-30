@@ -73,6 +73,7 @@
 {"id": "spectrum-holobyte-vette-for-macintosh", "title": "Spectrum HoloByte Vette for Macintosh", "archive": "stx_Spectrum_HoloByte_Vette_for_Macintosh_manual", "lang": ["en"], "pages": 34},
 {"id": "spore", "title": "Spore", "archive": "spore-pc-manual", "pages": 60, "lang": ["en"]},
 {"id": "springboard-educational-software-early-games-for-macintosh", "title": "Springboard Educational Software Early Games for Macintosh", "archive": "stx_Springboard_Educational_Software_Early_Games_for_Macintosh_manual", "lang": ["en"], "pages": 48},
+{"id": "star-trek-25th-anniversary", "title": "Star Trek: 25th Anniversary", "archive": "vgmuseum_miscgame_startrek25thmac-manual", "lang": ["en"], "pages": 17},
 {"id": "star-trek-encyclopedia", "title": "Star Trek Encyclopedia", "archive": "star-trek-encyclopedia-manual", "lang": ["en"], "pages": 4},
 {"id": "strategic-simulations-advanced-dungeons-and-dragons-pool-of-radiance-for-macintosh", "title": "Strategic Simulations Advanced Dungeons and Dragons Pool of Radiance for Macintosh", "archive": "stx_Strategic_Simulations_Advanced_Dungeons_and_Dragons_Pool_of_Radiance_for_Macinto", "lang": ["en"], "pages": 100},
 {"id": "strategic-simulations-advanced-dungeons-and-dragons-secret-of-the-silver-blades-for-macint", "title": "Strategic Simulations Advanced Dungeons and Dragons Secret of the Silver Blades for Macintosh", "archive": "stx_Strategic_Simulations_Advanced_Dungeons_and_Dragons_Secret_of_the_Silver_Blades_", "lang": ["en"], "pages": 122},
@@ -82,5 +83,6 @@
 {"id": "thunder-mountain-murder-by-the-dozen-for-macintosh", "title": "Thunder Mountain Murder By The Dozen for Macintosh", "archive": "stx_Thunder_Mountain_Murder_By_The_Dozen_for_Macintosh_manual", "lang": ["en"], "pages": 109},
 {"id": "velocity-spectre-vr-for-macintosh", "title": "Velocity Spectre VR for Macintosh", "archive": "stx_Velocity_Spectre_VR_for_Macintosh_manual", "lang": ["en"], "pages": 86},
 {"id": "vikings-the-strategy-of-ultimate-conquest", "title": "Vikings: The Strategy of Ultimate Conquest", "archive": "Vikings_Ultimate_Conquest_Manual_cbz", "lang": ["en"], "pages": 24},
+{"id": "wizardry-proving-grounds-of-the-mad-overlord", "title": "Wizardry: Proving Grounds of the Mad Overlord", "archive": "vgmuseum_sir-tech_wiz1mac-manual", "lang": ["en"], "pages": 41},
 {"id": "wizardworks-orbiter-for-macintosh", "title": "Wizardworks Orbiter for Macintosh", "archive": "stx_Wizardworks_Orbiter_for_Macintosh_manual", "lang": ["en"], "pages": 80}
 ]}

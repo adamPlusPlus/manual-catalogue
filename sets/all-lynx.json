@@ -212,6 +212,7 @@
 {"id": "toki-us", "title": "Toki", "region": "US", "archive": "AtariLynxManuals_201812", "file": "Toki (USA, Europe).pdf", "lang": ["en"], "pages": 10},
 {"id": "tournament-cyberball", "title": "Tournament Cyberball", "archive": "Tournament_Cyberball_1991", "pages": 2, "lang": ["en"], "others": ["Tournament_Cyberball_1991_color"]},
 {"id": "tournament-cyberball-2072", "title": "Tournament Cyberball 2072", "archive": "tosec-pix-full-2022-07-10", "pack": "Atari/Lynx/Manuals/Games/Atari Lynx - Manuals - Games.7z", "file": "Tournament Cyberball 2072 (1991)(Tengen)/Tournament Cyberball 2072 (1991)(Tengen).pdf", "lang": ["en"]},
+{"id": "treasure-island", "title": "Treasure Island", "archive": "vgmuseum_miscgame_treasureislandlynx-manual", "lang": ["en"], "pages": 3},
 {"id": "turbo-sub", "title": "Turbo Sub", "archive": "Turbo_Sub_1991", "pages": 2, "lang": ["en"], "others": ["Turbo_Sub_1991_color"]},
 {"id": "viking-child", "title": "Viking Child", "archive": "Viking_Child_1991", "pages": 2, "lang": ["en"], "others": ["Viking_Child_1991_color"]},
 {"id": "warbirds", "title": "Warbirds", "archive": "Warbirds_1991_color", "pages": 20, "lang": ["en"]},
