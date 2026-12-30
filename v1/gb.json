@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"gb","version":2,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"gb","version":3,"updatedAt":"2026-12-30","records":[
 {"id":"2-ja","title":"スーパーゲームボーイ２ マニュアル","manual":{"archive":"2_20240721_20240721_1401","pages":19,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"4-in-1-fun-pak-jp","title":"4-in-1 Fun Pak","region":"JP","manual":{"archive":"4-in-1-fun-pak-dmg-f-4-j-gb-jp-manual-600-dpi","pages":24,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"4-in-1-fun-pak-us","title":"4-in-1 Fun Pak","region":"US","manual":{"archive":"NintendoGameBoyManuals","file":"4-in-1 Fun Pak (USA, Europe).pdf","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -235,8 +235,8 @@
 {"id":"game-boy-cpu","title":"Game Boy CPU","manual":{"archive":"gbcpuman_v1.01","pages":139,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"game-boy-gallery-5-games-in-1-eu","title":"Game Boy Gallery - 5 Games in 1","region":"EU","manual":{"archive":"NintendoGameBoyManuals","file":"Game Boy Gallery (Europe).pdf","pages":11,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"game-boy-health-and-safety","title":"Game Boy Health and Safety","manual":{"archive":"manuallib-id-2491443","pages":7,"cover":0,"lang":["en"],"unseen":true,"others":["manuallib-id-2667747"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
-{"id":"game-boy-jp","title":"Game Boy","region":"JP","manual":{"archive":"gameboy-dmg-01-gb-jp-manual-600-dpi","pages":16,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
-{"id":"game-boy-micro-us","title":"Game Boy Micro","region":"US","manual":{"archive":"Game_Boy_Micro_Instruction_Booklet_2005_Nintendo_US","pages":6,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"game-boy-jp","title":"Game Boy","region":"JP","manual":{"archive":"gameboy-dmg-01-gb-jp-manual-600-dpi","pages":16,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
+{"id":"game-boy-micro-us","title":"Game Boy Micro","region":"US","manual":{"archive":"Game_Boy_Micro_Instruction_Booklet_2005_Nintendo_US","pages":6,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-30","retired":true},
 {"id":"game-boy-printer-es","title":"Game Boy Printer","manual":{"archive":"game-boy-printer-manual-de-instrucciones","pages":42,"cover":0,"lang":["es"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"game-boy-special-edition-pt","title":"Game Boy Special Edition","manual":{"archive":"manual-pt-gameboy-special-edition","pages":4,"cover":0,"lang":["pt"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"game-boy-wars-jp","title":"Game Boy Wars","region":"JP","manual":{"archive":"game-boy-wars-dmg-gwj-gb-jp-manual-600-dpi","pages":44,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -245,7 +245,7 @@
 {"id":"game-master","title":"Game Master","manual":{"archive":"GameMasterManual","pages":29,"cover":0,"lang":["en"],"unseen":true,"others":["KonamiGameMaster"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"gameboy-cpu","title":"GameBoy CPU","manual":{"archive":"GBCPUman","pages":139,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"gameboy-printer","title":"Gameboy Printer","manual":{"archive":"gameboy-printer-manual","pages":17,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
-{"id":"gameboy-warranty-registration","title":"Gameboy Warranty Registration","manual":{"archive":"gameboy-warranty-registration","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"gameboy-warranty-registration","title":"Gameboy Warranty Registration","manual":{"archive":"gameboy-warranty-registration","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
 {"id":"ganbare-goemon-sarawareta-ebisumaru-jp","title":"Ganbare Goemon - Sarawareta Ebisumaru","region":"JP","manual":{"archive":"ganbare-goemon-sarawareta-ebisumaru-dmg-gcj-gb-jp-manual-600-dpi","pages":20,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"garfield-labyrinth","title":"Garfield Labyrinth","manual":{"archive":"retrokit-manuals","pack":"gb/gb-compressed.zip","file":"Garfield Labyrinth (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"gargoyles-quest-us","title":"Gargoyle's Quest","region":"US","manual":{"archive":"NintendoGameBoyManuals","file":"Gargoyle's Quest (USA, Europe).pdf","pages":8,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},

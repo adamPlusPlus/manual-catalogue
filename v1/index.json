@@ -1,28 +1,28 @@
 {
  "format": 1,
- "version": 13,
- "updatedAt": "2026-12-29",
+ "version": 14,
+ "updatedAt": "2026-12-30",
  "files": {
   "32x": {
    "path": "32x.json",
-   "version": 2,
-   "sha256": "2296427c8042f9bbbd0f15a30d9810a8910070b3a484f9e8103d7dfc92d42e46",
-   "bytes": 27885,
-   "count": 108
+   "version": 3,
+   "sha256": "ee5f2624483097a5325997c862cbdf645f027e2b1d0ffc7ec1bbe48af888e18f",
+   "bytes": 28260,
+   "count": 83
   },
   "3do": {
    "path": "3do.json",
-   "version": 3,
-   "sha256": "e352d13dbe12bca020e1d8a9dcd6b566ea4e91e9c938a877795db0c70638f682",
-   "bytes": 51854,
-   "count": 183
+   "version": 4,
+   "sha256": "ecca9dcaf8973f17404b71bf31c0f03994c81c698162ae3a38a70c978d23943f",
+   "bytes": 51899,
+   "count": 180
   },
   "3ds": {
    "path": "3ds.json",
-   "version": 3,
-   "sha256": "b8579ff39c4e3a92deb1b745e7ad0a81013789bfd6665dd9b511d4069cfd7472",
-   "bytes": 13827,
-   "count": 40
+   "version": 4,
+   "sha256": "f11bd0300a1f059a4688023a27b78f9441fd6c0ed48fa52169090d3a0fd7aee5",
+   "bytes": 13842,
+   "count": 39
   },
   "adam": {
    "path": "adam.json",
@@ -68,24 +68,24 @@
   },
   "archimedes": {
    "path": "archimedes.json",
-   "version": 2,
-   "sha256": "34595191aca3ab50e977626e36332120bb4eedb742ab1db22f29616472a47ed8",
-   "bytes": 7984,
-   "count": 23
+   "version": 3,
+   "sha256": "d438475ffaa6b73f3b70a28f0f90044b9b86a8e7a2842ef7e92513eaee4243fc",
+   "bytes": 8014,
+   "count": 21
   },
   "astrocade": {
    "path": "astrocade.json",
-   "version": 3,
-   "sha256": "ebe762eca6790c08152a71e15cba1bb7a4f2066359ea51068ec008685e18cfdb",
-   "bytes": 15923,
-   "count": 61
+   "version": 4,
+   "sha256": "0f21ac28011c3660f7250eabeadc48cdfefc570d67678ca0277bd129e65fe049",
+   "bytes": 15938,
+   "count": 60
   },
   "atari2600": {
    "path": "atari2600.json",
-   "version": 3,
-   "sha256": "50f1455b632dacc65cce6f7f8d76d6d44103a9bec112f2b5dffef5c57817f6f2",
-   "bytes": 175412,
-   "count": 754
+   "version": 4,
+   "sha256": "9c4db1c8b82da7197db99a3b509774adda1bff5caa5817be6c2cbecbf4045070",
+   "bytes": 175427,
+   "count": 753
   },
   "atari5200": {
    "path": "atari5200.json",
@@ -96,10 +96,10 @@
   },
   "atari7800": {
    "path": "atari7800.json",
-   "version": 2,
-   "sha256": "3ef23c746d44f85ad499356bf8035d86a3963d13a60a3606a6b0bcc692e7874b",
-   "bytes": 34037,
-   "count": 145
+   "version": 3,
+   "sha256": "4a14408cbff200855606cab24031373e3d710b6ec554713e108f5cde38283e98",
+   "bytes": 34082,
+   "count": 142
   },
   "atari800": {
    "path": "atari800.json",
@@ -138,10 +138,10 @@
   },
   "cdtv": {
    "path": "cdtv.json",
-   "version": 3,
-   "sha256": "cba1cf82542b05baef0eb3135ac247ac850c1e11407e439fa07291511fd14ce5",
-   "bytes": 5370,
-   "count": 23
+   "version": 4,
+   "sha256": "3dd08652d87529824cb67b0fef9419604d893a0b6a1134485e777b53cab72c2d",
+   "bytes": 5385,
+   "count": 22
   },
   "cgenie": {
    "path": "cgenie.json",
@@ -201,10 +201,10 @@
   },
   "dreamcast": {
    "path": "dreamcast.json",
-   "version": 3,
-   "sha256": "9181132081a1509eb00e59a7d3cd1d790b60d43bafad141de7caaafa81a94b6e",
-   "bytes": 232453,
-   "count": 911
+   "version": 4,
+   "sha256": "1d941ce1744e6ff9c6538deb9bc4b290afceb67fbb6769df7b67a07f74fe4c87",
+   "bytes": 232468,
+   "count": 910
   },
   "fds": {
    "path": "fds.json",
@@ -229,38 +229,38 @@
   },
   "gamegear": {
    "path": "gamegear.json",
-   "version": 2,
-   "sha256": "ea57b9926afca416cee1d8d96ecf55964d9a8c094e93f34ac5a9cb1e09215672",
-   "bytes": 97650,
-   "count": 356
+   "version": 3,
+   "sha256": "2028fc3aec0b6b467ed36f640ff4b91aacc2203ab0e923433b103c6cac9bca94",
+   "bytes": 97680,
+   "count": 354
   },
   "gb": {
    "path": "gb.json",
-   "version": 2,
-   "sha256": "f3b79d50b7982b20907999ea5caf2aa40cfcaea51d049b8101c7a8aa0014e548",
-   "bytes": 201690,
-   "count": 813
+   "version": 3,
+   "sha256": "ec21b8cef6c705d0425bf0ddf292b6bb2c2ddfb8f2801a11186035d0e4351aaa",
+   "bytes": 201735,
+   "count": 810
   },
   "gba": {
    "path": "gba.json",
-   "version": 11,
-   "sha256": "33fc38b724e88fd1642d8e687f3fe311d79490f2850294bf5c83b252ca232181",
-   "bytes": 248541,
-   "count": 705
+   "version": 12,
+   "sha256": "db9ea2273f38af94f66c2fbb01d7012ca83df73c2c15f32aa38159a7cb46354b",
+   "bytes": 248601,
+   "count": 701
   },
   "gbc": {
    "path": "gbc.json",
-   "version": 2,
-   "sha256": "40c9f58af432e6f182aa72d8631f4126b3dbeb6b7a16fafddb8b970572e4859d",
-   "bytes": 64524,
-   "count": 243
+   "version": 3,
+   "sha256": "09268d4e43b23d84b54f5fb78cdf52e360e16a54eddd0ce82469d871b565dc00",
+   "bytes": 64539,
+   "count": 242
   },
   "genesis": {
    "path": "genesis.json",
-   "version": 3,
-   "sha256": "1e9df574d5d005e51588c9a05312e179f7d94680e475735b1df57f16e2438555",
-   "bytes": 379603,
-   "count": 1373
+   "version": 4,
+   "sha256": "47b87e5159c9bf3d654b9df1aee47b860ab4fd82b4a8e60225d2a7cfbaa8af1e",
+   "bytes": 379663,
+   "count": 1369
   },
   "gx4000": {
    "path": "gx4000.json",
@@ -299,10 +299,10 @@
   },
   "jaguar": {
    "path": "jaguar.json",
-   "version": 3,
-   "sha256": "03c6da60315994ee80a2ae9671a8797679682e030758900d91b4a8973e3eedea",
-   "bytes": 26304,
-   "count": 111
+   "version": 4,
+   "sha256": "71121693103a8446c217cd4f5dac99cbc3c8e7280ae22fecf5bc43a91b8f1e9b",
+   "bytes": 26319,
+   "count": 110
   },
   "jaguarcd": {
    "path": "jaguarcd.json",
@@ -320,10 +320,10 @@
   },
   "lynx": {
    "path": "lynx.json",
-   "version": 3,
-   "sha256": "4b7589c2f4b997d605b9d29b712ab248c55caa50c9ccfdd86d67f2572e39966b",
-   "bytes": 52857,
-   "count": 227
+   "version": 4,
+   "sha256": "9962b4501acb85482d7a3a888164a0dd91be7274fc0130ba3140fa87ff85b0ef",
+   "bytes": 52917,
+   "count": 223
   },
   "mac": {
    "path": "mac.json",
@@ -348,10 +348,10 @@
   },
   "n64": {
    "path": "n64.json",
-   "version": 2,
-   "sha256": "a277ff7385fe6ffe9e5471721a94528cff5a883d4ffbf545957be57846dddc67",
-   "bytes": 102737,
-   "count": 428
+   "version": 3,
+   "sha256": "37babea8e68c1d32bf50dd95633828eafd4abc92f4e3fbf789e02fe58ffb7c36",
+   "bytes": 102797,
+   "count": 424
   },
   "nds": {
    "path": "nds.json",
@@ -362,10 +362,10 @@
   },
   "neogeo": {
    "path": "neogeo.json",
-   "version": 3,
-   "sha256": "54d646ee8f459da0b74078a545d09fb1899d23ce095089c2a0017127a5579f2d",
-   "bytes": 55132,
-   "count": 204
+   "version": 4,
+   "sha256": "34f04a4c572351450d816094d3e78a8744a0c7511194c8768dcab877371d83ca",
+   "bytes": 55147,
+   "count": 203
   },
   "neogeocd": {
    "path": "neogeocd.json",
@@ -376,10 +376,10 @@
   },
   "nes": {
    "path": "nes.json",
-   "version": 2,
-   "sha256": "2726031a3559b12ecb580adfa33e71a42e9527f9e69b46440e391894810c86b1",
-   "bytes": 444629,
-   "count": 1727
+   "version": 3,
+   "sha256": "e205859a3b23421e0df9f343e5ad9357ea619f08872b8e5fadb9f1eb12e15de9",
+   "bytes": 444659,
+   "count": 1725
   },
   "ngc": {
    "path": "ngc.json",
@@ -432,10 +432,10 @@
   },
   "pce": {
    "path": "pce.json",
-   "version": 2,
-   "sha256": "7ad41d0bf038ae08157b36bb9acd57e5262bab6df60c51d8c4ddc17f55555a0f",
-   "bytes": 117616,
-   "count": 468
+   "version": 3,
+   "sha256": "747f19a10379e90ad4a636efb5678c529aae0d7ddef1428632132ea78323ef43",
+   "bytes": 117631,
+   "count": 467
   },
   "pcecd": {
    "path": "pcecd.json",
@@ -488,10 +488,10 @@
   },
   "ps2": {
    "path": "ps2.json",
-   "version": 4,
-   "sha256": "ca4bd6b6d47dcdc165e052181ba6bbfac17030b6a102c10ba86de7fb3d080c39",
-   "bytes": 631977,
-   "count": 2168
+   "version": 5,
+   "sha256": "3683551abe741c3e5378d055c7677fe5433633ea9c1ab24dd4ad9236beaf7c4d",
+   "bytes": 631992,
+   "count": 2167
   },
   "ps3": {
    "path": "ps3.json",
@@ -523,17 +523,17 @@
   },
   "psx": {
    "path": "psx.json",
-   "version": 8,
-   "sha256": "d37aa04034c1f35000c69712b045ec52fcebdbf63c7d52b7438033525ba8dbeb",
-   "bytes": 524573,
-   "count": 1653
+   "version": 9,
+   "sha256": "a5e46e6caf2b14286412a272a1535bc2f07d28e7e8b425e7be8a5c46b2fa4dd3",
+   "bytes": 524933,
+   "count": 1629
   },
   "saturn": {
    "path": "saturn.json",
-   "version": 3,
-   "sha256": "98b3069fea7f537e9951f395b36965fdaec9a4a2b7d0082f969dc7c794880c87",
-   "bytes": 251816,
-   "count": 926
+   "version": 4,
+   "sha256": "d0702c6eca0055239796d902e51e2eff139d6f827b93e35a2881f19600baeb76",
+   "bytes": 251861,
+   "count": 923
   },
   "segacd": {
    "path": "segacd.json",
@@ -544,10 +544,10 @@
   },
   "sg1000": {
    "path": "sg1000.json",
-   "version": 2,
-   "sha256": "365eda8bed88e6842c61bcc3ff34b4520a06dc675ed90dc5ef3ff433f1153ce9",
-   "bytes": 49971,
-   "count": 226
+   "version": 3,
+   "sha256": "15feecb8ef7f56ca240c71cd55f671c9c9d3a7796650f80f5a4b68eac8f9b719",
+   "bytes": 50031,
+   "count": 222
   },
   "sgfx": {
    "path": "sgfx.json",
@@ -558,24 +558,24 @@
   },
   "sms": {
    "path": "sms.json",
-   "version": 2,
-   "sha256": "700b5d41cfe29abde57d4480cc981e053fc7a159c299ea6569025da4cadebe25",
-   "bytes": 209823,
-   "count": 826
+   "version": 3,
+   "sha256": "f316c018d022b46ce4c469ff0744e905c75022892119c89957fe1642f27969d3",
+   "bytes": 209883,
+   "count": 822
   },
   "snes": {
    "path": "snes.json",
-   "version": 4,
-   "sha256": "5b7f8353871a31e60e9208e4b793c865faa8d65dea6a80b644c1e023e51db0bf",
-   "bytes": 505235,
-   "count": 1905
+   "version": 5,
+   "sha256": "0a9e58e4c1d50792c8ef791ea7607a09171cb1843a203ee0ca5b1142f594fbe0",
+   "bytes": 505310,
+   "count": 1900
   },
   "switch": {
    "path": "switch.json",
-   "version": 2,
-   "sha256": "ea54b060e40a790ea53a567231e3653d76dd60e1565eccabf33c931fffe2ada5",
-   "bytes": 1405,
-   "count": 6
+   "version": 3,
+   "sha256": "f9a7c9217874396c878adf9d0a76729085b1e099c09b4bbb503072ad95853712",
+   "bytes": 1420,
+   "count": 5
   },
   "ti73": {
    "path": "ti73.json",
@@ -600,10 +600,10 @@
   },
   "vb": {
    "path": "vb.json",
-   "version": 2,
-   "sha256": "7c85b04720ccc823afbae39494b63a450dc9902effa6c53c922601389d97d577",
-   "bytes": 9160,
-   "count": 37
+   "version": 3,
+   "sha256": "651d67b63fcfc179a009032af630922b87471c1cb9aacf68c5112f6367fdd8f3",
+   "bytes": 9175,
+   "count": 36
   },
   "vectrex": {
    "path": "vectrex.json",

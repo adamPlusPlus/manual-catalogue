@@ -1,5 +1,4 @@
 {"system": "atari7800", "unseen": true, "manuals": [
-{"id": "2600-and-7800-development-kit-us", "title": "2600 & 7800 Development Kit", "region": "US", "archive": "2600_7800_Development_Kit_1988_U", "lang": ["en"], "pages": 16},
 {"id": "32-in-1", "title": "32 in 1", "archive": "retrokit-manuals", "pack": "atari7800/atari7800-compressed.zip", "file": "32 in 1 (en).pdf", "lang": ["en"]},
 {"id": "32-in-1-au", "title": "32 In 1", "region": "AU", "archive": "32_In_1_1988_Au", "pages": 8, "lang": ["en"], "others": ["32_in_1_1987_HES_AU"]},
 {"id": "3600-electrical-design-review-us", "title": "3600 Electrical Design Review", "region": "US", "archive": "3600_Electrical_Design_Review_1983_U", "pages": 2, "lang": ["en"]},
@@ -9,7 +8,6 @@
 {"id": "7800-keyboard-scheme-us", "title": "7800 Keyboard Scheme", "region": "US", "archive": "7800_Keyboard_Scheme_1984_U", "pages": 1, "lang": ["en"]},
 {"id": "7800-keyboard-software-guide-us", "title": "7800 Keyboard Software Guide", "region": "US", "archive": "7800_Keyboard_Software_Guide_1984_U", "pages": 21, "lang": ["en"]},
 {"id": "7800-software-guide-us", "title": "7800 Software Guide", "region": "US", "archive": "7800_Software_Guide_1987_U", "pages": 20, "lang": ["en"]},
-{"id": "7800-sound-development-tool-us", "title": "7800 Sound Development Tool", "region": "US", "archive": "7800_Sound_Development_Tool_1988_U", "pages": 4, "lang": ["en"]},
 {"id": "7800-standards-and-procedures-us", "title": "7800 Standards & Procedures", "region": "US", "archive": "7800_Standards_Procedures_1987_U", "lang": ["en"], "pages": 7},
 {"id": "ace-of-aces", "title": "Ace of Aces", "archive": "Ace_of_Aces_1988_Atari", "pages": 16, "lang": ["en"]},
 {"id": "ace-of-aces-us", "title": "Ace of Aces", "region": "US", "archive": "ImpossibleMissionUSA", "file": "Ace of Aces (USA).pdf", "lang": ["en"], "others": ["Ace_Of_Aces_1988_U_color"], "pages": 16},
@@ -57,7 +55,6 @@
 {"id": "frenzy-us", "title": "Frenzy", "region": "US", "archive": "Frenzy_2013_U_color", "pages": 8, "lang": ["en"]},
 {"id": "galaga", "title": "Galaga", "archive": "Galaga_1987_Atari", "pages": 4, "lang": ["en"]},
 {"id": "galaga-us", "title": "Galaga", "region": "US", "archive": "ImpossibleMissionUSA", "file": "Galaga (USA).pdf", "lang": ["en"], "others": ["Galaga_1987_U_color"], "pages": 4},
-{"id": "gcc1702b-maria-chip-specification-us", "title": "GCC1702B Maria Chip Specification", "region": "US", "archive": "GCC1702B_Maria_Chip_Specification_1984_U", "pages": 32, "lang": ["en"]},
 {"id": "hat-trick", "title": "Hat Trick", "archive": "Hat_Trick_1987_Atari", "pages": 4, "lang": ["en"]},
 {"id": "hat-trick-us", "title": "Hat Trick", "region": "US", "archive": "ImpossibleMissionUSA", "file": "Hat Trick (USA).pdf", "lang": ["en"], "others": ["Hat_Trick_1987_U_color"], "pages": 4},
 {"id": "high-score-cartridge", "title": "High Score Cartridge", "archive": "retrokit-manuals", "pack": "atari7800/atari7800-compressed.zip", "file": "High Score Cartridge (en).pdf", "lang": ["en"]},

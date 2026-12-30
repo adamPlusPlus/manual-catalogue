@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"jaguar","version":3,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"jaguar","version":4,"updatedAt":"2026-12-30","records":[
 {"id":"air-cars","title":"Air Cars","manual":{"archive":"Air_Cars_1997","pages":18,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"aircars-world","title":"Aircars","region":"World","manual":{"archive":"AtariJaguarManuals_201812","file":"Air Cars (World).pdf","pages":20,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"alien-vs-predator","title":"Alien vs Predator","manual":{"archive":"Alien_VS_Predator_1994_3L","pages":100,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
@@ -57,7 +57,7 @@
 {"id":"iron-soldier","title":"Iron Soldier","manual":{"archive":"Iron_Soldier_1994_Atari","pages":34,"cover":0,"lang":["en"],"unseen":true,"others":["Iron_Soldier_1994"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"iron-soldier-2","title":"Iron Soldier 2","manual":{"archive":"Iron_Soldier_2_1995_Telegames","pages":16,"cover":0,"lang":["en"],"unseen":true,"others":["Iron_Soldier_2_1996"]},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"jaguar-flash-rom-cart","title":"Jaguar Flash ROM Cart","manual":{"archive":"Jaguar_Flash_ROM_Cart_2001","pages":1,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
-{"id":"jaguar-technical-reference-us","title":"Jaguar Technical Reference","region":"US","manual":{"archive":"Jaguar_Technical_Reference_Manual_Rev8_2001_U","pages":141,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"jaguar-technical-reference-us","title":"Jaguar Technical Reference","region":"US","manual":{"archive":"Jaguar_Technical_Reference_Manual_Rev8_2001_U","pages":141,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
 {"id":"kasumi-ninja","title":"Kasumi Ninja","manual":{"archive":"Kasumi_Ninja_1994_Atari","pages":24,"cover":0,"lang":["en"],"unseen":true,"others":["Kasumi_Ninja_1994"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"mad-bodies","title":"Mad Bodies","manual":{"archive":"Mad_Bodies_2009","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"memory-track","title":"Memory Track","manual":{"archive":"Memory_Track_1995","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},

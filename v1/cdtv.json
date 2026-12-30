@@ -1,5 +1,5 @@
-{"format":1,"kind":"manuals","system":"cdtv","version":3,"updatedAt":"2026-12-29","records":[
-{"id":"3-5-external-disk-drive-model-1411","title":"3.5 External Disk Drive Model 1411","manual":{"archive":"3.5_External_Disk_Drive_Model_1411_1991-09_Commodore","pages":23,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"format":1,"kind":"manuals","system":"cdtv","version":4,"updatedAt":"2026-12-30","records":[
+{"id":"3-5-external-disk-drive-model-1411","title":"3.5 External Disk Drive Model 1411","manual":{"archive":"3.5_External_Disk_Drive_Model_1411_1991-09_Commodore","pages":23,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-30","retired":true},
 {"id":"a-long-hard-day-at-the-ranch","title":"A Long Hard Day at the Ranch","manual":{"archive":"Long_Hard_Day_at_the_Ranch_A_1991_Discis","pages":15,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"cdtv-hook-up","title":"CDTV Hook Up","manual":{"archive":"CDTV_Hook_Up_Manual_1991_Commodore","pages":34,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"cinderella-the-original-fairy-tale","title":"Cinderella - The Original Fairy Tale","manual":{"archive":"Cinderella_The_Original_Fairy_Tale_1991_Discis","pages":15,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

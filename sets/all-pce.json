@@ -268,7 +268,6 @@
 {"id": "narazumono-sentou-butai-bloody-wolf-jp", "title": "Narazumono Sentou Butai - Bloody Wolf", "region": "JP", "archive": "narazumono-sentou-butai-bloody-wolf-de-89003-pce-jp-manual-600-dpi", "lang": ["ja"], "pages": 8},
 {"id": "naxat-stadium-jp", "title": "Naxat Stadium", "region": "JP", "archive": "retrokit-manuals", "pack": "pcengine/pcengine-compressed.zip", "file": "Naxat Stadium (ja).pdf", "lang": ["ja"]},
 {"id": "nazo-no-mascarade-jp", "title": "Nazo no Mascarade", "region": "JP", "archive": "retrokit-manuals", "pack": "pcengine/pcengine-compressed.zip", "file": "Nazo no Mascarade (ja).pdf", "lang": ["ja"]},
-{"id": "nec-turbografx-16", "title": "NEC TurboGrafx-16", "archive": "turbografx-16-manual", "lang": ["en"], "pages": 16},
 {"id": "necros-no-yousai-jp", "title": "Necros no Yousai", "region": "JP", "archive": "retrokit-manuals", "pack": "pcengine/pcengine-compressed.zip", "file": "Necros no Yousai (ja).pdf", "lang": ["ja"]},
 {"id": "nectaris-ja", "title": "Nectaris", "archive": "jp_Nectaris", "pages": 10, "lang": ["ja"]},
 {"id": "nectaris-jp", "title": "Nectaris", "region": "JP", "archive": "nectaris-hc-63016-pce-jp-manual-300-dpi", "lang": ["ja"], "pages": 16},

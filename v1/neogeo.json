@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"neogeo","version":3,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"neogeo","version":4,"updatedAt":"2026-12-30","records":[
 {"id":"2020-super-baseball","title":"2020 Super Baseball","manual":{"archive":"2020_Super_Baseball_1995_SNK","pages":36,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"2020-super-baseball-jp","title":"2020 Super Baseball","region":"JP","manual":{"archive":"2020-super-baseball-ngcd-030-ncd-jp-manual-600-dpi","pages":32,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"3-count-bout-fire-suplex-ja","title":"3 Count Bout / Fire Suplex","manual":{"archive":"3-count-bout-fire-suplex","pages":17,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -97,7 +97,7 @@
 {"id":"neo-geo-cd-special-jp","title":"Neo-Geo CD Special","region":"JP","manual":{"archive":"neo-geo-cd-special-ngcd-205-ncd-jp-manual-600-dpi","pages":32,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"neo-geo-cd-top-loading","title":"Neo Geo CD Top-Loading","manual":{"archive":"neo-geo-cd-top-manual","pages":28,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"neo-geo-cup-98-plus-color-eu","title":"Neo Geo Cup '98 Plus Color","region":"EU","manual":{"archive":"Neo_Geo_Cup_98_Plus_Color_1999_E_color","pages":54,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
-{"id":"neo-geo-development","title":"Neo-Geo Development","manual":{"archive":"Neo-Geo_Development_Manual","pages":220,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"neo-geo-development","title":"Neo-Geo Development","manual":{"archive":"Neo-Geo_Development_Manual","pages":220,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-30","retired":true},
 {"id":"neo-geo-mvs","title":"Neo Geo MVS","manual":{"archive":"neo-geo-mvs-us-manual","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"neo-geo-pocket-melon-chans-growth-diary-ja","title":"Neo Geo Pocket Melon Chan's Growth Diary","manual":{"archive":"neo-geo-pocket-melon-chans-growth-diary-melon-chan-no-seichou-nikki-scans","file":"melon chan no seichou nikki_manual.pdf","pages":24,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"neo-geo-pocket-metal-slug-2nd-mission-j-ja","title":"Neo Geo Pocket Metal Slug 2nd Mission J","manual":{"archive":"neo-geo-pocket-metal-slug-2nd-mission-j-scans","file":"Metal Slug 2nd Mission_J_manual.pdf","pages":20,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},

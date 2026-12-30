@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"vb","version":2,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"vb","version":3,"updatedAt":"2026-12-30","records":[
 {"id":"3-d-tetris-us","title":"3-D Tetris","region":"US","manual":{"archive":"3-D_Tetris_1996_Nintendo_TE_Soft_US","pages":28,"cover":0,"lang":["en"],"unseen":true,"others":["3-d-tetris-u"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"all-nintendo-virtual-boy","title":"All Nintendo Virtual Boy","manual":{"archive":"all-virtual-boy-instruction-manuals","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29","retired":true},
 {"id":"galactic-pinball-jp","title":"Galactic Pinball","region":"JP","manual":{"archive":"Galactic_Pinball_1995_Nintendo_JP","pages":28,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
@@ -13,7 +13,7 @@
 {"id":"marios-tennis-jp","title":"Mario's Tennis","region":"JP","manual":{"archive":"Marios_Tennis_1995_Nintendo_JP","pages":32,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"marios-tennis-us","title":"Mario's Tennis","region":"US","manual":{"archive":"Marios_Tennis_1995_Nintendo_US","pages":18,"cover":0,"lang":["en"],"unseen":true,"others":["marios-tennis-u"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"nesters-funky-bowling-us","title":"Nester's Funky Bowling","region":"US","manual":{"archive":"Nesters_Funky_Bowling_1996_Nintendo_US","pages":20,"cover":0,"lang":["en"],"unseen":true,"others":["nesters-funky-bowling-u"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
-{"id":"nintendo-virtual-boy","title":"Nintendo Virtual Boy","manual":{"archive":"virtual-boy-manual","pages":25,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"nintendo-virtual-boy","title":"Nintendo Virtual Boy","manual":{"archive":"virtual-boy-manual","pages":25,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
 {"id":"panic-bomber-jp","title":"Panic Bomber","region":"JP","manual":{"archive":"Panic_Bomber_1995_Hudson_JP","pages":28,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"panic-bomber-us","title":"Panic Bomber","region":"US","manual":{"archive":"Panic_Bomber_1995_Hudson_US","pages":28,"cover":0,"lang":["en"],"unseen":true,"others":["panic-bomber-u"]},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"red-alarm-jp","title":"Red Alarm","region":"JP","manual":{"archive":"Red_Alarm_1995_TE_Soft_JP","pages":32,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

@@ -1,8 +1,6 @@
 {"system": "archimedes", "unseen": true, "manuals": [
 {"id": "a3000-training-reference", "title": "A3000 Training Reference", "archive": "A3000_Training_Reference_Manual_1989-09_Acorn_Computers", "pages": 35, "lang": ["en"]},
 {"id": "a3010-a3020-a4000-training-reference", "title": "A3010 - A3020 - A4000 Training Reference", "archive": "A3010_A3020_A4000_Training_Reference_Manual_1993-01_Acorn_Computers", "pages": 66, "lang": ["en"]},
-{"id": "acorn-a4-technical-reference", "title": "Acorn A4 Technical Reference", "archive": "Acorn_A4_Technical_Reference_Manual_1993-02_Acorn_Computers", "pages": 52, "lang": ["en"]},
-{"id": "acorn-archimedes-500-series-acorn-r200-series-technical-reference", "title": "Acorn Archimedes 500 Series - Acorn R200 Series Technical Reference", "archive": "Acorn_Archimedes_500_Series_Acorn_R200_Series_Technical_Reference_Manual_1990-11_Acorn_Computers", "pages": 75, "lang": ["en"]},
 {"id": "acorn-risc-pc-training-risc", "title": "Acorn Risc PC Training Risc", "archive": "Acorn_Risc_PC_Training_Risc_Manual_1994-09_Acorn_Computers", "pages": 109, "lang": ["en"]},
 {"id": "archimedes-300-400-series-product-support-and-series-training-course-notes", "title": "Archimedes 300-400 Series Product Support and Series Training Course Notes", "archive": "Archimedes_300-400_Series_Product_Support_and_Series_Training_Course_Notes_1987-01_Acorn_Computers", "pages": 174, "lang": ["en"]},
 {"id": "battle-chess", "title": "Battle Chess", "archive": "tosec-pix-full-2022-07-10", "pack": "Acorn/Archimedes/Manuals/Games/Acorn Archimedes - Manuals - Games.7z", "file": "Battle Chess (1993)(Krisalis Software)/Battle Chess (1993)(Krisalis Software).pdf", "lang": ["en"]},

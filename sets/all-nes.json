@@ -1035,8 +1035,6 @@
 {"id": "nintendo-classic-mini", "title": "Nintendo Classic Mini", "archive": "minines-manual-multi", "lang": ["en"], "pages": 31},
 {"id": "nintendo-entertainment-system-control-deck-bedienungsanleitung-de", "title": "Nintendo Entertainment System Control Deck Bedienungsanleitung", "archive": "nintendo-entertainment-system-control-deck-bedienungsanleitung-nes-noe-1-1990", "lang": ["de"], "pages": 14},
 {"id": "nintendo-entertainment-system-de", "title": "Nintendo Entertainment System", "archive": "nes-gebrauchsanleitung-deutsch", "lang": ["de"], "pages": 9},
-{"id": "nintendo-entertainment-system-warranty-registration-cd-2-nes", "title": "Nintendo Entertainment System warranty registration CD-2-NES", "archive": "nes-deluxe-set-warranty", "lang": ["en"], "pages": 4},
-{"id": "nintendo-famicom", "title": "Nintendo Famicom", "archive": "famicom-manga", "lang": ["en"], "pages": 19},
 {"id": "nintendo-famicom-data-recorder-ja", "title": "Nintendo Famicom Data Recorder", "archive": "DataRecorderManual", "pages": 15, "lang": ["ja"]},
 {"id": "nintendo-world-championships-1990-us", "title": "Nintendo World Championships 1990", "region": "US", "archive": "NESManuals", "file": "Nintendo World Championships 1990 (USA).pdf", "lang": ["en"], "pages": 8},
 {"id": "nintendo-world-cup", "title": "Nintendo World Cup", "archive": "NintendoWorldCupNESHiResScans", "lang": ["en"], "file": "Nintendo World Cup [NES-XZ-CAN] - Manual (Clearscan).pdf", "pages": 40},

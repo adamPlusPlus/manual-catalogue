@@ -95,7 +95,6 @@
 {"id": "neo-geo-cd-special-jp", "title": "Neo-Geo CD Special", "region": "JP", "archive": "neo-geo-cd-special-ngcd-205-ncd-jp-manual-600-dpi", "lang": ["ja"], "pages": 32},
 {"id": "neo-geo-cd-top-loading", "title": "Neo Geo CD Top-Loading", "archive": "neo-geo-cd-top-manual", "lang": ["en"], "pages": 28},
 {"id": "neo-geo-cup-98-plus-color-eu", "title": "Neo Geo Cup '98 Plus Color", "region": "EU", "archive": "Neo_Geo_Cup_98_Plus_Color_1999_E_color", "pages": 54, "lang": ["en"]},
-{"id": "neo-geo-development", "title": "Neo-Geo Development", "archive": "Neo-Geo_Development_Manual", "pages": 220, "lang": ["en"]},
 {"id": "neo-geo-mvs", "title": "Neo Geo MVS", "archive": "neo-geo-mvs-us-manual", "lang": ["en"], "pages": 16},
 {"id": "neo-geo-pocket-melon-chans-growth-diary-ja", "title": "Neo Geo Pocket Melon Chan's Growth Diary", "archive": "neo-geo-pocket-melon-chans-growth-diary-melon-chan-no-seichou-nikki-scans", "lang": ["ja"], "file": "melon chan no seichou nikki_manual.pdf", "pages": 24},
 {"id": "neo-geo-pocket-metal-slug-2nd-mission-j-ja", "title": "Neo Geo Pocket Metal Slug 2nd Mission J", "archive": "neo-geo-pocket-metal-slug-2nd-mission-j-scans", "lang": ["ja"], "file": "Metal Slug 2nd Mission_J_manual.pdf", "pages": 20},

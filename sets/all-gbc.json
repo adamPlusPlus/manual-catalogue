@@ -128,7 +128,6 @@
 {"id": "nba-jam-99", "title": "NBA Jam 99", "archive": "retrokit-manuals", "pack": "gbc/gbc-compressed.zip", "file": "NBA Jam 99 (en).pdf", "lang": ["en"]},
 {"id": "net-de-get-minigame-100-jp", "title": "Net de Get - Minigame @ 100", "region": "JP", "archive": "net_de_get_manual", "lang": ["ja"], "pages": 19},
 {"id": "nicktoons-racing-us", "title": "Nicktoons Racing", "region": "US", "archive": "NintendoGameBoyColorManuals", "file": "Nicktoons Racing (USA).pdf", "lang": ["en"], "pages": 14},
-{"id": "nintendo-game-boy-color", "title": "Nintendo Game Boy Color", "archive": "nintendo-game-boy-color", "pages": 14, "lang": ["en"]},
 {"id": "nsync-get-to-the-show", "title": "NSYNC - Get to the Show", "archive": "retrokit-manuals", "pack": "gbc/gbc-compressed.zip", "file": "NSYNC - Get to the Show (en).pdf", "lang": ["en"]},
 {"id": "nyr-new-york-race-eu", "title": "NYR - New York Race", "region": "EU", "archive": "nyr_gbc_eu_manual", "pages": 21, "lang": ["en", "de", "es", "fr", "it", "pt"]},
 {"id": "pac-man-special-colour-edition", "title": "Pac-Man - Special Colour Edition", "archive": "booklet_20201221", "lang": ["en"], "pages": 19},

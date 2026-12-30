@@ -147,7 +147,6 @@
 {"id": "dragons-blood-eu", "title": "Dragons Blood", "region": "EU", "archive": "SEGADreamcastManuals_201812", "file": "Dragon's Blood (Europe).pdf", "lang": ["fr"], "pages": 34},
 {"id": "dragons-blood-us", "title": "Dragons Blood", "region": "US", "archive": "SEGADreamcastManuals_201812", "file": "Draconus - Cult of the Wyrm (USA).pdf", "lang": ["en"], "pages": 30},
 {"id": "dreamarena-eu", "title": "Dreamarena", "region": "EU", "archive": "Dreamarena_1999_E", "pages": 8, "lang": ["en"]},
-{"id": "dreamcast", "title": "Dreamcast", "archive": "Dreamcast_1999_Sega", "pages": 30, "lang": ["en"], "others": ["dreamcast-the-complete-manual"]},
 {"id": "dreamcast-express-vol-2-jp", "title": "Dreamcast Express Vol. 2", "region": "JP", "archive": "retrokit-manuals", "pack": "dreamcast/dreamcast-compressed.zip", "file": "Dreamcast Express Vol. 2 (ja).pdf", "lang": ["ja"]},
 {"id": "dreamcast-karaoke-jp", "title": "Dreamcast Karaoke", "region": "JP", "archive": "Dreamcast_Karaoke_2001_J", "pages": 2, "lang": ["ja"]},
 {"id": "dreamcast-karaoke-leaflet-jp", "title": "Dreamcast Karaoke Leaflet", "region": "JP", "archive": "Dreamcast_Karaoke_Leaflet_2001_J", "pages": 1, "lang": ["ja"]},

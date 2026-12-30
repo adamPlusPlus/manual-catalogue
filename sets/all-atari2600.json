@@ -42,7 +42,6 @@
 {"id": "astroblast-us", "title": "Astroblast", "region": "US", "archive": "Atari2600Manuals_201812", "file": "Astroblast (USA).pdf", "lang": ["en"], "pages": 3},
 {"id": "atari-2600-us", "title": "Atari 2600", "region": "US", "archive": "Atari_2600_1986_Atari_US", "pages": 4, "lang": ["en"]},
 {"id": "atari-2600-video-computer-system-us", "title": "Atari 2600 Video Computer System", "region": "US", "archive": "Atari_2600_Video_Computer_System_1983_Atari_US", "lang": ["en"], "pages": 16},
-{"id": "atari-2600-warranty-card-us", "title": "Atari 2600 Warranty Card", "region": "US", "archive": "Atari_2600_Warranty_Card_1987_Atari_US", "pages": 2, "lang": ["en"]},
 {"id": "atari-star-ship-game-program-1977-usa", "title": "Atari Star Ship Game Program 1977 USA", "archive": "AtariStarShipGameProgram1977USA", "lang": ["en"], "pages": 13},
 {"id": "atari-video-cube", "title": "Atari Video Cube", "archive": "Atari_Video_Cube_1983_Atari", "pages": 7, "lang": ["en"]},
 {"id": "atlantis", "title": "Atlantis", "archive": "Atlantis_1982_Activision", "pages": 4, "lang": ["en"]},

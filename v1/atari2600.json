@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"atari2600","version":3,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"atari2600","version":4,"updatedAt":"2026-12-30","records":[
 {"id":"3-d-genesis","title":"3-D Genesis","manual":{"archive":"retrokit-manuals","pack":"atari2600/atari2600-compressed.zip","file":"3-D Genesis (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"3-d-ghost-attack","title":"3-D Ghost Attack","manual":{"archive":"retrokit-manuals","pack":"atari2600/atari2600-compressed.zip","file":"3-D Ghost Attack (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"3-d-havoc","title":"3-D Havoc","manual":{"archive":"retrokit-manuals","pack":"atari2600/atari2600-compressed.zip","file":"3-D Havoc (en).pdf","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
@@ -43,7 +43,7 @@
 {"id":"atari-2600-manuals-collection","title":"Atari 2600 Manuals Collection","manual":{"archive":"Atari2600manuals_20181215","cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29","retired":true},
 {"id":"atari-2600-us","title":"Atari 2600","region":"US","manual":{"archive":"Atari_2600_1986_Atari_US","pages":4,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"atari-2600-video-computer-system-us","title":"Atari 2600 Video Computer System","region":"US","manual":{"archive":"Atari_2600_Video_Computer_System_1983_Atari_US","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
-{"id":"atari-2600-warranty-card-us","title":"Atari 2600 Warranty Card","region":"US","manual":{"archive":"Atari_2600_Warranty_Card_1987_Atari_US","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
+{"id":"atari-2600-warranty-card-us","title":"Atari 2600 Warranty Card","region":"US","manual":{"archive":"Atari_2600_Warranty_Card_1987_Atari_US","pages":2,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-30","retired":true},
 {"id":"atari-star-ship-game-program-1977-usa","title":"Atari Star Ship Game Program 1977 USA","manual":{"archive":"AtariStarShipGameProgram1977USA","pages":13,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"atari-video-cube","title":"Atari Video Cube","manual":{"archive":"Atari_Video_Cube_1983_Atari","pages":7,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"atlantis","title":"Atlantis","manual":{"archive":"Atlantis_1982_Activision","pages":4,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},

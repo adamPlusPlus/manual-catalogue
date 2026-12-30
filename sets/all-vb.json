@@ -12,7 +12,6 @@
 {"id": "marios-tennis-jp", "title": "Mario's Tennis", "region": "JP", "archive": "Marios_Tennis_1995_Nintendo_JP", "pages": 32, "lang": ["ja"]},
 {"id": "marios-tennis-us", "title": "Mario's Tennis", "region": "US", "archive": "Marios_Tennis_1995_Nintendo_US", "pages": 18, "lang": ["en"], "others": ["marios-tennis-u"]},
 {"id": "nesters-funky-bowling-us", "title": "Nester's Funky Bowling", "region": "US", "archive": "Nesters_Funky_Bowling_1996_Nintendo_US", "pages": 20, "lang": ["en"], "others": ["nesters-funky-bowling-u"]},
-{"id": "nintendo-virtual-boy", "title": "Nintendo Virtual Boy", "archive": "virtual-boy-manual", "lang": ["en"], "pages": 25},
 {"id": "panic-bomber-jp", "title": "Panic Bomber", "region": "JP", "archive": "Panic_Bomber_1995_Hudson_JP", "pages": 28, "lang": ["ja"]},
 {"id": "panic-bomber-us", "title": "Panic Bomber", "region": "US", "archive": "Panic_Bomber_1995_Hudson_US", "pages": 28, "lang": ["en"], "others": ["panic-bomber-u"]},
 {"id": "red-alarm-jp", "title": "Red Alarm", "region": "JP", "archive": "Red_Alarm_1995_TE_Soft_JP", "pages": 32, "lang": ["ja"]},

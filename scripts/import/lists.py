@@ -97,6 +97,14 @@ RKSYS = {"atarijaguar": "jaguar", "atarilynx": "lynx", "intellivision": "intv", 
 NOT_GAME = re.compile(r"\b(service|operations?|operator'?s|technical|owner'?s|repair|maintenance) (manual|guide)|\buser'?s? guide\b|hint ?book|clue ?book|"
                       r"strategy guide|walkthrough|phrase ?book|code ?wheel|quick ?start|\bsetup guide|power supply|memory card|"
                       r"\bconsole (instruction|manual)|programm(ing|er)|\bposter\b|\bmap\b|registration card|catalogu?e|demo dis[ck]|schematic|\bstickers?\b|\bmouse\b|\badapt[oe]r\b|\bcontroller\b|\bcables?\b|\bnes advantage\b|game genie|gameshark|action replay|travel bag|\bhardware\b|charge kit|headset|wireless|\bconsole manual|light ?gun|memory unit|\bremote\b|\bdock\b", re.I)
+# papers for people who made games, and the consoles' own manuals
+NOT_FOR_PLAYERS = re.compile(
+    r"developer'?s?'? (reference|guide|manual|kit)|^dtl-|\bsdk\b|sound (simulator|driver|tool)|technical (information|reference|overview|bulletin|manual|notes?)\b|"
+    r"development (equipment|manual|tools?|kit)|^(snes|neo-?geo|\w+) development$|\beprom\b|\bsram\b|(chip|handy\w*|handebug|kernel) (program )?specification|handy release notes|midi converter|32x sample disk|"
+    r"\bwarranty\b|(power|backup) memory|(external|internal) (hard )?dis[ck] drive|\bsf box\b|(run-time|yaroze) library|^\s*(sega |sony |nintendo |panasonic |goldstar |sanyo |atari |snk |nec )?"
+    r"(3do( (system|goldstar|panasonic|sanyo)( fz-?\d+)?)?|mega ?32x|mega ?drive( (2|ii|32x))?|genesis( [23])?|(mega|sega)[ -]cd( [2x])?|(sega )?saturn|dreamcast|playstation( [2-5]| portable| vita)?|psone|ps ?[1-5]|psp([ -]\d+)?|"
+    r"xbox( 360| one)?|wii( u| mini)?|gamecube|(super )?nes|super (nintendo|famicom)|famicom|n(intendo )?64|game ?boy( (color|colour|advance|advance sp|pocket|micro))?|nintendo (ds|3ds|switch)|"
+    r"neo-?geo( (cd|aes|pocket))?|master system( ii)?|game gear|jaguar( cd)?|lynx( ii)?|turbografx-16|pc engine|colecovision|intellivision( ii)?|odyssey ?2|vectrex|virtual boy)\s*$", re.I)
 JUNK_ID = re.compile(r"^(manualzilla|manualzz|manualsonline|manualsbase|adoc)", re.I)
 REG = {"us": "US", "usa": "US", "u": "US", "ntsc-u": "US", "ntsc-us": "US", "north america": "US", "e": "EU", "eu": "EU", "eur": "EU", "europe": "EU", "pal": "EU", "uk": "EU",
        "eng": "", "j": "JP", "jp": "JP", "jpn": "JP", "japan": "JP", "ntsc-j": "JP", "au": "AU", "aus": "AU", "australia": "AU", "kr": "KR", "korea": "KR", "world": "World"}
@@ -435,6 +443,10 @@ def main():
         i = i[:90].strip("-")
         if (system, i) in have or (not region and m["lang"] == ["en"] and (system, slug(t)) in base):
             n["already here"] += 1
+            return
+        if system != "mame" and NOT_FOR_PLAYERS.search(t) and not re.search(r"mechwarrior|skyfox|sega gt|wizardry", t, re.I):
+            left["for developers, or the console's own"].append([t, m["archive"]])
+            n["not a game's"] += 1
             return
         o = sets[system].get(i)
         if o:

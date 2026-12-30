@@ -1,4 +1,4 @@
-{"format":1,"kind":"manuals","system":"pce","version":2,"updatedAt":"2026-12-29","records":[
+{"format":1,"kind":"manuals","system":"pce","version":3,"updatedAt":"2026-12-30","records":[
 {"id":"1943-kai-jp","title":"1943 Kai","region":"JP","manual":{"archive":"retrokit-manuals","pack":"pcengine/pcengine-compressed.zip","file":"1943 Kai (ja).pdf","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"a-iii-jp","title":"A.III","region":"JP","manual":{"archive":"a3_jp_pcengine","pages":40,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"adventure-island-jp","title":"Adventure Island","region":"JP","manual":{"archive":"adventure-island-hc-91035-pce-jp-manual-600-dpi","pages":16,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
@@ -269,7 +269,7 @@
 {"id":"narazumono-sentou-butai-bloody-wolf-jp","title":"Narazumono Sentou Butai - Bloody Wolf","region":"JP","manual":{"archive":"narazumono-sentou-butai-bloody-wolf-de-89003-pce-jp-manual-600-dpi","pages":8,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
 {"id":"naxat-stadium-jp","title":"Naxat Stadium","region":"JP","manual":{"archive":"retrokit-manuals","pack":"pcengine/pcengine-compressed.zip","file":"Naxat Stadium (ja).pdf","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"nazo-no-mascarade-jp","title":"Nazo no Mascarade","region":"JP","manual":{"archive":"retrokit-manuals","pack":"pcengine/pcengine-compressed.zip","file":"Nazo no Mascarade (ja).pdf","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
-{"id":"nec-turbografx-16","title":"NEC TurboGrafx-16","manual":{"archive":"turbografx-16-manual","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
+{"id":"nec-turbografx-16","title":"NEC TurboGrafx-16","manual":{"archive":"turbografx-16-manual","pages":16,"cover":0,"lang":["en"],"unseen":true},"checked":false,"rev":3,"updatedAt":"2026-12-30","retired":true},
 {"id":"necros-no-yousai-jp","title":"Necros no Yousai","region":"JP","manual":{"archive":"retrokit-manuals","pack":"pcengine/pcengine-compressed.zip","file":"Necros no Yousai (ja).pdf","cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"nectaris-ja","title":"Nectaris","manual":{"archive":"jp_Nectaris","pages":10,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":1,"updatedAt":"2026-12-29"},
 {"id":"nectaris-jp","title":"Nectaris","region":"JP","manual":{"archive":"nectaris-hc-63016-pce-jp-manual-300-dpi","pages":16,"cover":0,"lang":["ja"],"unseen":true},"checked":false,"rev":2,"updatedAt":"2026-12-29"},
